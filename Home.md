@@ -1,5 +1,7 @@
 # Overview
 
-[[Current Architecture]]
+# Project planning
 
+[[Current Architecture]]
+[[Deliverables]]
 
