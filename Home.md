@@ -1,5 +1,5 @@
 # Overview
 
-[Current Architecture]
+[[Current Architecture]]
 
 
