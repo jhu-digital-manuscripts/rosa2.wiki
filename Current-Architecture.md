@@ -19,15 +19,24 @@ All of our websites are built using GWT. The Rose and Pizan websites share a fai
 
 # Rose, Pizan
 
-# DLMM
+Functionality and UI are similar. The skins are different. But they have some different pages with different functionality. 
 
-# Shared canvas viewer
-Build GWT website.
+## DLMM
 
-IIIF endpoint
+Static website linking to manuscript sites. Also hosts the shared canvas prototype viewer.
 
-Shared canvas endpoint.
+## Shared canvas viewer
 
-Shared canvas viewer.
+Based on GWT.
 
-DLMM
+# IIIF endpoint
+
+Implements 1.0 version of IIIF spec.
+
+# Shared canvas endpoint.
+
+Implements the Shared Canvas specification directly using JSON-LD to serialize the RDF. Each request results in metadata being loaded dynmically from a rosa manuscript site and then transformed to shared canvas and serialized to JSON-LD.
+
+# Shared canvas viewer.
+
+Based on GWT and HTML 5.
