@@ -1,5 +1,3 @@
-# Deliverables
-
 ## Archive layer
 
 * Framework for managing content on the file system
