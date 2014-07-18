@@ -1,22 +1,28 @@
 # Deliverables
 
-## Archive tools
+## Archive layer
+
+* Framework for managing content on the file system
+* Command line interface
 
 ## Websites
 
-### Roman de la Rose website
+### Roman de la Rose
 
-### Christine de pizan website
+### Christine de Pizan
 
-### Kaiserchronik website
+### Kaiserchronik
 
-### Archaelogy of reading website
+### Archaelogy of Reading
 
 ### DLMM
 
-
 # Shared canvas viewer
 
-# IIIF image 
+# IIIF image endpoint
+
+* All image content accessible through IIIF Image API.
 
 # IIIF presentation
+
+* All book like content accesible through IIIF presentation API 
