@@ -7,12 +7,13 @@ The source code is stored on github in the rosa repository and organized into mo
 Much of the source code lacks Javadoc.
 Various documentation is scattered around the [JHU library wiki](https://wiki.library.jhu.edu/display/ROSE/Rose_Home).
 
-## Archive
+## Archive layer
 
-Each collection of content like rose or pizan or stored in a directory hierarchy.
-The server holding the files backs them up to tape automatically.
-The directories are shared over NFS.
-The files in each collection must be named in certain ways and have certain formats and relationships to each other.
+* Code contained in the The rosa-core and rosa-tool modules.
+* Each collection of content like rose or pizan or stored in a directory hierarchy.
+* The server holding the files backs them up to tape automatically.
+* The directories are shared over NFS.
+* The files in each collection must be named in certain ways and have certain formats and relationships to each other.
 
 A Java framework with a command line has been written to interact with this content. It checks that various requirements on the content are kept and provides assistance importing new content and performing operations on content. The content can be indexed with lucene in a way required by the website. The content can also be transformed into formats required for inclusion into the website.
 
@@ -20,8 +21,9 @@ The rose and pizan collections use the same file formats.
 
 ## Websites
 
-# Rose, Pizan
+## Rose, Pizan
 
+The code is in rose-website and pizan-website. The shared code is in rosa-website-common
 Functionality and UI are similar. The skins are different. But they have some different pages with different functionality. Built on GWT. Runs on tomcat. The Rose and Pizan websites share a fair amount of code.
 
 
@@ -33,20 +35,22 @@ Static website linking to manuscript sites. Also hosts the shared canvas prototy
 
 Based on GWT.
 
-# FSI Image server
+## FSI Image server
 
-# IIIF endpoint
+The FSI Image Server is a commercial image server with an HTTP API running on fsiserver.library.jhu.edu.
+
+## IIIF endpoint
 
 Implements 1.0 version of IIIF spec.
 
-# Shared canvas endpoint.
+## Shared canvas endpoint.
 
 Implements the Shared Canvas specification directly using JSON-LD to serialize the RDF. Each request results in metadata being loaded dynamically from a rosa manuscript site and then transformed to shared canvas and serialized to JSON-LD. This was done before the IIIF Presentation API was created.
 
-# Shared canvas test endpoint
+## Shared canvas test endpoint
 
-Contains test data with 
+Contains a small amount of test data with spatial information. This is needed because we have no real data with spatial information.
 
-# Shared canvas viewer.
+## Shared canvas viewer.
 
 Based on GWT and HTML 5. Allows multiple independent panels to browse manuscript repositories exposed as shared canvas.
