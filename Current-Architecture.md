@@ -1,6 +1,6 @@
 ## Source code
 
-The [Moo](https://github.com/jhu-digital-manuscripts/rosa) is stored on github and organized into modules using maven.
+The source code is stored on github in the rosa repository and organized into modules using maven.
 
 ## Documentation
 
