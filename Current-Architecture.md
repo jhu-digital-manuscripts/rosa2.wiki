@@ -1,6 +1,11 @@
 ## Source code
 
-The source code is stored on github and organized into modules using maven.
+The [Moo](https://github.com/jhu-digital-manuscripts/rosa) is stored on github and organized into modules using maven.
+
+## Documentation
+
+Much of the source code lacks Javadoc.
+Various documentation is scattered around (https://wiki.library.jhu.edu/display/ROSE/Rose_Home).
 
 ## Archive
 
