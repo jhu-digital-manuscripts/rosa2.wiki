@@ -5,7 +5,7 @@ The [Moo](https://github.com/jhu-digital-manuscripts/rosa) is stored on github a
 ## Documentation
 
 Much of the source code lacks Javadoc.
-Various documentation is scattered around (https://wiki.library.jhu.edu/display/ROSE/Rose_Home).
+Various documentation is scattered around the [JHU library wiki](https://wiki.library.jhu.edu/display/ROSE/Rose_Home).
 
 ## Archive
 
