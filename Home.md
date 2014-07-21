@@ -2,6 +2,6 @@
 
 # Project planning
 
-[[Current Architecture]]
-[[Deliverables]]
+* [[Current Architecture]]
+* [[Deliverables]]
 
