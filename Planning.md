@@ -1,10 +1,13 @@
-
-* Document development practices
 * Use cases
+  * Document on wiki
+  * Review
 * Gather requirements
-* Select requirements
-* Choose tech
+  * Document on wiki
+  * Select what requirements to address
 * Design outline
+  * Code organization
+  * Technology choices
+  * Initial APIs
+  * Initial documentation
 * Develop roadmap
-** Put milestones into issue tracker
-
+  * Put milestones into issue tracker
