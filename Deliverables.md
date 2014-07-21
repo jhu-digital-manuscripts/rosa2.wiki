@@ -2,6 +2,7 @@
 
 * Framework for managing content on the file system
 * Command line interface
+* Documentation, maybe in source using markdown or on wiki.
 
 ## Websites
 
@@ -15,12 +16,12 @@
 
 ### DLMM
 
-# Shared canvas viewer
+## Shared canvas viewer
 
-# IIIF image endpoint
+## IIIF image endpoint
 
 * All image content accessible through IIIF Image API.
 
-# IIIF presentation
+## IIIF presentation
 
 * All book like content accesible through IIIF presentation API 
