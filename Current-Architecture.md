@@ -1,6 +1,6 @@
-## Maven
+## Source code
 
-The code is organized into modules using maven.
+The source code is stored on github and organized into modules using maven.
 
 ## Archive
 
@@ -15,19 +15,20 @@ The rose and pizan collections use the same file formats.
 
 ## Websites
 
-All of our websites are built using GWT. The Rose and Pizan websites share a fair amount of code.
-
 # Rose, Pizan
 
-Functionality and UI are similar. The skins are different. But they have some different pages with different functionality. 
+Functionality and UI are similar. The skins are different. But they have some different pages with different functionality. Built on GWT. Runs on tomcat. The Rose and Pizan websites share a fair amount of code.
+
 
 ## DLMM
 
-Static website linking to manuscript sites. Also hosts the shared canvas prototype viewer.
+Static website linking to manuscript sites. Also hosts the shared canvas prototype viewer. Runs on tomcat.
 
 ## Shared canvas viewer
 
 Based on GWT.
+
+# FSI Image server
 
 # IIIF endpoint
 
@@ -35,8 +36,12 @@ Implements 1.0 version of IIIF spec.
 
 # Shared canvas endpoint.
 
-Implements the Shared Canvas specification directly using JSON-LD to serialize the RDF. Each request results in metadata being loaded dynmically from a rosa manuscript site and then transformed to shared canvas and serialized to JSON-LD.
+Implements the Shared Canvas specification directly using JSON-LD to serialize the RDF. Each request results in metadata being loaded dynamically from a rosa manuscript site and then transformed to shared canvas and serialized to JSON-LD. This was done before the IIIF Presentation API was created.
+
+# Shared canvas test endpoint
+
+Contains test data with 
 
 # Shared canvas viewer.
 
-Based on GWT and HTML 5.
+Based on GWT and HTML 5. Allows multiple independent panels to browse manuscript repositories exposed as shared canvas.
