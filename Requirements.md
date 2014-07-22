@@ -1,3 +1,7 @@
+* [OTHER](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#other)
+* [Archaeology of Reading Website](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#archaeology-of-reading-website)
+* [Roman de la Rose Digital Library](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#roman-de-la-rose-digital-library)
+
 ## OTHER
 * Websites
   * Roman de la Rose Digital Library (RRDL)
@@ -48,5 +52,10 @@
   * Ability to convert long strings of related annotations into a forum post.
 
   
-  
+## Roman de la Rose Digital Library
+Website functionality
+* Search through RRDL archive by keyword or category
+* Display various information as spreadsheet (available manuscripts, narrative sections, etc)
+* View openings of a manuscript
+* View high resolution images of a single page of a manuscript
   
