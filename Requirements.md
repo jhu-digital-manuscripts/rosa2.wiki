@@ -1,4 +1,4 @@
-## GENERAL
+## OTHER
 * Websites
   * Roman de la Rose Digital Library (RRDL)
   * Digital Library of Medieval Manuscripts (DLMM)
@@ -11,21 +11,20 @@
 * New websites for RRDL, DLMM, Kaiserchronic, AoR, Pizan for viewing and searching texts and annotations
 * A JHU Shared Canvas viewer, updated from prototype
 
-
-
 ##Archaeology of Reading Website
-
+* User Annotations
+  * Transcription of text
+  * Translation of transcribed text
+  * Compare transcriptions from different manuscripts
 * Presentation
-  * View / manipulate photographs
+  * View / manipulate images
   * Compare multiple openings, related or not
   * Open related texts relating to current text, based on cross-references in annotations
   
 * Search
   * Translations/transcriptions of original text
   * Translations/transcriptions of annotations
-  
-* Discovery
-
+  * Search for images with particular properties
 
 * Preservation
   * Utilize Data Conservancy software?
@@ -40,12 +39,14 @@
   * Record progress in an ePortfolio??????
   * Save history of the different texts and images accessed
   * Organize saved workspaces into folders / projects
+  * Create private annotations (accessible only to the one user that authored the annotation)
   
 * Collaboration
-  *  
+  * A user can tag an annotation
+  * A user can create a semantic link between annotations: a link from one annotation to another that contains information regarding the nature of the connection
+  * Create semantic links between an annotation and an external source (example: an article in JSTOR)
+  * Ability to convert long strings of related annotations into a forum post.
 
-* Workspaces
-  * 
   
   
   
