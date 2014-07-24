@@ -1,61 +1,44 @@
-* [OTHER](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#other)
-* [Archaeology of Reading Website](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#archaeology-of-reading-website)
-* [Roman de la Rose Digital Library](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#roman-de-la-rose-digital-library)
+##From the AoR proposal:
 
-## OTHER
-* Websites
-  * Roman de la Rose Digital Library (RRDL)
-  * Digital Library of Medieval Manuscripts (DLMM)
-  * Kaiserchronik
-  * Christine de Pizan
-  * Archaeology of Reading
-* RRDL / DLMM data models
-* Updated Shared Canvas and IIIF support for current framework
-* Documentation for current framework
-* New websites for RRDL, DLMM, Kaiserchronic, AoR, Pizan for viewing and searching texts and annotations
-* A JHU Shared Canvas viewer, updated from prototype
+**Extend data model from RRDL and DLMM, improve JHU SC prototype to create and manipulate annotations, leverage DC software for preservation**
+* Ability to add data to AoR site/archive
+* Search tools - search through printed text and annotations in original language and English
+  - Updated to use the latest version of Apache Lucene
+* For those annotations that reference a passage from another text, present the relevant passage (or full text) to the user
+* A viewer for presenting AoR data - present users with digital surrogates of each book, translations, transcriptions, etc
+* The viewer will allow users to compare multiple texts simultaneously and independently
 
-##Archaeology of Reading Website
-* User Annotations
-  * Transcription of text
-  * Translation of transcribed text
-  * Compare transcriptions from different manuscripts
-* Presentation
-  * View / manipulate images
-  * Compare multiple openings, related or not
-  * Open related texts relating to current text, based on cross-references in annotations
-  
-* Search
-  * Translations/transcriptions of original text
-  * Translations/transcriptions of annotations
-  * Search for images with particular properties
+______
 
-* Preservation
-  * Utilize Data Conservancy software?
+* Consolidate rare book and manuscript services into a single service for Shared Canvas.
+  - Roman de la Rose digital library
+  - Chrisine de Pizan digital library
+  - Kaiserchronik historical manuscripts
+  - Guillaume de Machaut manuscripts from BNF???
+  - Must have good documentation :)
+* Improve JHU SC viewer
+  - Development of SC image viewing capabilities
+  - Conceptualization and implementation of annotation capabilities and functionalities envisioned for the study of early modern annotated books
+* Tools for managing the archive including adding new data
+* Update FSI server to latest version
+* Ensure support for latest versions of IIIF image and presentation APIs
 
-* Editions
-  * Create a current "edition" of all annotations/transcriptions/translations/etc of a text
-  
-* Single Users
-  * Ability to create a user account
-  * Ability to save app state ("workspace") to be reloaded later (same computer or share with other users?)
-  * Create a reading list
-  * Record progress in an ePortfolio??????
-  * Save history of the different texts and images accessed
-  * Organize saved workspaces into folders / projects
-  * Create private annotations (accessible only to the one user that authored the annotation)
-  
-* Collaboration
-  * A user can tag an annotation
-  * A user can create a semantic link between annotations: a link from one annotation to another that contains information regarding the nature of the connection
-  * Create semantic links between an annotation and an external source (example: an article in JSTOR)
-  * Ability to convert long strings of related annotations into a forum post.
+----
 
-  
-## Roman de la Rose Digital Library
-Website functionality
-* Search through RRDL archive by keyword or category
-* Display various information as spreadsheet (available manuscripts, narrative sections, etc)
-* View openings of a manuscript
-* View high resolution images of a single page of a manuscript
-  
+###September 1, 2014: start
+
+###January 26, 2015: workshop in London
+- Completed 7 volumes, full transcription and translation
+
+###By February 28, 2015 end of first 6 months
+  - Update and refactor existing RRDL and DLMM code base to accommodate a diverse range of annotated book content and new use case functionalities
+    + Archive, workflow, website, API components
+	+ Current data model must be extended to handle specific use cases presented by AoR project and other projects planning to use Shared Canvas and IIIF, while maintaining current functionality
+	
+###After February 28, 2015
+  - Collaborate with SC community to decide how to handle common annotation types such as transcriptions and translations in order to facilitate links between different books or different annotations
+ 
+
+##Other concerns
+What is happening with the Systematic Assertion Model (SAM)? Sounds like it could be useful for annotation creation and editing.
+What will be the involvement between JHU and the other grant recipients, University College London (UCL)? Are they the ones responsible for the Humanities deliverables (12 manuscripts as Shared Canvas)
