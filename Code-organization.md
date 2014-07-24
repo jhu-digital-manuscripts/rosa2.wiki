@@ -1,4 +1,7 @@
 
+Group id: 
+Version: 
+
 * rosa-archive
  * rosa-archive-core
  * rosa-archive-model
