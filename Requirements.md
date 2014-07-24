@@ -1,3 +1,8 @@
+* [Archeology of Reading](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#from-the-aor-proposal)
+* [Roman de la Rose Digital Library](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#roman-de-la-rose-digital-library)
+* [Christine de Pizan Digital Scriptorium](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#christine-de-pizan-digital-scriptorium)
+* [Kaiserchronik](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#kaiserchronik-literature-and-history-in-the-german-middle-ages)
+
 ##From the AoR proposal:
 
 **Extend data model from RRDL and DLMM, improve JHU SC prototype to create and manipulate annotations, leverage DC software for preservation**
