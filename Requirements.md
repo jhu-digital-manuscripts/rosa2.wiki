@@ -40,5 +40,5 @@ ______
  
 
 ##Other concerns
-What is happening with the Systematic Assertion Model (SAM)? Sounds like it could be useful for annotation creation and editing.
-What will be the involvement between JHU and the other grant recipients, University College London (UCL)? Are they the ones responsible for the Humanities deliverables (12 manuscripts as Shared Canvas)
+- What is happening with the Systematic Assertion Model (SAM)? Sounds like it could be useful for annotation creation and editing.
+- What will be the involvement between JHU and the other grant recipients, University College London (UCL)? Are they the ones responsible for the Humanities deliverables (12 manuscripts as Shared Canvas)
