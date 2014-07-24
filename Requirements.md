@@ -1,8 +1,7 @@
-* [Archeology of Reading](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#from-the-aor-proposal)
 * <a href="#from-the-aor-proposal">Archaeology of Reading</a>
-* [Roman de la Rose Digital Library](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#roman-de-la-rose-digital-library)
-* [Christine de Pizan Digital Scriptorium](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#christine-de-pizan-digital-scriptorium)
-* [Kaiserchronik](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Requirements#kaiserchronik-literature-and-history-in-the-german-middle-ages)
+* <a href="#roman-de-la-rose-digital-library">Roman de la Rose Digital Library</a>
+* <a href="#christine-de-pizan-digital-scriptorium">Christine de Pizan Digital Scriptorium</a>
+* <a href="kaiserchronik-literature-and-history-in-the-german-middle-ages">Kaiserchronik</a>
 
 ##From the AoR proposal:
 
