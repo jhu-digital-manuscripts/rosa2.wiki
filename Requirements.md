@@ -146,3 +146,10 @@ use an internal project reference website (via an external Apple Server, hosted 
 web). All significant steps of each aspect of the project as well as the rolling GANTT charts from monthly business
 meetings will be stored there and made available by password to members of the team. The project will thus be
 incrementally archived and accessible at all times.
+
+Digital photos of all 49 manuscripts and fragments, codicological metadata on each, and tagged, searchable transcriptions
+of the 11 full manuscripts will appear on a completely open access basis in the Digital Library of Medieval Manuscripts. The
+dynamic client-side Javascript application written through the Google Web Toolkit loads metadata specifically requested by
+the user juxtaposed with an interactive page turning utility, enabling the display of metadata about a particular annotation
+immediately beside the appropriate page. The actual image display provides a smooth viewing experience for digitized
+rare books, enabling users to zoom into, and pan over, any digitized page within the collection.
