@@ -62,3 +62,47 @@ Website functionality
   - Donation
   - Blog
   - Contact Us
+
+----
+
+## Kaiserchronik: Literature and History in the German Middle Ages
+
+The broad aims of the project are: to produce a full edition of the German Kaiserchronik, the first vernacular verse chronicle
+of the European Middle Ages; to make its content and transmission available to a range of disciplines (literary studies,
+history, linguistic history); to use the text as a way of re-emphasizing the role of history in medieval literature and thus to
+open up new ways of thinking about the history of that literature in general; and to create impact for the text and subject
+area with publics both in the UK and in German-speaking Europe. 
+
+1. To produce a full edition of recensions A, B, C of the Kaiserchronik, on the basis of the complete transmission (50
+manuscripts, 11 full), in three volumes: Vol 1. Introduction and analysis (c. 300 pp.). Vol 2. Synoptic parallel edition with
+apparatus and English translation (c. 1200 pp.). Vol 3. Commentary, glossary and index (c. 300 pp.). Akademie Verlag,
+Berlin, has agreed to publish the text with all sections, bar the medieval original, in English to maximize the interdisciplinary
+audience.
+2. To produce an inexpensive student edition of recension A, with introduction, translation, a shorter commentary, and
+enhanced glossary, which will allow the text to be taught for the first time in a range of university courses. (Publisher:
+Akademie, with the same conditions as in 1.)
+3. To complete the digitization of the full manuscript transmission (c. three quarters of the total 5226 pages), and produce
+codicological metadata on all manuscripts and transcriptions of the 11 full manuscripts (with tagging of proper nouns). To
+make all of this available, open access, on the website of the Digital Library of Medieval Manuscripts, Sheridan Libraries,
+Johns Hopkins University, Baltimore, thus ensuring expert supervision, prestige, sustainability and the widest interational
+exposure; and also to link these results to the major German Handschriftencensus research tool.
+4. Completion of 2 PhD theses relating to the overall project, one on linguistic history or stylistics, the other on
+historiography in the late Middle Ages.
+5. To edit a special issue of the journal Digital Philology (Johns Hopkins University Press), which will set the Kaiserchronik
+alongside major projects in German and other philologies (e.g. Parzival/Bern, Roman de la Rose/Hopkins,
+Chrétien/Princeton, and Christine de Pizan/Berlin).
+6. To organize and host an international, interdisciplinary Kaiserchronik conference, drawn from a wide disciplinary base,
+and to edit a subsequent book (c. 300 pp.), which will appear in the series Beihefte zur Zeitschrift für deutsches Altertum
+(Hirzel Verlag, Stuttgart).
+7. To give invited talks and conference papers in the US/UK and Germany. Specifically to organize panels at 3 international
+conferences with established interdisciplinary credentials: the International Medieval Congress (Leeds), the International
+Medieval Congress (Kalamazoo), and the Medieval Chronicle Society Conference (European mainland).
+8. To carry out a range of impact initiatives in the UK, with particular emphasis on schools, public outreach and interaction
+with the media.
+9. As part of this, to organize a public event in the UK around leading post-war German film director and intellectual,
+Alexander Kluge, who has an active and long-standing interest in the Middle Ages.
+10. To carry out a range of impact initiatives in Germany, with an emphasis on the media, a television programme with Alexander Kluge, and (directly after the funding period, to coincide with the publication of the two editions), exhibitions in
+Regensburg and the Austrian National Library, Vienna. NB No funding is sought from the AHRC for German / Austrian
+impact.
+
+
