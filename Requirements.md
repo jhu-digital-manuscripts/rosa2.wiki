@@ -102,7 +102,22 @@ with the media.
 9. As part of this, to organize a public event in the UK around leading post-war German film director and intellectual,
 Alexander Kluge, who has an active and long-standing interest in the Middle Ages.
 10. To carry out a range of impact initiatives in Germany, with an emphasis on the media, a television programme with Alexander Kluge, and (directly after the funding period, to coincide with the publication of the two editions), exhibitions in
-Regensburg and the Austrian National Library, Vienna. NB No funding is sought from the AHRC for German / Austrian
-impact.
+Regensburg and the Austrian National Library, Vienna. NB No funding is sought from the AHRC for German / Austrian impact.
 
+
+The project deliverables are listed as some of the 'Objectives' on the main form, are described in more detail under
+'Dissemination' in the Case for Support, and are highlighted in bold on the timetable GANTT chart (see 1b). 7 forms part of
+our impact strategy. (NB Since not all Objectives are deliverables, both lists do not tally exactly.)
+In summary, these deliverables are:
+1. Full edition of recensions A, B, C of the Kaiserchronik in three volumes. (Publisher: Akademie Verlag, Berlin.)
+2. Student Edition of the Kaiserchronik, recension A, with introduction, translation, shorter commentary, and enhanced
+glossary (Publisher: Akademie Verlag, Berlin)
+3. Digitization of complete manuscript transmission (50 mss., 11 full), codicological metadata, and transcription of full
+manuscripts (with tagging of proper nouns). Host: Digital Library of Medieval Manuscripts, Sheridan Libraries, Johns
+Hopkins University, Baltimore.
+4. 2 PhD theses.
+5. Special issue of the journal Digital Philology (Johns Hopkins University Press, Baltimore)
+6. An international Kaiserchronik conference, with subsequent book publication in the series Beihefte zur Zeitschrift für
+deutsches Altertum (Hirzel Verlag, Stuttgart).
+7. Event with German film director and public intellectual Alexander Kluge, to be held in either London or Cambridg
 
