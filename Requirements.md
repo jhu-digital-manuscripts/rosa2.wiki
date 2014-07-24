@@ -65,6 +65,17 @@ Website functionality
 
 ----
 
+## Christine de Pizan Digital Scriptorium
+* Browse manuscripts by category: Repository, common name, current location, date, origin, type, number of illustrations, number of folios, and the presence of transcriptions
+* Search through Pizan archive by keyword
+* Advanced search by composing keywords restricted by category
+* Display a list of works as spreadsheet
+* View openings of a manuscript
+* View high resolution images of a single page of a manuscript
+* Choose between either flash based or JavaScript based image viewer
+
+----
+
 ## Kaiserchronik: Literature and History in the German Middle Ages
 
 The broad aims of the project are: to produce a full edition of the German Kaiserchronik, the first vernacular verse chronicle
