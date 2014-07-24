@@ -42,3 +42,23 @@ ______
 ##Other concerns
 - What is happening with the Systematic Assertion Model (SAM)? Sounds like it could be useful for annotation creation and editing.
 - What will be the involvement between JHU and the other grant recipients, University College London (UCL)? Are they the ones responsible for the Humanities deliverables (12 manuscripts as Shared Canvas)
+
+-----
+
+## Roman de la Rose Digital Library
+Website functionality
+* Browse manuscripts by category: Repository, common name, currently location, date, origin, type, number of illustrations, number of folios in the manuscript, and the presence of transcriptions
+* Search through RRDL archive by keyword or category
+* Advanced searches by composing keywords restricted by category using boolean operators
+* Display various information as spreadsheet (available manuscripts, narrative sections, etc)
+* View openings of a manuscript
+* View high resolution images of a single page of a manuscript
+* Choose between either flash based or JavaScript based image viewer
+* Change the text on the website between English and French
+* Display the following project information:
+  - Terms and Conditions
+  - Partners
+  - Project History
+  - Donation
+  - Blog
+  - Contact Us
