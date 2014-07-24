@@ -121,3 +121,28 @@ Hopkins University, Baltimore.
 deutsches Altertum (Hirzel Verlag, Stuttgart).
 7. Event with German film director and public intellectual Alexander Kluge, to be held in either London or Cambridg
 
+a. Content selection:
+The major electronic resource - which will be housed at the Digital Library of Medieval Manuscripts at Johns Hopkins
+University - will capture the complete transmission of the Kaiserchronik and make available transcriptions of all 11 full
+manuscripts: in this sense, there is no selection. However, selection is required in the choice of three main manuscripts.
+The criteria for selection are (a) quality of text; (b) date; (c) completeness of the ms. For an authoritative discussion, see
+Kurt Gärtner, 'Die Kaiserchronik und ihre Bearbeitungen', FS Nellmann (1995). We follow Gärtner's recommendations, but
+have selected a different manuscript for recension B (on the criteria just outlined); P, selected by Gärtner for his short
+sample because it is the oldest manuscript, is incomplete.
+b. Please outline and justify the data / file formats that you propose to use:
+Of the deliverables listed in 1c, that which requires most data/file information is (3) digitization. We are aware of, have
+consulted, and will follow the series of Guides to Good Practice developed by the Arts and Humanities Data Service
+(AHDS) (www.ahds.ac.uk/creating/guides). Specifically: German libraries and archives will deliver digitized images in TIFF.
+These institutions have much experience in the field, and standards and expectations will be finalized formally by telephone
+and in writing before digitization begins. Images will be captured - according to the newly updated best practice of the DFG
+- at real size, at 600dpi in 24-bit colour, and saved without compression in TIFF baseline 6.0. Sheridan Libraries will convert
+the images into JPEG. Transcriptions and metadata (which will use MARC and Dublin Core, standard formats for
+description and discovery) will be delivered to the Sheridan Libraries in TEI P5 compliant XML.
+c. Documenting the resource:
+The major documentation of the resource's outputs falls under deliverables 1-3 (as listed in 1c): full edition, student edition,
+website as part of the Digital Library of Medieval Manuscripts. These are discussed further under 4a-c.
+To facilitate, document, and order these resources and all other aspects of the project as it develops over five years, we will
+use an internal project reference website (via an external Apple Server, hosted at MML in Cambridge and networked to the
+web). All significant steps of each aspect of the project as well as the rolling GANTT charts from monthly business
+meetings will be stored there and made available by password to members of the team. The project will thus be
+incrementally archived and accessible at all times.
