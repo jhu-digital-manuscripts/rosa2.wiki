@@ -42,11 +42,11 @@ The FSI Image Server is a commercial image server with an HTTP API running on fs
 
 ## IIIF endpoint
 
-Implements 1.0 version of IIIF spec.
+Implements 1.0 version of IIIF spec by dispatching calls to FSI server.
 
 ## Shared canvas endpoint.
 
-Implements the Shared Canvas specification directly using JSON-LD to serialize the RDF. Each request results in metadata being loaded dynamically from a rosa manuscript site and then transformed to shared canvas and serialized to JSON-LD. This was done before the IIIF Presentation API was created.
+Implements the Shared Canvas specification directly using JSON-LD to serialize the RDF. Each request results in metadata being loaded dynamically from a rosa manuscript site and then transformed to shared canvas and serialized to JSON-LD. This was done before the IIIF Presentation API was created. There is a lot of code duplicated from the website module that is used to parse the metadata.
 
 ## Shared canvas test endpoint
 
