@@ -1,7 +1,7 @@
 API plus implementation for interacting with content.
 
 Group: rosa  
-Artifact: rosa-archive-model  
+Artifact: rosa-archive-core  
 Version: 2.0.0-SNAPSHOT
 
 ###Requirements:
