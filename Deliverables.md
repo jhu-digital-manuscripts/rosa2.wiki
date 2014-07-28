@@ -16,6 +16,8 @@
 
 ### DLMM
 
+### Machaut
+
 ## Shared canvas viewer
 
 ## IIIF image endpoint
