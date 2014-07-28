@@ -6,12 +6,15 @@ The framework will be refactored from the existing modules in the rosa repositor
 * Support existing file system content
 * Ease migration of content from a file system to a repository.
 * Unit test all public methods.
-* Separate model, API, and command line tool into modules.
+* Make model, API, and command line tool separate maven modules.
 * Javadoc on all classes and public methods.
 
 ## Code organization
 
-Group: rosa  
+The code is organized into a maven module containing submodules.
+
+Group: rosa
+Artifact: rosa-archive
 Version: 2.0.0-SNAPSHOT  
 Modules:  
 * rosa-archive-model
