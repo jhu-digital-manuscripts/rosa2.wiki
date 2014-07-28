@@ -24,16 +24,17 @@ The rose and pizan collections use the same file formats.
 ## Rose, Pizan
 
 The code is in rose-website and pizan-website. The shared code is in rosa-website-common
-Functionality and UI are similar. The skins are different. But they have some different pages with different functionality. Built on GWT. Runs on tomcat. The Rose and Pizan websites share a fair amount of code.
+Functionality and UI are similar. The skins are different. But they have some different pages with different functionality. Built on GWT. Runs on tomcat. The Rose and Pizan websites share a fair amount of code, but they were refactored to share code after the fact.
 
+A RPC service is used for searching a lucene index contained in the war.
+
+The maven poms for these sites invoke the rosa command line tool to generate data for inclusion into the war. This includes all sorts of metadata as well as a lucene index.
+
+The website code itself is not well organized. It started life using one of the first GWT releases and grew over time. It should be refactored to take advantage the new features and structured in a way which allows it to evolve more reasonably. 
 
 ## DLMM
 
-Static website linking to manuscript sites. Also hosts the shared canvas prototype viewer. Runs on tomcat.
-
-## Shared canvas viewer
-
-Based on GWT.
+Static website linking to manuscript sites. Also hosts the shared canvas prototype viewer. Runs on tomcat. The website is in a separate git repository.
 
 ## FSI Image server
 
@@ -53,4 +54,4 @@ Contains a small amount of test data with spatial information. This is needed be
 
 ## Shared canvas viewer.
 
-Based on GWT and HTML 5. Allows multiple independent panels to browse manuscript repositories exposed as shared canvas.
+Based on GWT and HTML 5. Allows multiple independent panels to browse manuscript repositories exposed as shared canvas. Some design info and documentation on JHU wiki. See [https://wiki.library.jhu.edu/x/vo7VAQ] for a postmortem.
