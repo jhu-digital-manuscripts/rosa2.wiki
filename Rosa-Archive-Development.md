@@ -1,14 +1,22 @@
 The rosa archive framework supports CRUD access to collections of digital book facsimiles on a file system through an API and a command line tool. The digital book content includes high resolution images and metadata. 
 
+The framework will be refactored from the existing modules in the rosa repository.
+
 ## Requirements
+* Support existing content
+* Unit test all public methods.
+* Separate model, API, and command line tool into modules.
+* Javadoc on all classes and public methods.
 
-### rosa-archive-model
+## Code organization
 
-### rosa-archive-core
-
-### rosa-archive-tool
+Group: rosa  
+Version: 2.0.0-SNAPSHOT  
+Modules:  
+* rosa-archive-model
+* rosa-archive-core
+* rosa-archive-tool
 
 ## Technology
-
 * Java 7
 * Use Apache Commons IO instead of homegrown utilities.
