@@ -1,6 +1,5 @@
-
-Group id: 
-Version: 
+Group id: rosa  
+Version: 2.0-SNAPSHOT
 
 * rosa-archive
  * rosa-archive-core
