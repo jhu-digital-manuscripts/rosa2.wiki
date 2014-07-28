@@ -19,6 +19,40 @@ A Java framework with a command line has been written to interact with this cont
 
 The rose and pizan collections use the same file formats.
 
+### Archive Command Line Tool
+Operations
+* update [-f] [-t threads] DERIVNAME ARCHIVENAME
+  * Options: 
+    * -f: force
+    * -t &lt;threads&gt;: specify number of threads to use
+* export-balaur-collection DIRECTORY
+* check-files NAME1 NAME2 ...
+* validate DERIVNAME ARCHIVENAME
+* check-bnf DERIVNAME ARCHIVENAME	
+* split-bnf CHECKSUMS BNF_DIRECTORY
+* create-descriptions-from-spreadsheet TEMPLATE_FILE SPREADSHEET_FILE OUTPUT_FILE
+* prepare-bnf OUTPUT_DIRECTORY BNF_DIRECTORY
+* move-bnf COLLECTION_DIRECTORY MANUSCRIPT_DIRECTORY
+* replace-imagetag-illus-title-ids 
+* conf-get COOKIE TYPE DESTINATION_DIRECTORY
+  * TYPE
+    * pages
+	* img
+	* trans
+	* nartag
+	* redtag
+	* perm
+	* desc
+	* bib
+* print-ms-file-names MANUSCRIPT_NAME NUM_FOLIOS
+* print-paginated-file-names MANUSCRIPT_NAME NUM_PAGES
+* print-reduced-tagging-template BOOK_ID NUM_FOLIOS
+* ls
+* list
+* rename-files CSV_MAP OLD_DIRECTORY NEW_DIRECTORY
+* import-files FILE1 ... 
+* test-narrative-mapping ARCHIVE_NAME USE_SYNCH_POINTS
+
 ## Websites
 
 ## Rose, Pizan
