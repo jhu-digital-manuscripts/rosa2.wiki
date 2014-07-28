@@ -13,9 +13,9 @@ The framework will be refactored from the existing modules in the rosa repositor
 
 The code is organized into a maven module containing submodules.
 
-Group: rosa
-Artifact: rosa-archive
-Version: 2.0.0-SNAPSHOT  
+Group: rosa  
+Artifact: rosa-archive  
+Version: 2.0.0-SNAPSHOT    
 Modules:  
 * rosa-archive-model
 * rosa-archive-core
