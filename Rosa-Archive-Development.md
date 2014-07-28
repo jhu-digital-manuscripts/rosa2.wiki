@@ -3,7 +3,8 @@ The rosa archive framework supports CRUD access to collections of digital book f
 The framework will be refactored from the existing modules in the rosa repository.
 
 ## Requirements
-* Support existing content
+* Support existing file system content
+* Ease migration of content from a file system to a repository.
 * Unit test all public methods.
 * Separate model, API, and command line tool into modules.
 * Javadoc on all classes and public methods.
