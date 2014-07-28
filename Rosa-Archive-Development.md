@@ -16,7 +16,7 @@ The code is organized into a maven module containing submodules.
 Group: rosa  
 Artifact: rosa-archive  
 Version: 2.0.0-SNAPSHOT    
-Modules:  
+Modules:
 * rosa-archive-model
 * rosa-archive-core
 * rosa-archive-tool
