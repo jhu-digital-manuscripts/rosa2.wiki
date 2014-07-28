@@ -1,7 +1,6 @@
+[[Rosa Archive Development]]
 
-[Rosa archive development]
+[[Rosa IIIF Development]]
 
-[Rosa IIIF development]
-
-[Rosa website development]
+[[Rosa Website Development]]
 
