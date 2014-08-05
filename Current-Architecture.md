@@ -53,6 +53,37 @@ Operations
 * import-files FILE1 ... 
 * test-narrative-mapping ARCHIVE_NAME USE_SYNCH_POINTS
 
+### Archive File System Structure
+
+Current archive file hierarchy
+- Top Level - Collection directory
+  - narrative_sections.csv 
+  - character_names.csv 
+  - illustration_titles.csv 
+  - missing_image.tif (Image to display for missing folios)
+  - missing.txt (all folios in the collection that are missing images)
+  - Zero or more directories containing individual manuscripts/books/etc. Directory name = ID
+    - Single image of each page. File names = &lt;ID&gt;.&lt;page&gt;.tif (ex: Walters143.034v.tif)
+	- &lt;ID&gt;.(endmatter|frontmatter).flyleaf.&lt;page&gt;.tif
+	- &lt;ID&gt;.binding.(frontcover|backcover).tif
+	- &lt;ID&gt;.(endmatter|frontmatter).pastedown.tif
+	- &lt;ID&gt;.crop.txt
+	- &lt;ID&gt;.description_en.xml &lt;ID&gt;.description_fr.xml
+	- &lt;ID&gt;.images.csv (name and dimensions of all images in a book)
+	- &lt;ID&gt;.images.crop.csv
+	- &lt;ID&gt;.imagetag.csv
+	- &lt;ID&gt;.nartag.csv
+	- &lt;ID&gt;.redtag.txt
+	- &lt;ID&gt;.permission_en.html &lt;ID&gt;.permission_fr.html
+	- &lt;ID&gt;.SHA1SUM
+	- (sometimes) &lt;ID&gt;.transcription.&lt;page&gt;.txt
+	- &lt;ID&gt;.transcription.xml
+	- &lt;ID&gt;.bnf.filemap.csv
+	- &lt;ID&gt;.bnf.foliation.xml
+	- &lt;ID&gt;bnf.MD5SUM
+	- (directory) cropped
+	  - cropped images
+
 ## Websites
 
 ## Rose, Pizan
