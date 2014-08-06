@@ -3,7 +3,7 @@ The code is organized into maven modules in the rosa2 repository. The file struc
 Group id: rosa  
 Version: 2.0.0-SNAPSHOT
 
-* rosa-archive
+* [rosa-archive](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rosa-Archive-Development)
  * rosa-archive-core
  * rosa-archive-model (GWT compatible)
  * rosa-archive-tool
