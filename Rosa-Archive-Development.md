@@ -24,3 +24,52 @@ Modules:
 ## Technology
 * Java 7
 * Use Apache Commons IO instead of homegrown utilities.
+
+# Archive code modules
+## Model
+Group: rosa  
+Artifact: rosa-archive-model  
+Version: 2.0.0-SNAPSHOT
+
+#### Requirements:
+  * Must be GWT compatible, model classes have to implement isSerializable, etc
+  * Encompass all preserved content
+  * Accommodate manuscripts, printed books, etc especially those from Archaeology of Reading
+  * Implement equals/hashCode appropriately
+  * Implement toString to help debugging
+  * Unit test public methods
+
+## Core api
+API plus implementation for interacting with content.
+
+Group: rosa  
+Artifact: rosa-archive-core  
+Version: 2.0.0-SNAPSHOT
+
+####Requirements:
+  * Build model from file system or stream
+  * Serialize to stream
+  * List all content
+  * Add content
+  * Check the "consistency" of content
+  * Verify bit level integrity of data
+  * Document all 
+
+## Tool
+Command line tool for handling data in the archive.
+
+Group: rosa  
+Artifact: rosa-archive-tool  
+Version: 2.0.0-SNAPSHOT
+
+####Requirements:
+  * list content
+  * check content
+  * verify content (bit check)
+  * add content
+  * create content? 
+  * metadata transforms?
+  * update checksums?
+  * guess image order and write file?
+  * document workflow ex: how do you add/create content?
+  * run all existing content
