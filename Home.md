@@ -1,7 +1,7 @@
 # Overview
 * [[Code Organization]]
-# Project planning
 
+# Project planning
 * [[Current Architecture]]
 * [[Deliverables]]
 * [[Design Outline]]
