@@ -65,13 +65,13 @@ Current archive file hierarchy
   - Zero or more directories containing individual manuscripts/books/etc. Directory name = ID
     - [[Rose File Naming]] for image names
     - &lt;ID&gt;.crop.txt
-    - &lt;ID&gt;.description_en.xml &lt;ID&gt;.description_fr.xml
+    - &lt;ID&gt;.description_(en|fr).xml
     - &lt;ID&gt;.images.csv (name and dimensions of all images in a book)
     - &lt;ID&gt;.images.crop.csv
     - &lt;ID&gt;.imagetag.csv
     - &lt;ID&gt;.nartag.csv
     - &lt;ID&gt;.redtag.txt
-    - &lt;ID&gt;.permission_en.html &lt;ID&gt;.permission_fr.html
+    - &lt;ID&gt;.permission_(en|fr).html
     - &lt;ID&gt;.SHA1SUM
     - (sometimes) &lt;ID&gt;.transcription.&lt;page&gt;.txt
     - &lt;ID&gt;.transcription.xml
