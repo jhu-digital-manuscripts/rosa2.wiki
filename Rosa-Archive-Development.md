@@ -17,9 +17,9 @@ Group: rosa
 Artifact: rosa-archive  
 Version: 2.0.0-SNAPSHOT    
 Modules:
-* [[rosa-archive-model]]
-* [[rosa-archive-core]]
-* [[rosa-archive-tool]]
+* [rosa-archive-model](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rosa-Archive-Development#model)
+* [rosa-archive-core](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rosa-Archive-Development#core-api)
+* [rosa-archive-tool](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rosa-Archive-Development#tool)
 
 ## Technology
 * Java 7
