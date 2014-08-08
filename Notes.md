@@ -2,3 +2,4 @@
 
 ### GWT
 * [Serialization](http://www.gwtproject.org/doc/latest/DevGuideServerCommunication.html)
+* [Client side logging](http://www.gwtproject.org/doc/latest/DevGuideLogging.html)
