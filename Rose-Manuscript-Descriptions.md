@@ -85,3 +85,34 @@ This section contains &lt;bibl&gt; and &lt;msDesc&gt; elements that describe dif
 ### &lt;text&gt; section
 
 In order to validate against the TEI schema, the manuscript description must have a &lt;text&gt; element with a &lt;body&gt; child element. In addition, the &lt;body&gt; element must have a &lt;div&gt; child element. The &lt;div&gt; &lt;/div&gt; should be empty unless we decide to enclose the entire TEI transcription within it.
+
+***
+
+### XML Description To Data Model Mapping
+The TEI description files are mapped to the BookMetadata object for metadata (and in the future, the BookDescription object for prose description).
+
+* date: *&lt;date&gt;*
+* yearStart: *&lt;date notBefore="yearStart INT"&gt;*
+* yearEnd: *&lt;date notAfter="yearEnd INT"&gt;*
+* currentLocation: &lt;msDesc&gt;&lt;msIdentifier&gt;&lt;*settlement*&gt;
+* repository: &lt;msDesc&gt;&lt;msIdentifier&gt;&lt;*repository*&gt;
+* shelfmark: &lt;msDesc&gt;&lt;msIdentifier&gt;&lt;*idno*&gt;
+* origin: &lt;bibl&gt;&lt;*pubPlace*&gt;
+* dimensions: combines *width* and *height* elements
+* width: &lt;bibl&gt;&lt;extent&gt;&dimensions&gt;&lt*width unit=".."*&gt;
+* height: &lt;bibl&gt;&lt;extent&gt;&dimensions&gt;&lt*height unit=".."*&gt;
+* numberOfIllustrations: &lt;bibl&gt;*&lt;note type="illustrations"&gt;*
+* numberOfPages: &lt;bibl&gt;&lt;extent&gt;*&lt;measure quantity="numberOfPages INT" unit=".."&gt;*
+* type: &lt;bibl&gt;*&lt;note type="format"&gt;*
+* commonName: &lt;bibl&gt;*&lt;note type="commonName"&gt;*
+* material: &lt;bibl&gt;*&lt;note type="material"&gt;*
+* texts: all in element &lt;msDesc&gt;&lt;msContents&gt;&lt;msItem n="INTEGER"&gt;
+  * linesPerColumn: *&lt;note type="linesPerColumn"&gt;*
+  * columnsPerPage: *&lt;note type="columnsPerFolio"&gt;*
+  * leavesPerGathering: *&lt;note type="leaversPerGathering"&gt;*
+  * NumberOfIllustrations: *&lt;note type="illustrations"&gt;*
+  * numberOfPages: *&lt;note type="folios"&gt;*
+  * id: *&lt;note type="textid"&gt;*
+  * title: *&lt;title&gt;*
+  * firstPage: *&lt;locus from="firstPage INT"&gt;*
+  * lastPage: *&lt;locus to="lastPage INT"&gt;*
