@@ -16,10 +16,10 @@ Version: 2.0.0-SNAPSHOT
 
 ### Components
 **Serializers** must:
-  - read(InputStream)
+  - read(InputStream, [container for errors {currently list of strings}])
   - write(ObjectToWrite, OutputStream)
   - Need a serializer for several of the model classes, though not all:
-    * BookCollection (how to handle missing.txt? leave it to the Book serializer)
+    * BookCollection
     * Book
     * IllustrationTitles
     * NarrativeSections
