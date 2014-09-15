@@ -33,7 +33,7 @@ Version: 2.0.0-SNAPSHOT
     * Permissions -> bookid.permissions_lang.html
     * Transcription -> transcription xml file
 
-**Store** (should it take a collection id as a constructor argument? or have only static methods)
+**Store** is able to manipulate the input streams from the archive.
   - listBookCollection
   - loadBookCollection(id)
   - loadBook(collectionId, bookId)
@@ -47,8 +47,10 @@ Version: 2.0.0-SNAPSHOT
 The first iteration will have only listing, loading, and checking implemented.
 
 **Checker**
-The checkers will check data consistency of things in the archive. References will be followed to ensure that all files that are referenced exist in the archive. Bit level checking will be done to ensure data integrity.
+The checkers will check data consistency of things in the archive. References will be followed to ensure that all files that are referenced exist in the archive. Bit level checking will be done to ensure data integrity. At a minimum, the checkers will have one method, `checkContent(T itemToCheck, ByteStreamGroup allInputStreams, boolean checkBits)`. 
 
-  - check these items only for: 
+  - check these items only for items, `T`: 
     * BookCollection
     * Book
+  - the ByteStreamGroup holds all of the input streams from the archive in order to check if files are readable and to check bit integrity.
+  - the boolean checkBits will denote whether or not bit integrity will be checked.
