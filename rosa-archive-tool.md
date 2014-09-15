@@ -14,4 +14,4 @@ Version: 2.0.0-SNAPSHOT
   * update checksums?
   * guess image order and write file?
   * document workflow ex: how do you add/create content?
-  * run all existing content
+  * ability to handle all existing content
