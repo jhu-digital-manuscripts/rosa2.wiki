@@ -26,4 +26,4 @@ Keeping in line with the first pass of the core APIs, the initial tool will simp
   * check _[options]_: check everything in the archive
   * check _[options]_ &lt;_collectionId_&gt; : check data in a collection
   * check _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : check data in a book
-    * **-bits** forces the tool to check bit integrity along with data consistency.
+    * **-checkBits** forces the tool to check bit integrity along with data consistency.
