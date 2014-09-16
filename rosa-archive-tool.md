@@ -12,3 +12,17 @@ Version: 2.0.0-SNAPSHOT
   * metadata transforms?
   * update checksums?
   * guess image order and write file?
+
+### Tool
+**First pass**
+
+Keeping in line with the first pass of the core APIs, the initial tool will simply read and validate the data already present in the archive. The following operations will be available:
+
+* list
+  * list: list all book collections in the archive
+  * list &lt;_collectionId_&gt; : list all books in the collection
+  * list &lt;_collectionId_&gt; &lt;_bookId_&gt; : list all items in the book
+* check
+  * check : check everything in the archive
+  * check &lt;_collectionId_&gt; : check data in a collection
+  * check &lt;_collectionId_&gt; &lt;_bookId_&gt; : check data in a book
