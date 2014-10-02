@@ -13,8 +13,8 @@
 * *Binding*
   * MS_ID . binding . BINDING_LABEL . IMAGE_EXTENSION
 * *Frontmatter*
-  * MS_ID . fontmatter . flyleaf . FLYLEAF_NUMBER r|v . IMAGE_EXTENSION
-  * MS_ID . fontmatter . MATTER_LABEL . IMAGE_EXTENSION
+  * MS_ID . frontmatter . flyleaf . FLYLEAF_NUMBER r|v . IMAGE_EXTENSION
+  * MS_ID . frontmatter . MATTER_LABEL . IMAGE_EXTENSION
 * *Endmatter*
   * MS_ID . endmatter . flyleaf . FLYLEAF_NUMBER r|v . IMAGE_EXTENSION
   * MS_ID . endmatter . MATTER_LABEL . IMAGE_EXTENSION
