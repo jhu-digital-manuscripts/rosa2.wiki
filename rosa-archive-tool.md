@@ -22,9 +22,14 @@ Keeping in line with the first pass of the core APIs, the initial tool will simp
   * list: list all book collections in the archive
   * list &lt;_collectionId_&gt; : list all books in the collection
   * list &lt;_collectionId_&gt; &lt;_bookId_&gt; : list all items in the book
-  * **-showErrors** flag, if present, the tool will show any errors encountered while processing the list command
+    * **-showErrors** flag, if present, the tool will show any errors encountered while processing the list command
 * check
   * check _[options]_: check everything in the archive
   * check _[options]_ &lt;_collectionId_&gt; : check data in a collection
   * check _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : check data in a book
     * **-checkBits** forces the tool to check bit integrity along with data consistency.
+* update (update checksum info) If a file in the archive has been touched since the last checksum update, the checksum will be recalculated and updated in the SHA1SUM file. If the SHA1SUM file does not exist, then it will be created and the checksums for all files in the directory will be added.
+  * update _[options]_ : update checksums of the whole archive
+  * update _[options]_ &lt;_collectionId_&gt; : update checksums for collection and all books in the collection
+  * update _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : update checksums for the book
+    * **-force** flag will force update all checksum values.
