@@ -33,3 +33,8 @@ Keeping in line with the first pass of the core APIs, the initial tool will simp
   * update _[options]_ &lt;_collectionId_&gt; : update checksums for collection and all books in the collection
   * update _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : update checksums for the book
     * **-force** flag will force update all checksum values.
+* update image lists
+  * update-image-list _[options]_ : update image lists for all books in all collections
+  * update-image-list _[options]_ &lt;_collectionId_&gt; : update all image lists for the collection
+  * update-image-list _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : update image list for the book
+    * **-force** forces the tool to overwrite any existing image lists. This flag must be used if a book already contains an image list, as the tool will not overwrite by default.
