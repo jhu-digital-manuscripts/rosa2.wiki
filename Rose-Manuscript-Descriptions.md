@@ -99,8 +99,8 @@ The TEI description files are mapped to the BookMetadata object for metadata (an
 * shelfmark: &lt;msDesc&gt;&lt;msIdentifier&gt;&lt;*idno*&gt;
 * origin: &lt;bibl&gt;&lt;*pubPlace*&gt;
 * dimensions: combines *width* and *height* elements
-* width: &lt;bibl&gt;&lt;extent&gt;&dimensions&gt;&lt*width unit=".."*&gt;
-* height: &lt;bibl&gt;&lt;extent&gt;&dimensions&gt;&lt*height unit=".."*&gt;
+* width: &lt;bibl&gt;&lt;extent&gt;&lt;dimensions&gt;&lt;*width unit=".."*&gt;
+* height: &lt;bibl&gt;&lt;extent&gt;&lt;dimensions&gt;&lt;*height unit=".."*&gt;
 * numberOfIllustrations: &lt;bibl&gt;*&lt;note type="illustrations"&gt;*
 * numberOfPages: &lt;bibl&gt;&lt;extent&gt;*&lt;measure quantity="numberOfPages INT" unit=".."&gt;*
 * type: &lt;bibl&gt;*&lt;note type="format"&gt;*
