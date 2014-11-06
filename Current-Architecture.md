@@ -81,6 +81,10 @@ Current archive file hierarchy
     - (directory) cropped
       - cropped images
 
+Required files: 
+* In collection: narrative_sections.csv, illustration_titles.csv, character_names.csv, missing.tif
+* In book: descriptions, images.csv, permissions, SHA1SUM
+
 ## Websites
 
 ## Rose, Pizan
