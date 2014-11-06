@@ -38,3 +38,8 @@ Keeping in line with the first pass of the core APIs, the initial tool will simp
   * update-image-list _[options]_ &lt;_collectionId_&gt; : update all image lists for the collection
   * update-image-list _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : update image list for the book
     * **-force** forces the tool to overwrite any existing image lists. This flag must be used if a book already contains an image list, as the tool will not overwrite by default.
+* crop-images (opertions will also generate an image list of the cropped images)
+  * crop-images _[options]_ : crop images in all books in all collections
+  * crop-images _[options]_ &lt;_collectionId_&gt; : crop images for all books in the collection
+  * crop-images _[options]_ *lt;_collectionId_&gt; &lt;_bookId_&gt; : crop all images in the book
+    * **-force** : force the tool to crop book images, overwriting any existing cropped images. Any existing cropped image lists will be overwritten.
