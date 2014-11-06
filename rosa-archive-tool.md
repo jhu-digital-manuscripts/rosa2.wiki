@@ -41,5 +41,5 @@ Keeping in line with the first pass of the core APIs, the initial tool will simp
 * crop-images (opertions will also generate an image list of the cropped images)
   * crop-images _[options]_ : crop images in all books in all collections
   * crop-images _[options]_ &lt;_collectionId_&gt; : crop images for all books in the collection
-  * crop-images _[options]_ *lt;_collectionId_&gt; &lt;_bookId_&gt; : crop all images in the book
+  * crop-images _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : crop all images in the book
     * **-force** : force the tool to crop book images, overwriting any existing cropped images. Any existing cropped image lists will be overwritten.
