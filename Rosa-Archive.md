@@ -1,6 +1,4 @@
-The Rosa archive was initial built around a single collection of manuscripts, the Roman de la Rose collection. The Rose was written primarily by two authors across forty years, but was also extended by many different writers over the following few centuries. The poem was copied many times over the centuries, but being based off the same core content, they share many characteristics. The archive structure was born out of this.
-
-The archive structure has been adapted from its original form to accomodate new collections, such as the manuscripts in the Pizan collection, and heavily annotated early printed books in the Archaeology of Reading collection.
+The archive structure has been adapted from its original form of containing only a single collection (Roman de la Rose) to accomodate new collections, such as the manuscripts in the Pizan collection, and heavily annotated early printed books in the Archaeology of Reading collection.
 
 ## Archive
 The archive base directory contains directories for each collection. If any other files exist in this directly, they will have no effect on the rest of the data. 
