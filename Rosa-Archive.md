@@ -33,7 +33,7 @@ In each manuscript directory, some files are required, while others are optional
 
 Required:
  * **Image list** _(MSID.images.csv)_ : a CSV document that holds a list of all image names along with its width and height in pixels.
- * **Description** _(MSID.description_language.xml)_ : an XML document in a particular language. This document contains prose description of the manuscript along with structural metadata. There must be one description file for each supported language.
+ * **[[Description]](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rosa-Archive-Book-Description)** _(MSID.description_language.xml)_ : an XML document in a particular language. This document contains prose description of the manuscript along with structural metadata. There must be one description file for each supported language.
  * **Permission** _(MSID.permission_language.html)_ : an HTML document with a permission statement allowing us to use this manuscript. This can contain only an HTML snippet.
  * **Checksums** _(MSID.SHA1SUM)_ : file holding checksum information for all files in this directory. Each line of this file must contain a file name and its current SHA-1 checksum value.
  * **Images** : image files as TIFF images. They follow a strict naming convention, as seen in the [Rosa File Naming page](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rose-File-Naming)
