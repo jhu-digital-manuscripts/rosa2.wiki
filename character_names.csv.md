@@ -8,8 +8,10 @@
 
 As a Comma Separated Value document (CSV):  
 ```
-ID,Site Name,French variant,english name  
-1,name,name 1,name 2  
-2,name,"name 1, n1, nn",name 2  
+ID,Site name,French variant,English name
+1,Adonis,Adonys,Adonis
+2,L'Amans,"Amans, Amant","Lover, Dreamer"
+3,Amis,"Ami, Amys",Friend
+4,Amors,"Amour, Amor, Amours","God of Love, Love"
 ...
 ```
