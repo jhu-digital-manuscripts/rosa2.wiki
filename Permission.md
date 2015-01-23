@@ -1,0 +1,1 @@
+A simple HTML document or snippet containing attribution statements for this book.
