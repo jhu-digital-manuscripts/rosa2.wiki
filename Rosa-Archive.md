@@ -21,7 +21,7 @@ The archive base directory contains directories for each collection. If any othe
 
 ## Collection
 In each collection directory, there live separate directories for each manuscript. Outside of the manuscript, several files hold information that is shared between all manuscripts. These files are required for all collections.
- * **character_names.csv** : a CSV (comma separated value) document containing characters that appear in the Rose poem, with different variations in spelling. Character id number, "Site name", French variant, English name
+ * **[character_names.csv](https://github.com/jhu-digital-manuscripts/rosa2/wiki/character_names.csv)** : a CSV (comma separated value) document containing characters that appear in the Rose poem, with different variations in spelling. Character id number, "Site name", French variant, English name
  * **illustration_titles.csv** : a CSV document mapping simple IDs to fill titles of illustrations that appear in many Rose manuscripts. Image ID number, Title
  * **narrative_sections.csv** : a CSV document containing information about different narrative sections in the Rose poems. Section, Lines, Lecoy, Description
  * **config.properties** : a properties file that includes relevant configuration information, such as the supported languages for the collection
