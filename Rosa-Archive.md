@@ -23,10 +23,10 @@ The archive base directory contains directories for each collection. If any othe
 In each collection directory, there live separate directories for each manuscript. Outside of the manuscript, several files hold information that is shared between all manuscripts. These files are required for all collections.
  * **[character_names.csv](https://github.com/jhu-digital-manuscripts/rosa2/wiki/character_names.csv)** : a CSV (comma separated value) document containing characters that appear in the Rose poem, with different variations in spelling. Character id number, "Site name", French variant, English name
  * **[[illustration_titles.csv]]** : a CSV document mapping simple IDs to fill titles of illustrations that appear in many Rose manuscripts. Image ID number, Title
- * **narrative_sections.csv** : a CSV document containing information about different narrative sections in the Rose poems. Section, Lines, Lecoy, Description
- * **config.properties** : a properties file that includes relevant configuration information, such as the supported languages for the collection
+ * **[[narrative_sections.csv]]** : a CSV document containing information about different narrative sections in the Rose poems. Section, Lines, Lecoy, Description
+ * **[[config.properties]]** : a properties file that includes relevant configuration information, such as the supported languages for the collection
  * **missing_image.tif** : a placeholder image that should be displayed if a folio is missing.
- * **.SHA1SUM** : checksum information about the files in this directory.
+ * **[[.SHA1SUM]]** : checksum information about the files in this directory.
 
 ## Manuscript (or book)
 In each manuscript directory, some files are required, while others are optional. The name of a manuscript directory defines its manuscript ID (MSID). These files must follow a certain naming scheme in order to be identified by our tools. All files should use MSID as a prefix on its file name (MSID.filename.extension).
