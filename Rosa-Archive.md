@@ -1,5 +1,20 @@
 The archive structure has been adapted from its original form of containing only a single collection (Roman de la Rose) to accomodate new collections, such as the manuscripts in the Pizan collection, and heavily annotated early printed books in the Archaeology of Reading collection.
 
+```
+ARCHIVE/
+   |
+   | --- COLLECTION1/
+   |        | --- <required files>
+   |        | --- BOOK1/
+   |        | --- BOOK2/
+   |       ...      | --- <images>
+   |                | --- <other files>
+   |
+   | --- COLLECTION2/
+  ...       |
+           ...
+```
+
 ## Archive
 The archive base directory contains directories for each collection. If any other files exist in this directly, they will have no effect on the rest of the data. 
 
@@ -24,6 +39,7 @@ Required:
  
 Optional:
  * **Cropped image list** _(MSID.images.crop.csv_) : a CSV document that holds a list of all cropped image names along with the image width and height in pixels
+ * **Cropped image directory** _(cropped)_ : a directory containing the cropped images. This directory should be here if the cropped image list is present.
  * **Image/Illustration tagging** _(MSID.imagetag.csv)_ : a CSV document containing information about the illustrations that appear in the manuscript. This information is as follows: illustration id, Folio it appears on, Illustration title, Textual elements, Initials, Characters, Costume, Objects, Landscape, Architecture, Other. Illustration titles in this document contain IDs that point to 'illustration_titles.csv' found in the collection directory.
  * **Narrative tagging** _(MSID.nartag.csv)_ : a CSV document with information about the different narrative sections that appear in the manuscript. Parts of this data will point back to 'narrative_sections.csv' found in the collection directory.
  * **Reduced tagging** _(MSID.redtag.txt)_ : a text file with scholarly tagging of the manuscript.
