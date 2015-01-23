@@ -2,8 +2,10 @@
 <tr>
 <th>ID</th><th>site name</th><th>french variant</th><th>english name</th>
 </tr>
-<tr><td>1</td><td>name</td><td>name 1</td><td>name 2</td></tr>
-<tr><td>2</td><td>name</td><td>name 1, n1, nn</td><td>name 2</td></tr>
+<tr><td>1</td><td>Adonis</td><td>Adonys</td><td>Adonis</td></tr>
+<tr><td>2</td><td>L'Amans</td><td>Amans, Amant</td><td>Lover, Dreamer</td></tr>
+<tr><td>3</td><td>Amis</td><td>Ami, Amys</td><td>Friend</td></tr>
+<tr><td>4</td><td>Amors</td><td>Amour, Amor, Amours</td><td>God of Love, Love</td></tr>
 </table>
 
 As a Comma Separated Value document (CSV):  
