@@ -1,4 +1,4 @@
-A CSV file that lists the image file name, width in pixels, height in pixels. Column headers are not included.
+A CSV file that lists the image file name, width in pixels, height in pixels in reading order. Column headers are not included.
 
 ```
 LudwigXV7.binding.frontcover.tif,3976,5499
