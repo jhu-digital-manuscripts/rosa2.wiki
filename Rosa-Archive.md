@@ -14,6 +14,7 @@ ARCHIVE/
   ...       |
            ...
 ```
+[[Importing Data Into the Archive]]
 
 ## Archive
 The archive base directory contains directories for each collection. If any other files exist in this directly, they will have no effect on the rest of the data. 
