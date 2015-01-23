@@ -39,7 +39,7 @@ Required:
  * **Images** : image files as TIFF images. They follow a strict naming convention, as seen in the [Rosa File Naming page](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rose-File-Naming)
  
 Optional:
- * **Cropped image list** _(MSID.images.crop.csv_) : a CSV document that holds a list of all cropped image names along with the image width and height in pixels
+ * **Cropped [image list](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Image-list)** _(MSID.images.crop.csv_) : a CSV document that holds a list of all cropped image names along with the image width and height in pixels
  * **Cropped image directory** _(cropped)_ : a directory containing the cropped images. This directory should be here if the cropped image list is present.
  * **[[Image/Illustration tagging]]** _(MSID.imagetag.csv)_ : a CSV document containing information about the illustrations that appear in the manuscript. This information is as follows: illustration id, Folio it appears on, Illustration title, Textual elements, Initials, Characters, Costume, Objects, Landscape, Architecture, Other. Illustration titles in this document contain IDs that point to 'illustration_titles.csv' found in the collection directory.
  * **[[Narrative tagging]]** _(MSID.nartag.csv)_ : a CSV document with information about the different narrative sections that appear in the manuscript. Parts of this data will point back to 'narrative_sections.csv' found in the collection directory.
