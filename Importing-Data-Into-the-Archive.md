@@ -1,3 +1,9 @@
+You can get the tool by building it with Maven from source. Maven and Git are needed to grab the code and build the tool. The external program [ImageMagick](http://www.imagemagick.org/) needs to be installed in order to successfully build and use the tool.
+ 1. Grab the code from Github using Git: <br/>`git clone https://github.com/jhu-digital-manuscripts/rosa2.git`
+ 1. From within the newly created _rosa2_ directory, install the code using Maven. <br/> `mvn install` <br/> Once this command completes successfully, the tool's executable JAR will be located at `rosa-archive/rosa-archive-tool/target/tool.jar
+
+Once you have the JAR, you can start using it to aid in the import process. A list of commands can be found at <https://github.com/jhu-digital-manuscripts/rosa2/wiki/rosa-archive-tool>
+
  * External images must be copied to the CIS.
    * rosecollection, biblehistoriale - roheryn.mse.jhu.edu:/sam4/
    * aorcollection, pizancollection - roheryn.mse.jhu.edu:/sam2/
