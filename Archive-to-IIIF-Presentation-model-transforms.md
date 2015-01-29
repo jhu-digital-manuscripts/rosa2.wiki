@@ -69,6 +69,10 @@ BookImage
 ```
 The Canvas will always have at least one image associated with it. If the image is not present in the archive, this image will be the `missing_image.tif` from the collection. The presence of a reference to an annotation list for 'other content' is determined by the presence of illustrations on the page and the presence of AoR data for the page.
 
+## Image tagging and AoR data to Annotations
+The default annotation list attached to canvases are named according to the page number it is associated with, EX: 001r.all, 002v.all, etc. The _.all_ designation means that all annotations are included, except images. All annotations include tagging for illustrations on a page and all AoR data. All of these are transformed into text annotations that can be displayed on the canvas.
+
+
 
 
 
