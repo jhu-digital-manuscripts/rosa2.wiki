@@ -48,8 +48,9 @@ Book                                  Manifest
   - permissions                         - Manifest attribution statement
   - AoR data                            - used to generate annotations while building annotation lists
 ```
+The Manifest is used to represent an entire book. It embeds all canvases inside a single sequence. This is the best place to attach book metadata.
 
-## ImageList to Sequence
+## ImageList to Sequence, Range
 ```
 Book/ImageList                       Sequence
                                        - label = "reading-order"
@@ -58,6 +59,8 @@ Book/ImageList                       Sequence
   - each BookImage                     - a Canvas
 ```
 The sequence defines all of the images that will be viewable and in what order to view them. The image list in each book contains all relevant images for the book and has a definite ordering to those images. It is a natural transformation between the archive image list and the presentation sequence. This transform will generate the only sequence for these books.
+
+The manifest can have other structures outside of the main sequence, such as ranges. A range is similar to a sequence, in that it lists canvases that are related to each other in some way. It is a logical grouping of canvases, as opposed to a list specifying order. Ranges can overlap one another and contain fragments of canvases. The names of the images in an image list is used to generate several ranges that can be used to navigate through the canvases more effectively. An obvious use of ranges is a table of contents, where there exists a range for each section in the table of contents. These ranges are created by taking advantage of the image naming scheme of the archive.
 
 ## BookImage to Canvas
 ```
