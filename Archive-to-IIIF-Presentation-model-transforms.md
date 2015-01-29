@@ -1,0 +1,52 @@
+## Store to Top Collection
+```
+Store.listCollections()   ---->    (top) Collection
+```
+At the top level, there exists the archive, which is not directly modeled in _rosa-archive-model_. Instead, it is given to the `Store` on initialization. All of the collections are held in the archive, and accessible through the Store. A list of all collections is kept in the top level `Collection` in the _rosa-iiif-presentation-model_. This is a regular Collection object always has a label, 'top' and holds a list of URIs pointing to the other Collections.
+
+## BookCollection to Collection
+```
+BookCollection                     Collection
+  - list of books                    - list of Manifests
+  - list of languages                - supported languages in TextValue
+  - missing_image.tif                - (used for substitute images in Manifests)
+  - narrative_sections.csv           - ()
+  - illustration_titles.csv          - (used to generate annotations for illustrations in Manifests)
+  - character_names.csv              - (used to generate annotations for illustrations in Manifests)
+```
+Each `BookCollection` in the Store has a list of books, which is turned into a list of URIs pointing to a Manifest for each book. The rest of the data is shared between all the books and is used while transforming Books into Manifests plus related objects.
+
+## Book to Manifest
+```
+Book                                  Manifest
+  - book collection ID + book ID        - URL ID
+  - image / cropped images              - Sequence
+  - illustration tagging                - used to generate annotations while generating annotation lists
+  - book metadata                       - used to fill in Manifest data
+      - common name                         - manifest label
+      - repository + shelfmark              - manifest description
+      - other metadata                      - manifest metadata map
+  - permissions                         - Manifest attribution statement
+  - AoR data                            - used to generate annotations while building annotation lists
+                                        - type = sc:Manifest
+                                        - viewing direction = left-to-right
+                                        - default sequence = the only sequence generated
+                                        - thumbnail = thumbnail of the generated sequence
+                                        - ranges set according to image names, illustrations, etc
+```
+
+## ImageList to Sequence
+```
+Book/ImageList                       Sequence
+  - book collectio ID + book ID        - URL ID
+  - each BookImage                     - a Canvas
+                                       - label = "reading-order"
+                                       - starting canvas = first content page
+```
+The sequence defines all of the images that will be viewable and in what order to view them. The image list in each book contains all relevant images for the book and has a definite ordering to those images. It is a natural transformation between the archive image list and the presentation sequence. This transform will generate the only sequence for these books.
+
+
+
+
+
+
