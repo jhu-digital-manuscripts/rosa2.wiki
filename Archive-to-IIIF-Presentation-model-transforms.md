@@ -33,6 +33,7 @@ Each `BookCollection` in the Store has a list of books, which is turned into a l
 ```
 Book                                  Manifest
                                         - type = sc:Manifest
+                                        - viewing hint = paged
                                         - viewing direction = left-to-right
                                         - default sequence = the only sequence generated
                                         - thumbnail = thumbnail of the generated sequence
@@ -58,6 +59,15 @@ Book/ImageList                       Sequence
 ```
 The sequence defines all of the images that will be viewable and in what order to view them. The image list in each book contains all relevant images for the book and has a definite ordering to those images. It is a natural transformation between the archive image list and the presentation sequence. This transform will generate the only sequence for these books.
 
+## BookImage to Canvas
+```
+Book                                 Canvas
+  - image tagging                      - possible text annotations on the canvas
+BookImage                            
+  - width/height                       - dimensions of the canvas
+  - ID/is missing?                     - default image to display
+```
+The Canvas will always have at least one image associated with it. If the image is not present in the archive, this image will be the `missing_image.tif` from the collection. The presence of a reference to an annotation list for 'other content' is determined by the presence of illustrations on the page and the presence of AoR data for the page.
 
 
 
