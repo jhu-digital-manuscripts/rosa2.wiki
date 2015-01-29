@@ -55,7 +55,7 @@ The Manifest is used to represent an entire book. It embeds all canvases inside 
 Book/ImageList                       Sequence
                                        - label = "reading-order"
                                        - starting canvas = first content page
-  - book collectio ID + book ID        - URL ID
+  - book collection ID + book ID        - URL ID
   - each BookImage                     - a Canvas
 ```
 The sequence defines all of the images that will be viewable and in what order to view them. The image list in each book contains all relevant images for the book and has a definite ordering to those images. It is a natural transformation between the archive image list and the presentation sequence. This transform will generate the only sequence for these books.
