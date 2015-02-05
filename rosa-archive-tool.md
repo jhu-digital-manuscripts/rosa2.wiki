@@ -14,9 +14,6 @@ Version: 2.0.0-SNAPSHOT
   * guess image order and write file?
 
 ### Tool
-**First pass**
-
-Keeping in line with the first pass of the core APIs, the initial tool will simply read and validate the data already present in the archive. The following operations will be available:
 
 * list
   * list: list all book collections in the archive
