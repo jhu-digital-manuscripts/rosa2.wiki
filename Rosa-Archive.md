@@ -17,7 +17,7 @@ ARCHIVE/
 [[Importing Data Into the Archive]]
 
 ## Archive
-The archive base directory contains directories for each collection. If any other files exist in this directly, they will have no effect on the rest of the data. 
+The archive base directory contains directories for each collection. If any other files exist in this directory, they will have no effect on the rest of the data. 
 
 ## Collection
 In each collection directory, there live separate directories for each manuscript. Outside of the manuscript, several files hold information that is shared between all manuscripts. These files are required for all collections.
