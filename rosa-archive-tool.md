@@ -43,3 +43,12 @@ Keeping in line with the first pass of the core APIs, the initial tool will simp
   * crop-images _[options]_ &lt;_collectionId_&gt; : crop images for all books in the collection
   * crop-images _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : crop all images in the book
     * **-force** : force the tool to crop book images, overwriting any existing cropped images. Any existing cropped image lists will be overwritten.
+* file-map - generate a file map useful for renaming files to fit the archive naming standards. Note, this is a best guess based on user input, so it may need to be edited by hand after it is generated. NOTE that if any misc images are present, they MUST be edited by hand after generation in order to give them a proper label.
+  * file-map &lt;_collectionId_&gt; &lt;_bookId_&gt; : interactively generate a file map for the book
+* validate-xml - validate AoR transcription data against a schema
+  * validate-xml &lt;_collectionId_&gt;
+  * validate-xml &lt;_collectionId_&gt; &lt;_bookId_&gt;
+* rename-images - after a file map is generated, images can be renamed according to the mapping.
+  * rename-images &lt;_collectionId_&gt; &lt;_bookId_&gt;
+* rename-transcriptions - AoR transcriptions can be renamed (and the filename attribute changed accordingly) following the file map.
+  * rename-transcriptions &lt;_collectionId_&gt; &lt;_bookId_&gt;
