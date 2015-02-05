@@ -1,6 +1,8 @@
 # Overview
 * [[Code Organization]]
 * [[Rosa Archive]]
+* [Importing data](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Importing-Data-Into-the-Archive)
+* [Rosa archive tool](https://github.com/jhu-digital-manuscripts/rosa2/wiki/rosa-archive-tool)
 * [Transforms](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Archive-to-IIIF-Presentation-model-transforms)
 
 # Project planning
