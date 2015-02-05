@@ -9,12 +9,13 @@ Version: 2.0.0-SNAPSHOT
  * rosa-archive-tool
 * rosa-iiif
  * rosa-iiif-image-model (GWT compatible)
- * rosa-iiif-present-model (GWT compatible)
- * rosa-iiif-core (separate for image/present?)
+ * rosa-iiif-presentation-model (GWT compatible)
+ * rosa-iiif-image-core
  * rosa-iiif-image-endpoint
- * rosa-iiif-present-endpoint
- * rosa-iiif-present-viewer
+ * rosa-iiif-presentation-endpoint
+ * rosa-iiif-presentation-core
 * rosa-website
+ * rosa-mirador-website (London demo instance of Mirador)
  * rosa-website-app
  * rosa-website-model (GWT compatible)
  * rosa-website-core
