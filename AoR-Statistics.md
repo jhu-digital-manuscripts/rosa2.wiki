@@ -10,22 +10,21 @@ The spreadsheets are just tables written in CSV (comma separated value) format w
 
 The books table has columns in the following order:
 
-* book
-* marginalia
-* marginalia_words
-* underlines
-* underline_words
-* marks
-* symbols
-* drawings
-* numerals
-* books
-* people
-* locations
+* **book** Identifier for the book (directory name)
+* **marginalia** Number of marginalia
+* **marginalia_words* Number of words in marginalia.
+* **underlines** Number of underlines
+* **underline_words** Number of words underlined
+* **marks** 
+* **symbols**
+* **drawings**
+* **numerals**
+* **books**
+* **people**
+* **locations**
 
-
-
-
+When counting words, each sequence of characters separated by white space is considered a word.
 ## BOOK.csv
 
+The name of the file is the directory name holding the book.
 The table is the same as books.csv except the first column is the page.
