@@ -46,6 +46,9 @@ Version: 2.0.0-SNAPSHOT
   * validate-xml &lt;_collectionId_&gt;
   * validate-xml &lt;_collectionId_&gt; &lt;_bookId_&gt;
 * rename-images - after a file map is generated, images can be renamed according to the mapping.
-  * rename-images &lt;_collectionId_&gt; &lt;_bookId_&gt;
+  * rename-images _[ -R | -I ]_ &lt;_collectionId_&gt; &lt;_bookId_&gt;
+    * -R  --reverse : rename items according to the reverse relationship in the file map.
+    * -I --change-id : change only the book ID part of the image names to match the book ID of the book.
 * rename-transcriptions - AoR transcriptions can be renamed (and the filename attribute changed accordingly) following the file map.
-  * rename-transcriptions &lt;_collectionId_&gt; &lt;_bookId_&gt;
+  * rename-transcriptions _[ -R ]_ &lt;_collectionId_&gt; &lt;_bookId_&gt;
+    * -R  --reverse : rename items according to the reverse relationship in the file map.
