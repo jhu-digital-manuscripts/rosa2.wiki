@@ -8,7 +8,7 @@ The spreadsheets are just tables written in CSV (comma separated value) format w
 
 ## books.csv
 
-The books table has columns in the following order:
+The books table has columns with the specified headers in the following order:
 
 * **book** Identifier for the book (directory name)
 * **marginalia** Number of marginalia
