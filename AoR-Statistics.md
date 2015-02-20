@@ -4,6 +4,28 @@ Given a set of directories containing AoR XML transcription files, the tool repo
 
 # Generated spreadsheets
 
-book,marginalia,marginalia_words,underlines,underline_words,marks,symbols,drawings,numerals,books,people,locations
-    Livy,486,10913,11688,38203,5003,532,0,31,70,760,47,
-    Castiglione,92,645,116,356,48,0,0,0,16,53,4,
+The spreadsheets are just tables written in CSV (comma separated value) format which can be read by any spreadsheet program. They are also simple enough to just look at in a text editor. Each row has values separated by commas and a row ends in a newline.
+
+## books.csv
+
+The books table has columns in the following order:
+
+* book
+* marginalia
+* marginalia_words
+* underlines
+* underline_words
+* marks
+* symbols
+* drawings
+* numerals
+* books
+* people
+* locations
+
+
+
+
+## BOOK.csv
+
+The table is the same as books.csv except the first column is the page.
