@@ -12,16 +12,16 @@ The books table has columns in the following order:
 
 * **book** Identifier for the book (directory name)
 * **marginalia** Number of marginalia
-* **marginalia_words* Number of words in marginalia.
+* **marginalia_words** Number of words in marginalia.
 * **underlines** Number of underlines
 * **underline_words** Number of words underlined
-* **marks** 
-* **symbols**
-* **drawings**
-* **numerals**
-* **books**
-* **people**
-* **locations**
+* **marks** Number of marks
+* **symbols** Number of symbols
+* **drawings** Number of drawings
+* **numerals** Number of numerals
+* **books** Number of books mentioned in marginalia
+* **people** Number of people mentioned in marginalia
+* **locations** Number of locations mentioned in marginalia
 
 When counting words, each sequence of characters separated by white space is considered a word.
 ## BOOK.csv
