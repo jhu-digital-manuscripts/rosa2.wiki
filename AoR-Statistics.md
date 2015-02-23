@@ -16,7 +16,9 @@ The books table has columns with the specified headers in the following order:
 * **underlines** Number of underlines
 * **underline_words** Number of words underlined
 * **marks** Number of marks
+* **mark_words** Number of words marked
 * **symbols** Number of symbols
+* **symbol_words** Number of symbol words
 * **drawings** Number of drawings
 * **numerals** Number of numerals
 * **books** Number of books mentioned in marginalia
