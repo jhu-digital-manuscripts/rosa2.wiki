@@ -1,4 +1,7 @@
 # AoR Statistics tool
+```
+java -jar <path_to_tool.jar> stats <path_to_book1> <path_to_book2> ...
+```
 
 Given a set of directories containing AoR XML transcription files, the tool reports statistics about the transcriptions. Each directory is assumed to correspond to a book, each xml file in a book directory is assumed to correspond to a page, and the ordering of the xml files sorted alphabetically by name is assumed to match the page order of the book.
 
@@ -30,3 +33,12 @@ When counting words, each sequence of characters separated by white space is con
 
 The name of the file is the directory name holding the book.
 The table is the same as books.csv except the first column is the page.
+
+
+# Validation
+```
+java -jar <path_to_tool.jar> validate -r <aor_directory_github_clone>
+```
+The tool can also validate all XML files in a given directory, and all subdirectories. It will list all of the directories check, and output all errors found.
+
+The validate operation will check all XML files in the given directory. The `-r` flag can be used to tell the tool to check XML files in subdirectories.
