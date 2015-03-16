@@ -25,7 +25,7 @@ Version: 2.0.0-SNAPSHOT
   * check _[options]_ &lt;_collectionId_&gt; : check data in a collection
   * check _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : check data in a book
     * **-checkBits** forces the tool to check bit integrity along with data consistency.
-* update (update checksum info) If a file in the archive has been touched since the last checksum update, the checksum will be recalculated and updated in the SHA1SUM file. If the SHA1SUM file does not exist, then it will be created and the checksums for all files in the directory will be added.
+* update (update checksum info) If a file in the archive has been touched since the last checksum update, the checksum will be recalculated and updated in the SHA1SUM file. If the SHA1SUM file does not exist, then it will be created and the checksums for all files in the directory will be added. This can also be done using the _sha1sum_ command (in Unix).
   * update _[options]_ : update checksums of the whole archive
   * update _[options]_ &lt;_collectionId_&gt; : update checksums for collection and all books in the collection
   * update _[options]_ &lt;_collectionId_&gt; &lt;_bookId_&gt; : update checksums for the book
