@@ -13,16 +13,16 @@
 
 
 ##INSTALL LOCALLY
- - _git clone https://github.com/IIIF/m2.git_
+ - `git clone https://github.com/IIIF/m2.git`
        <br>&ensp;&ensp;&ensp;&ensp;Clone the iiif/m2 Github repository.
- - _npm install_
+ - `npm install`
        <br>&ensp;&ensp;&ensp;&ensp;Install necessary modules.
- - _bower install_
+ - `bower install`
        <br>&ensp;&ensp;&ensp;&ensp;Install other dependencies.
- - _grunt_
+ - `grunt`
        <br>&ensp;&ensp;&ensp;&ensp;Run the JS build tool. Once this is done, the fully built application will reside in the build/ directory.
  - Copy `index.html` and `build/` directory to the server.
 
 If the npm, bower, or grunt commands fail, try deleting the `node_modeuls/` directory and starting from step 2 again.
 
-If Mirador2 has already been installed, to update, run _git pull_ then _grunt_
+If Mirador2 has already been installed, to update, run `git pull` then `grunt`
