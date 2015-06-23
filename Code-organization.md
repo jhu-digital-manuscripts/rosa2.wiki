@@ -19,8 +19,11 @@ Version: 2.0.0-SNAPSHOT
  * rosa-search-model
 * rosa-website
  * rosa-mirador-website (London demo instance of Mirador)
- * rosa-website-app
+ * rosa-website-impl (GWT code)
+  * rosa-website-pizan (Pizan site)
+  * rosa-website-rose (Roman de la Rose site)
  * rosa-website-model (GWT compatible)
- * rosa-website-core
- * rosa-website-tool
+ * rosa-website-core (GWT code, shared between implementations)
+ * rosa-website-search (GWT code for search, RPC service, search widgets, etc)
+ * rosa-website-viewer (GWT code for image viewing, FSI data service, widgets, etc)
 
