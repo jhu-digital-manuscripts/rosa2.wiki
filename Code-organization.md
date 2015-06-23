@@ -14,6 +14,9 @@ Version: 2.0.0-SNAPSHOT
  * rosa-iiif-image-endpoint
  * rosa-iiif-presentation-endpoint
  * rosa-iiif-presentation-core
+* rosa-search
+ * rosa-search-core
+ * rosa-search-model
 * rosa-website
  * rosa-mirador-website (London demo instance of Mirador)
  * rosa-website-app
