@@ -13,7 +13,7 @@
 
 
 ##INSTALL LOCALLY
- - `git clone https://github.com/IIIF/m2.git`
+ - `git clone https://github.com/IIIF/mirador.git`
        <br>&ensp;&ensp;&ensp;&ensp;Clone the iiif/mirador Github repository.
  - `npm install`
        <br>&ensp;&ensp;&ensp;&ensp;Install necessary modules.
