@@ -33,3 +33,19 @@ http://localhost:8080/universal/app.html?isHomeDomain=true&isOnlyInstance=true&m
 ```
 
 This URL will configure the viewer with some properties and points it to our FolgersHa2 book in the AoR collection.
+
+####Embed
+Once this build is deployed to the server, you might not want to have to enter the whole query string with the base URL. You might have a default page that redirects to your desired URL. Or you could embed the viewer with the proper configuration in another html page. You can include a new file, _index.html_ that has the embedded viewer. You just need to make sure that the first script tag is pointing to the proper JS file.
+
+```
+<!DOCTYPE html>
+<head>
+  <meta charset="utf-8">
+</head>
+<body>
+    <div class="uv" data-locale="en-GB:English (GB),cy-GB:Cymraeg" data-config="" data-uri="http://rosetest.library.jhu.edu/iiif-pres/aorcollection.FolgersHa2/manifest" data-sequenceindex="0" data-canvasindex="8" data-zoom="-0.5671,0,2.1341,1.329" data-rotation="0" style="width:1800px; height:1000px; background-color: #000"></div>
+    <script type="text/javascript" id="embedUV" src="lib/embed.js"></script>
+    <script type="text/javascript">/* wordpress fix */</script>
+</body>
+</html>
+```
