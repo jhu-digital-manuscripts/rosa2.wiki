@@ -42,3 +42,36 @@ java -jar <path_to_tool.jar> validate -r <aor_directory_github_clone>
 The tool can also validate all XML files in a given directory, and all subdirectories. It will list all of the directories check, and output all errors found.
 
 The validate operation will check all XML files in the given directory. The `-r` flag can be used to tell the tool to check XML files in subdirectories.
+
+
+
+
+# Git Statistics
+
+```
+java -jar <path_to_tool.jar> git-stats <Github Repo URL>
+EXAMPLE: java -jar /tmp/aor-tool.jar git stats https://github.com/livesandletters/aor.git
+```
+
+This command will temporarily clone the Github repository and gather statistics for every commit. Output is in the form of two CSV files, books.csv and commits.csv.
+
+#### commits.csv
+| commit id | date | author name | author email | commit message |
+|-----|-----|-----|-----|-----|
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+#### books.csv
+| commit id | book | total annotations | total annotated words | marginalia | marginalia words | underlines | underlined words | marks | marked words | symbols | symbol words | drawings | numerals | books | people | locations |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+* commit id - links to a single commit in _commits.csv_
+* book - book title
+* total annotations - total number of annotations in a book, simple sum of marginalia + underlines + marks + symbols + drawings + numerals
+* total annotated words - total number of words associated with annotations. Simple sum of marginalia words + underlined words + marked words + symbol words
+* marginalia, underlines, marks, symbols, drawings, numerals - simple counts of the number of each type of annotation within a book
+* books - number of books referenced in the marginalia
+* people - number of people referenced in the marginalia
+* locations - number of locations referenced in the marginalia
