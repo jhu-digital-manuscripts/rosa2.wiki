@@ -1,15 +1,31 @@
 # AoR Statistics tool
+Required:
+
+* Java 7 or newer
+
+--------------------------------------------------
+
+# Usage:
+Using this Java utility should be basically the same on both Windows, Mac, and Linux. Being a command line tool, it must be run from the command line.
+
+1. Download the JAR file, if not already done. On newer
+1. Open up the Command Prompt if using Windows, or a terminal for unix based systems.
+1. Navigate to the location you want the output files. In both Windows and Unix systems, you can use the 'cd' command to change directories.
+1. Run the executable Java using the `java -jar` command.
+
+--------------------------------------
+
 ```
 java -jar <path_to_tool.jar> stats <path_to_book1> <path_to_book2> ...
 ```
 
 Given a set of directories containing AoR XML transcription files, the tool reports statistics about the transcriptions. Each directory is assumed to correspond to a book, each xml file in a book directory is assumed to correspond to a page, and the ordering of the xml files sorted alphabetically by name is assumed to match the page order of the book.
 
-# Generated spreadsheets
+## Generated spreadsheets
 
 The spreadsheets are just tables written in CSV (comma separated value) format which can be read by any spreadsheet program. They are also simple enough to just look at in a text editor. Each row has values separated by commas and a row ends in a newline.
 
-## books.csv
+### books.csv
 
 The books table has columns with the specified headers in the following order:
 
@@ -29,7 +45,7 @@ The books table has columns with the specified headers in the following order:
 * **locations** Number of locations mentioned in marginalia
 
 When counting words, each sequence of characters separated by white space is considered a word.
-## BOOK.csv
+### BOOK.csv
 
 The name of the file is the directory name holding the book.
 The table is the same as books.csv except the first column is the page.
@@ -50,10 +66,9 @@ The validate operation will check all XML files in the given directory. The `-r`
 
 ```
 java -jar <path_to_tool.jar> git-stats <Github Repo URL>
-EXAMPLE: java -jar /tmp/aor-tool.jar git stats https://github.com/livesandletters/aor.git
 ```
 
-This command will temporarily clone the Github repository and gather statistics for every commit. Output is in the form of two CSV files, books.csv and commits.csv.
+This command will temporarily clone the Github repository and gather statistics for every commit. Output is in the form of two CSV files, books.csv and commits.csv. The output CSV files are placed in whatever directory you run the command.
 
 #### commits.csv
 | commit id | date | author name | author email | commit message |
@@ -75,3 +90,4 @@ This command will temporarily clone the Github repository and gather statistics 
 * books - number of books referenced in the marginalia
 * people - number of people referenced in the marginalia
 * locations - number of locations referenced in the marginalia
+
