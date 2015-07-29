@@ -70,6 +70,8 @@ java -jar <path_to_tool.jar> git-stats <Github Repo URL>
 
 This command will temporarily clone the Github repository and gather statistics for every commit. Output is in the form of two CSV files, books.csv and commits.csv. The output CSV files are placed in whatever directory you run the command.
 
+The time for this command to finish will vary depending on the computer it runs on and when the command is run. Since it iterates through all commits in the repository, the time it takes to complete will increase slowly over time. Realistically, it will likely grow by no more than a second per commit added.
+
 #### commits.csv
 | commit id | date | author name | author email | commit message |
 |-----|-----|-----|-----|-----|
