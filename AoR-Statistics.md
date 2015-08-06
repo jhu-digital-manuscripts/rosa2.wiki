@@ -20,6 +20,12 @@ Using this Java utility should be basically the same on both Windows, Mac, and L
 1. Navigate to the location you want the output files. In both Windows and Unix systems, you can use the 'cd' command to change directories.
 1. Run the executable Java using the `java -jar` command.
 
+Valid commands:
+
+* stats
+* validate
+* git-stats
+
 > NOTE: If at any time, the command line tool seems to be stuck, you can can quit early with the keyboard command `CTRL + c`. This will force the process to stop early. When this happens, the tool is unable to clean any temporary files and folders that it may be using. Any subsequent runs of the tool will ignore these temp files and folders, so they must be cleaned manually if space is an issue. The temporary folders used by this command line tool will all start with `git_tmp` followed by some random numbers.
 
 > In Windows, these temporary files and folders should be in `C:\Users\<user_name>\AppData\Local\Temp\`.  Example temp folder: `C:\Users\username\AppData\Local\Temp\git_tmp787764397816831906`.
