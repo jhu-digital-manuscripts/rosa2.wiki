@@ -13,6 +13,13 @@ Using this Java utility should be basically the same on both Windows, Mac, and L
 1. Navigate to the location you want the output files. In both Windows and Unix systems, you can use the 'cd' command to change directories.
 1. Run the executable Java using the `java -jar` command.
 
+```
+    java -jar <path_to_tool> <command> [options] <args>
+
+Example:
+    java -jar ~/Downloads/aor-stats-tool.jar git-stats https://github.com/livesandletters/aor.git
+```
+
 Valid commands:
 
 * [stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats)
@@ -115,6 +122,8 @@ java -jar <path_to_tool.jar> git-stats <Github Repo URL>
 This command will temporarily clone the Github repository and gather statistics for every commit. Output is in the form of two CSV files, books.csv and commits.csv. The output CSV files are placed in whatever directory you run the command.
 
 The time for this command to finish will vary depending on the computer it runs on and when the command is run. Since it iterates through all commits in the repository, the time it takes to complete will increase slowly over time. Realistically, it will likely grow by no more than a second per commit added.
+
+> Note: this command will take a while to complete, possibly 15-20 minutes. As long as you are seeing new output on the command line, it is still working.
 
 #### commits.csv
 | commit id | parent id(s) | date | author name | author email | commit message | added | modified | deleted | renamed | copied | unreadable |
