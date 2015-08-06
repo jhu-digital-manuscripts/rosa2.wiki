@@ -27,6 +27,7 @@ Using this Java utility should be basically the same on both Windows, Mac, and L
 
 ```
 java -jar <path_to_tool.jar> stats <path_to_book1> <path_to_book2> ...
+
 Example:
 java -jar ~/Downloads/aor-stats-tool.jar stats ~/Documents/aor/book1 ~/Documents/aor/book2 ~/Documents/aor/book3
 ```
@@ -62,10 +63,30 @@ The books table has columns with the specified headers in the following order:
 * locations - Number of locations mentioned in marginalia
 
 When counting words, each sequence of characters separated by white space is considered a word.
+
 #### &lt;book_title&gt;.csv
 
 The name of the file is the directory name holding the book.
 The table is the same as _books-latest.csv_ except the first column is the page.
+
+#### Vocabulary spreadsheets
+This mode of the tool will also generate several vocabulary spreadsheets: one CSV file for each language in each annotation type. All files follow the same naming convention
+
+```
+    vocab_<annotation_type>_<language_code>.csv
+
+Example:
+    vocab_underline_EN.csv
+```
+
+Annotation type can be: marginalia, underline, mark, or symbol. Language code is a two letter designation representing languages. See [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for a table containing these language codes.
+
+All spreadsheets contain a list of words, each associated with the number of times that word was used in the AoR corpus.
+
+| word | count |
+|-----|-----|
+| | |
+| | |
 
 
 # Validation
