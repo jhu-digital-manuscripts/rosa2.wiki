@@ -5,13 +5,6 @@ Required:
 
 --------------------------------------------------
 
-* [Usage](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#usage)
-* [Collect only newest stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats)
-* [XML validation](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#validation)
-* [Collect stats for git history](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)
-
---------------------------------------------------
-
 # Usage:
 Using this Java utility should be basically the same on both Windows, Mac, and Linux. Being a command line tool, it must be run from the command line.
 
@@ -22,9 +15,9 @@ Using this Java utility should be basically the same on both Windows, Mac, and L
 
 Valid commands:
 
-* stats
-* validate
-* git-stats
+* [stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats)
+* [validate](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#validation)
+* [git-stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)
 
 > NOTE: If at any time, the command line tool seems to be stuck, you can can quit early with the keyboard command `CTRL + c`. This will force the process to stop early. When this happens, the tool is unable to clean any temporary files and folders that it may be using. Any subsequent runs of the tool will ignore these temp files and folders, so they must be cleaned manually if space is an issue. The temporary folders used by this command line tool will all start with `git_tmp` followed by some random numbers.
 
