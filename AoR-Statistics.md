@@ -111,16 +111,29 @@ This command will temporarily clone the Github repository and gather statistics 
 The time for this command to finish will vary depending on the computer it runs on and when the command is run. Since it iterates through all commits in the repository, the time it takes to complete will increase slowly over time. Realistically, it will likely grow by no more than a second per commit added.
 
 #### commits.csv
-| commit id | date | author name | author email | commit message |
-|-----|-----|-----|-----|-----|
-|  |  |  |  |  |
-|  |  |  |  |  |
+| commit id | parent id(s) | date | author name | author email | commit message | added | modified | deleted | renamed | copied | unreadable |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |
+
+* commit id - unique ID of the commit
+* parent id(s) - a comma separated list of all parent commits. In the case of branch merges, there are more than one parent.
+* date - date the commit was made
+* author name
+* author email
+* commit message - message left by the author describing the commit
+* added - number of files added in this commit across all books
+* modified - number of files modified (those files that had existed previously that have been changed)
+* deleted - number of files deleted in this commit
+* renamed - number of files renamed in this commit. Note, moving a file from one directory to another will count as a rename. `Ex: /base/file1  ->  /base/dir/file1`
+* copied - number of files copied in this commit
+* unreadable - number of unreadable files in this commit across all books. These unreadable files necessarily do not contribute to the annotation or word counts because they could not be read or parsed by this tool. This usually occurs because of invalid XML.
 
 #### books.csv
-| commit id | book | total annotations | total annotated words | marginalia | marginalia words | underlines | underlined words | marks | marked words | symbols | symbol words | drawings | numerals | books | people | locations |
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| commit id | book | total annotations | total annotated words | marginalia | marginalia words | underlines | underlined words | marks | marked words | symbols | symbol words | drawings | numerals | books | people | locations | added | modified | deleted | renamed | copied | unreadable |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 * commit id - links to a single commit in _commits.csv_
 * book - book title
@@ -130,4 +143,10 @@ The time for this command to finish will vary depending on the computer it runs 
 * books - number of books referenced in the marginalia
 * people - number of people referenced in the marginalia
 * locations - number of locations referenced in the marginalia
+* added - number of files added to this book in this commit
+* modified - number of files modified in this book in this commit
+* deleted - number of files deleted in this book in this commit
+* renamed - number of files renamed in this book in this commit
+* copied - number of files copied to this book in this commit
+* unreadable - number of files in this book in this commit that were unreadable. These files are invalid XML, so cannot be read/parsed by this tool. These files are not counted and do not contribute to the annotation or word counts. 
 
