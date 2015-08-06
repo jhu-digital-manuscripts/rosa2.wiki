@@ -5,6 +5,13 @@ Required:
 
 --------------------------------------------------
 
+* [Usage](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#usage)
+* [Collect only newest stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats)
+* [XML validation](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#validation)
+* [Collect stats for git history](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)
+
+--------------------------------------------------
+
 # Usage:
 Using this Java utility should be basically the same on both Windows, Mac, and Linux. Being a command line tool, it must be run from the command line.
 
