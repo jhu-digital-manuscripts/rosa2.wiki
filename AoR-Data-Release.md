@@ -8,5 +8,9 @@ The books subdirectory contains a directory for each book in the collection. Eac
 
 The stats subdirectory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions. (Explain more here.)
 
+
+Version numbering.
+
+Changelog
    
 
