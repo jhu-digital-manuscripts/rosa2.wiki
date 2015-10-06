@@ -7,6 +7,7 @@
 * [[AoR Statistics]]
 * [[Mirador2 Notes]]
 * [[Universal Viewer]]
+* [[Data Release]]
 
 # Project planning
 * [[Current Architecture]]
