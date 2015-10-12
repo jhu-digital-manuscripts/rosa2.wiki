@@ -15,6 +15,8 @@ Version: 2.0.0-SNAPSHOT
 
 ### Tool
 
+In order to specify a custom location for the archive, use option: `-D archive.path=<archive_path>`
+
 * _list_
   * list: list all book collections in the archive
   * list &lt;_collectionId_&gt; : list all books in the collection
