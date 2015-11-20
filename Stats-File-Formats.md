@@ -1,8 +1,10 @@
-### Generated Spreadsheets
+## Generated Spreadsheets
 
 The spreadsheets are just tables written in CSV (comma separated value) format which can be read by any spreadsheet program. They are also simple enough to just look at in a text editor. Each row has values separated by commas and a row ends in a newline.
 
-#### book_totals.csv
+***
+
+### book_totals.csv
 
 | book | marginalia | marginalia_words | underlines | underline_words | marks | mark_words | symbols | symbol_words | drawings | numerals | books | people | locations | | TOTAL | TOTAL_WORDS | words/anno | words/marg | words/underline |
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -11,24 +13,31 @@ The spreadsheets are just tables written in CSV (comma separated value) format w
 
 The books table has columns with the specified headers in the following order:
 
-* book - Identifier for the book (directory name)
-* marginalia - Number of marginalia
-* marginalia_words - Number of words in marginalia.
-* underlines - Number of underlines
-* underline_words - Number of words underlined
-* marks - Number of marks
-* mark_words - Number of words marked
-* symbols - Number of symbols
-* symbol_words - Number of symbol words
-* drawings - Number of drawings
-* numerals - Number of numerals
-* books - Number of books mentioned in marginalia
-* people - Number of people mentioned in marginalia
-* locations - Number of locations mentioned in marginalia
+* **book** - Identifier for the book (directory name)
+* **marginalia** - Number of marginalia
+* **marginalia_words** - Number of words written in marginalia
+* **underlines** - Number of underlines. Includes underlines in printed text and marginalia.
+* **underline_words** - Number of words underlined. Includes both underlines in printed text and underlined words in marginalia.
+* **marks** - Number of marks
+* **mark_words** - Number of words marked. Not all marks can be associated with words.
+* **symbols** - Number of symbols
+* **symbol_words** - Number of symbol words. Not all symbols can be associated with words.
+* **drawings** - Number of drawings
+* **numerals** - Number of numerals
+* **books** - Number of books mentioned in marginalia
+* **people** - Number of people mentioned in marginalia
+* **locations** - Number of locations mentioned in marginalia
+* **TOTAL** - total number of annotations. 
+* **TOTAL_WORDS** - total number of words associated with annotations. Simple sum of word counts for each annotation type.
+* **words/anno** - mean words per annotation across all annotation types
+* **words/marg** - mean words per marginalia
+* **words/underline** - mean works per underline
 
 When counting words, each sequence of characters separated by white space is considered a word.
 
-#### &lt;book_title&gt;.csv
+***
+
+### &lt;book_title&gt;.csv
 
 | page | id | marginalia | marginalia_words | underlines | underline_words | marks | mark_words | symbols | symbol_words | drawings | numerals | books | people | locations |
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +59,9 @@ The name of the file is the directory name holding the book. The following sprea
 * Olaus.csv
 * Smith.csv
 
-#### Vocabulary spreadsheets
+***
+
+### Vocabulary spreadsheets
 This mode of the tool will also generate several vocabulary spreadsheets: one CSV file for each language in each annotation type. All files follow the same naming convention
 
 ```
