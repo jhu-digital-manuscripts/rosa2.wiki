@@ -61,7 +61,10 @@ The name of the file is the directory name holding the book. The following sprea
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-See header descriptions in [book_totals.csv](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Stats-File-Formats#book_totalscsv)
+For descriptions of most of the headers, see [book_totals.csv](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Stats-File-Formats#book_totalscsv).
+
+* **page** - non-standard page name. Follows file names of page image/transcription.
+* **id** - page number in the book. This can sometimes be the same as _page_.
 
 ***
 
