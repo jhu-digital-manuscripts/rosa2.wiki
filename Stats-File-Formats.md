@@ -39,13 +39,9 @@ When counting words, each sequence of characters separated by white space is con
 
 ### &lt;book_title&gt;.csv
 
-| page | id | marginalia | marginalia_words | underlines | underline_words | marks | mark_words | symbols | symbol_words | drawings | numerals | books | people | locations |
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-
 The name of the file is the directory name holding the book. The following spreadsheets are included:
 
+```
 * Buchanan_AneDetectioun.csv
 * Buchanan_MariaScotorumRegina.csv
 * Castiglione.csv
@@ -58,6 +54,14 @@ The name of the file is the directory name holding the book. The following sprea
 * Melancthon.csv
 * Olaus.csv
 * Smith.csv
+```
+
+| page | id | marginalia | marginalia_words | underlines | underline_words | marks | mark_words | symbols | symbol_words | drawings | numerals | books | people | locations |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+
 
 ***
 
@@ -67,8 +71,25 @@ This mode of the tool will also generate several vocabulary spreadsheets: one CS
 ```
     vocab_<annotation_type>_<language_code>.csv
 
-Example:
-    vocab_underline_EN.csv
+Files:
+ * vocab_marginalia_EL.csv
+ * vocab_marginalia_EN.csv
+ * vocab_marginalia_ES.csv
+ * vocab_marginalia_FR.csv
+ * vocab_marginalia_IT.csv
+ * vocab_marginalia_LA.csv
+ * vocab_marks_EL.csv
+ * vocab_marks_EN.csv
+ * vocab_marks_IT.csv
+ * vocab_marks_LA.csv
+ * vocab_symbols_EL.csv
+ * vocab_symbols_EN.csv
+ * vocab_symbols_IT.csv
+ * vocab_symbols_LA.csv
+ * vocab_underlines_EL.csv
+ * vocab_underlines_EN.csv
+ * vocab_underlines_IT.csv
+ * vocab_underlines_LA.csv
 ```
 
 Annotation type can be: marginalia, underline, mark, or symbol. Language code is a two letter designation representing languages. See [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for a table containing these language codes.
