@@ -5,7 +5,7 @@
 * [Rosa archive tool](https://github.com/jhu-digital-manuscripts/rosa2/wiki/rosa-archive-tool)
 * [Transforms](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Archive-to-IIIF-Presentation-model-transforms)
 * [[AoR Statistics]]
-* [AoR Stats File Formats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Stats-File-Formats)
+* [AoR Stats File Formats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#generated-spreadsheets)
 * [[Mirador2 Notes]]
 * [[Universal Viewer]]
 * [[AoR Data Release]]
