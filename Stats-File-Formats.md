@@ -61,7 +61,7 @@ The name of the file is the directory name holding the book. The following sprea
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-
+See header descriptions in [book_totals.csv](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Stats-File-Formats#book_totalscsv)
 
 ***
 
