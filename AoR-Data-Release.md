@@ -41,15 +41,15 @@ The books subdirectory contains a directory for each book in the collection. Eac
 and the list of images in the book. Each file is prefixed by the book identifier which is also the name of the book directory. For example the directory
 PrincetonK6233 refers Princeton's Paratitla and contains files like PrincetonK6233.description.xml.
 
-## BOOK_ID.description.xml
+### BOOK_ID.description.xml
 
 The book description file contains metadata about the book in a custom XML format. A schema is in progress, but not yet available.
 
-## BOOK_ID.images.csv
+### BOOK_ID.images.csv
 
 The images spreadsheet contains an ordered list of images making up the book. The first column is the image identifier, the second is the image width, and the third is the image height.
 
-## BOOK_ID.aor.IMAGE.xml
+### BOOK_ID.aor.IMAGE.xml
 
 The IMAGE portion of the name is the image identifier from the images spreadsheet without the initial prefix of the book identifier and file extenstion.
 These files contain transcriptions of annotations in a custom XML format. Each has a schema. See (TODO: Link to transcribers manual?) for more information.
