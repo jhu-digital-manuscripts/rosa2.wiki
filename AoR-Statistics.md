@@ -200,18 +200,18 @@ The time for this command to finish will vary depending on the computer it runs 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-* commit id - links to a single commit in _commits.csv_
-* book - book title
-* total annotations - total number of annotations in a book, simple sum of marginalia + underlines + marks + symbols + drawings + numerals
-* total annotated words - total number of words associated with annotations. Simple sum of marginalia words + underlined words + marked words + symbol words
-* marginalia, underlines, marks, symbols, drawings, numerals - simple counts of the number of each type of annotation within a book
-* books - number of books referenced in the marginalia
-* people - number of people referenced in the marginalia
-* locations - number of locations referenced in the marginalia
-* added - number of files added to this book in this commit
-* modified - number of files modified in this book in this commit
-* deleted - number of files deleted in this book in this commit
-* renamed - number of files renamed in this book in this commit
-* copied - number of files copied to this book in this commit
-* unreadable - number of files in this book in this commit that were unreadable. These files are invalid XML, so cannot be read/parsed by this tool. These files are not counted and do not contribute to the annotation or word counts. 
+* **commit id** - links to a single commit in _commits.csv_
+* **book** - book title
+* **total annotations** - total number of annotations in a book, simple sum of marginalia + underlines + marks + symbols + drawings + numerals
+* **total annotated words** - total number of words associated with annotations. Simple sum of marginalia words + underlined words + marked words + symbol words
+* **marginalia, underlines, marks, symbols, drawings, numerals** - simple counts of the number of each type of annotation within a book
+* **books** - number of books referenced in the marginalia
+* **people** - number of people referenced in the marginalia
+* **locations** - number of locations referenced in the marginalia
+* **added** - number of files added to this book in this commit
+* **modified** - number of files modified in this book in this commit
+* **deleted** - number of files deleted in this book in this commit
+* **renamed** - number of files renamed in this book in this commit
+* **copied** - number of files copied to this book in this commit
+* **unreadable** - number of files in this book in this commit that were unreadable. These files are invalid XML, so cannot be read/parsed by this tool. These files are not counted and do not contribute to the annotation or word counts. 
 
