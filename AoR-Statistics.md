@@ -181,18 +181,18 @@ The time for this command to finish will vary depending on the computer it runs 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |
 
-* commit id - unique ID of the commit
-* parent id(s) - a comma separated list of all parent commits. In the case of branch merges, there are more than one parent.
-* date - date the commit was made
-* author name
-* author email
-* commit message - message left by the author describing the commit
-* added - number of files added in this commit across all books
-* modified - number of files modified (those files that had existed previously that have been changed)
-* deleted - number of files deleted in this commit
-* renamed - number of files renamed in this commit. Note, moving a file from one directory to another will count as a rename. `Ex: /base/file1  ->  /base/dir/file1`
-* copied - number of files copied in this commit
-* unreadable - number of unreadable files in this commit across all books. These unreadable files necessarily do not contribute to the annotation or word counts because they could not be read or parsed by this tool. This usually occurs because of invalid XML.
+* **commit id** - unique ID of the commit
+* **parent id(s)** - a comma separated list of all parent commits. In the case of branch merges, there are more than one parent.
+* **date** - date the commit was made
+* **author name**
+* **author email**
+* **commit message** - message left by the author describing the commit
+* **added** - number of files added in this commit across all books
+* **modified** - number of files modified (those files that had existed previously that have been changed)
+* **deleted** - number of files deleted in this commit
+* **renamed** - number of files renamed in this commit. Note, moving a file from one directory to another will count as a rename. `Ex: /base/file1  ->  /base/dir/file1`
+* **copied** - number of files copied in this commit
+* **unreadable** - number of unreadable files in this commit across all books. These unreadable files necessarily do not contribute to the annotation or word counts because they could not be read or parsed by this tool. This usually occurs because of invalid XML.
 
 #### books.csv
 | commit id | book | total annotations | total annotated words | marginalia | marginalia words | underlines | underlined words | marks | marked words | symbols | symbol words | drawings | numerals | books | people | locations | added | modified | deleted | renamed | copied | unreadable |
