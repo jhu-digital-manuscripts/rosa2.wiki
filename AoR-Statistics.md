@@ -198,6 +198,8 @@ This spreadsheet gives the list of all commits made to the AoR Github repository
 * **unreadable** - number of unreadable files in this commit across all books. These unreadable files necessarily do not contribute to the annotation or word counts because they could not be read or parsed by this tool. This usually occurs because of invalid XML.
 
 #### books.csv
+This large spreadsheet contains more detailed information regarding the history of the data. For each point in time found in _commits.csv_, this spreadsheet contains information about numbers of annotations and annotated/transcribed words for each book. For example, the first few entries will be for the most recent commit found in the Github repository, so they share the same commit ID. These first lines will show the annotation counts and modification information for each book and can be linked to a particular time stamp by referencing _commits.csv_
+
 | commit id | book | total annotations | total annotated words | marginalia | marginalia words | underlines | underlined words | marks | marked words | symbols | symbol words | drawings | numerals | books | people | locations | added | modified | deleted | renamed | copied | unreadable |
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
