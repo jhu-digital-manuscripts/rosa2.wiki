@@ -1,4 +1,7 @@
-In progress text for data release, not an actual data release announcment.
+**In progress text for data release, not an actual data release announcement.**
+
+***
+
 
 # Introduction
 
@@ -59,4 +62,4 @@ See https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics for mor
 
 # Download
 
-* TODO: Links to download bag.
+* (TODO: Links to download bag.)
