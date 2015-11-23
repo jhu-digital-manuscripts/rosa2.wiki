@@ -16,7 +16,6 @@ Releases are numbered and named like aor_drX.zip where X is the number of the re
 The toplevel directory contains data concerning the collection as a whole. A README file gives a short explanation of the
 release and contains a changelog. Spreadsheets are included in CSV format.
 
-
 ```
 BASE
  |
@@ -28,31 +27,31 @@ BASE
  ├──XMLschema/
  |    └── (schemas/DTDs)
  ├──books/
- |    ├──Buchanan_AneDetectioun/
+ |    ├──PrincetonRB16th12/
  |    |    ├── (XML transcriptions) EX: Buchanan_AneDetectioun.aor.002r.xml
  |    |    ├── Buchanan_AneDetectioun.description.xml
  |    |    └── Buchanan_AneDetectioun.images.csv
- |    ├──Buchanan_MariaScotorumRegina/
+ |    ├──PrincetonRB16th11/
  |    |    └── (book contents)
- |    ├──Castiglione/
+ |    ├──UclCastiglione1541/
  |    |    └── (book contents)
- |    ├──Castiglione_Newberry/
+ |    ├──Newberry27495/
  |    |    └── (book contents)
- |    ├──Domenichi/
+ |    ├──FolgersHa2/
  |    |    └── (book contents)
- |    ├──Freigius/
+ |    ├──PrincetonK6233/
  |    |    └── (book contents)
- |    ├──Frontinus/
+ |    ├──HoughtonSTC11402/
  |    |    └── (book contents)
- |    ├──Livy/
+ |    ├──PrincetonPA6452/
  |    |    └── (book contents)
- |    ├──Machiavelli/
+ |    ├──PrincetonU101/
  |    |    └── (book contents)
- |    ├──Melancthon/
+ |    ├──PrincetonPA8550/
  |    |    └── (book contents)
- |    ├──Olaus/
+ |    ├──PrincetonDL45/
  |    |    └── (book contents)
- |    └──Smith/
+ |    └──PrincetonPE1137/
  |         └── (book contents)
  |
  └──stats/
@@ -61,18 +60,18 @@ BASE
       |    └──commits.csv
       └──latest/
            ├──book_totals.csv
-           ├──Buchanan_AneDetectioun.csv
-           ├──Buchanan_MariaScotorumRegina.csv
-           ├──Castiglione.csv
-           ├──Castiglione_Newberry.csv
-           ├──Domenichi.csv
-           ├──Freigius.csv
-           ├──Frontinus.csv
-           ├──Livy.csv
-           ├──Machiavelli.csv
-           ├──Melancthon.csv
-           ├──Olaus.csv
-           ├──Smith.csv
+           ├──PrincetonRB16th12.csv
+           ├──PrincetonRB16th11.csv
+           ├──UclCastiglione1541.csv
+           ├──Newberry27495.csv
+           ├──FolgersHa2.csv
+           ├──PrincetonK6233.csv
+           ├──HoughtonSTC11402.csv
+           ├──PrincetonPA6452.csv
+           ├──PrincetonU101.csv
+           ├──PrincetonPA8550.csv
+           ├──PrincetonDL45.csv
+           ├──PrincetonPE1137.csv
            ├──vocab_marginalia_EL.csv
            ├──vocab_marginalia_EN.csv
            ├──vocab_marginalia_ES.csv
