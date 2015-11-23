@@ -176,6 +176,9 @@ The time for this command to finish will vary depending on the computer it runs 
 > Note: this command will take a while to complete, possibly 15-20 minutes. As long as you are seeing new output on the command line, it is still working.
 
 #### commits.csv
+
+This spreadsheet gives the list of all commits made to the AoR Github repository. A brief overview of changes made to the data is given here including commit IDs to link this metadata with more detailed recordings of changes, authorship of changes, numbers representing the total number of changes made. Parent IDs are given to identify branching behavior in the repository.
+
 | commit id | parent id(s) | date | author name | author email | commit message | added | modified | deleted | renamed | copied | unreadable |
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |  |  |  |  |  |  |  |  |  |  |  |  |
