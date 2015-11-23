@@ -1,14 +1,62 @@
+In progress text for data release, not an actual data release announcment.
+
 # Introduction
 
-A data release contains all archived data from the AoR project with the exception of images. In addition statistics derived from transcriptions and the way they were worked on are included.
+A data release contains all archived data from the AoR project with the exception of images.
+In addition statistics derived from transcriptions and the way they were worked on are included.
 
-# Format
+The data is arranged in a file system hierarchy distributed as a [BagIt](https://en.wikipedia.org/wiki/BagIt) package.
+Releases are numbered and named like aor_drX.zip where X is the number of the release.
+
+# Data format
  
-The data is arranged in a file system hierarchy distributed as a [BagIt](https://en.wikipedia.org/wiki/BagIt) package. Releases are numbered and named like aor_drX.zip where X is the number of the release.
+The toplevel directory contains data concerning the collection as a whole. A README file gives a short explanation of the
+release and contains a changelog. Spreadsheets are included in CSV format.
 
-The toplevel directory contains data concerning the collection as a whole. In particular it contains csv representations of our google spreadsheets. In addition a README file gives a short explanation of the release and contains a changelog and links to the project and explanation. (TODO: When we do the data release move this explanation to the wordpress site.)
+## Spreadsheets
+### books.csv
 
-The books subdirectory contains a directory for each book in the collection. Each book directory contains metadata about the book, transcriptions, and the list of images in the book. Each file is prefixed by the book identifier which is also the name of the book directory.
-(TODO: Explain each file more fully here. Add corpus spreadsheet.)
+The books spreadsheets lists books that are mentioned in annotations. The first column is used as the standard title of the book.
+The other colummns contain title variants and bibliographic information.
 
-The stats subdirectory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions. (TODO: Explain more here.)
+### corpus.csv
+
+The corpus spreadsheet contains metadata about the books which are part of the project. In particular the identifier column gives
+the identifier of the book in the archive.
+
+### locations.csv
+
+The locations spreadsheets lists locations that are mentioned in annotations. The first column is used as the standard location name.
+
+### people.csv
+
+The people spreadsheet lists people that are mentioned in annotations. The first column is used as the standard person name.
+
+## Books
+
+The books subdirectory contains a directory for each book in the collection. Each book directory contains metadata about the book, transcriptions,
+and the list of images in the book. Each file is prefixed by the book identifier which is also the name of the book directory. For example the directory
+PrincetonK6233 refers Princeton's Paratitla and contains files like PrincetonK6233.description.xml.
+
+## BOOK_ID.description.xml
+
+The book description file contains metadata about the book in a custom XML format. A schema is in progress, but not yet available.
+
+## BOOK_ID.images.csv
+
+The images spreadsheet contains an ordered list of images making up the book. The first column is the image identifier, the second is the image width, and the third is the image height.
+
+## BOOK_ID.aor.IMAGE.xml
+
+The IMAGE portion of the name is the image identifier from the images spreadsheet without the initial prefix of the book identifier and file extenstion.
+These files contain transcriptions of annotations in a custom XML format. Each has a schema. See (TODO: Link to transcribers manual?) for more information.
+
+## Statistics (TODO: Should we include stats?)
+
+The stats subdirectory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions.
+
+See https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics for more information.
+
+# Download
+
+* TODO: Links to download bag.
