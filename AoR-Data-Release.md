@@ -16,6 +16,84 @@ Releases are numbered and named like aor_drX.zip where X is the number of the re
 The toplevel directory contains data concerning the collection as a whole. A README file gives a short explanation of the
 release and contains a changelog. Spreadsheets are included in CSV format.
 
+
+```
+BASE
+ |
+ ├──books.csv
+ ├──corpus.csv
+ ├──locations.csv
+ ├──people.csv
+ ├──README
+ ├──XMLschema/
+ |    └── (schemas/DTDs)
+ ├──books/
+ |    ├──Buchanan_AneDetectioun/
+ |    |    ├── (XML transcriptions) EX: Buchanan_AneDetectioun.aor.002r.xml
+ |    |    ├── Buchanan_AneDetectioun.description.xml
+ |    |    └── Buchanan_AneDetectioun.images.csv
+ |    ├──Buchanan_MariaScotorumRegina/
+ |    |    └── (book contents)
+ |    ├──Castiglione/
+ |    |    └── (book contents)
+ |    ├──Castiglione_Newberry/
+ |    |    └── (book contents)
+ |    ├──Domenichi/
+ |    |    └── (book contents)
+ |    ├──Freigius/
+ |    |    └── (book contents)
+ |    ├──Frontinus/
+ |    |    └── (book contents)
+ |    ├──Livy/
+ |    |    └── (book contents)
+ |    ├──Machiavelli/
+ |    |    └── (book contents)
+ |    ├──Melancthon/
+ |    |    └── (book contents)
+ |    ├──Olaus/
+ |    |    └── (book contents)
+ |    └──Smith/
+ |         └── (book contents)
+ |
+ └──stats/
+      ├──history/
+      |    ├──books.csv
+      |    └──commits.csv
+      └──latest/
+           ├──book_totals.csv
+           ├──Buchanan_AneDetectioun.csv
+           ├──Buchanan_MariaScotorumRegina.csv
+           ├──Castiglione.csv
+           ├──Castiglione_Newberry.csv
+           ├──Domenichi.csv
+           ├──Freigius.csv
+           ├──Frontinus.csv
+           ├──Livy.csv
+           ├──Machiavelli.csv
+           ├──Melancthon.csv
+           ├──Olaus.csv
+           ├──Smith.csv
+           ├──vocab_marginalia_EL.csv
+           ├──vocab_marginalia_EN.csv
+           ├──vocab_marginalia_ES.csv
+           ├──vocab_marginalia_FR.csv
+           ├──vocab_marginalia_IT.csv
+           ├──vocab_marginalia_LA.csv
+           ├──vocab_marks_EL.csv
+           ├──vocab_marks_EN.csv
+           ├──vocab_marks_IT.csv
+           ├──vocab_marks_LA.csv
+           ├──vocab_symbols_EL.csv
+           ├──vocab_symbols_EN.csv
+           ├──vocab_symbols_IT.csv
+           ├──vocab_symbols_LA.csv
+           ├──vocab_underlines_EL.csv
+           ├──vocab_underlines_EN.csv
+           ├──vocab_underlines_IT.csv
+           └──vocab_underlines_LA.csv
+```
+
+
 ## Spreadsheets
 ### books.csv
 
