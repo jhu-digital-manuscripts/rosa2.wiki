@@ -135,9 +135,13 @@ These files contain detailed information about annotations on the corresponding 
 
 The `stats` sub-directory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions. It contains two subdirectories containing different data.
 
-The `stats/latest/` sub-directory contains data regarding the current state of the transcription data. The data in this folder is described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats).
-
-The `stats/history/` sub-directory contains data describing the history of the transcription data. This involves describing the state of the data repository at different points in time. The data files in this directory are described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)
+* `stats/latest/` sub-directory contains data regarding the current state of the transcription data. The data in this folder is described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats).
+  * **book_totals.csv** - Collects data from other spreadsheets for convenience. This spreadsheet includes total counts for each annotation type and word counts for each book.
+  * **BOOK_ID.csv** - There is one of these spreadsheets for each book in the corpus. It contains similar data compared to `book_totals.csv` but accumulates data per page is restricted to a single book.
+  * **vocab_ANNOTATION-TYPE_LANGUAGE-CODE.csv** - There is one of this type of file for each annotation type and for each language. Example: `vocab_marginalia_EN.csv  OR  vocab_underline_LA.csv`. These spreadsheets track the number of times words appear in the transcribed data.
+    * Annotation types: marginalia, mark, symbol, underline, drawing, errata, numeral
+    * Language codes follow the TWO letter abbreviation standard [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). Common language codes in this project are: _EN, EL, ES, FR, IT, LA_
+* `stats/history/` sub-directory contains data describing the history of the transcription data. This involves describing the state of the data repository at different points in time. The data files in this directory are described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)
 
 # Download
 
