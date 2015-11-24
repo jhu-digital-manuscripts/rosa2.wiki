@@ -13,7 +13,7 @@ Releases are numbered and named like aor_drX.zip where X is the number of the re
 
 # Data format
  
-The top level directory contains data concerning the collection as a whole. A README file gives a short explanation of the release and contains a changelog. Spreadsheets are included in CSV format. XML schema and DTDs that were used when creating the transcriptions are also included.
+The top level directory contains data concerning the collection as a whole. A README file gives a short explanation of the release and contains a changelog. Spreadsheets are included in UTF-8 encoded CSV format. XML schema and DTDs that were used when creating the transcriptions are also included.
 
 ```
 BASE
