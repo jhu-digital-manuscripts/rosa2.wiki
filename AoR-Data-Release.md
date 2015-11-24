@@ -146,4 +146,4 @@ The `stats` sub-directory contains statistics derived from our transcriptions as
 
 # Download
 
-* (TODO: Links to download bag.)
+* Data Release 1: [aor_dr1.zip](https://drive.google.com/file/d/0B8rx0C09r9Hkd25fWlZFOHlweWs/view?usp=sharing)
