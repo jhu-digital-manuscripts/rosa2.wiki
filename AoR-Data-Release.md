@@ -27,9 +27,9 @@ BASE
  |    └── (schemas/DTDs)
  ├──books/
  |    ├──PrincetonRB16th12/
- |    |    ├── (XML transcriptions) EX: Buchanan_AneDetectioun.aor.002r.xml
- |    |    ├── Buchanan_AneDetectioun.description.xml
- |    |    └── Buchanan_AneDetectioun.images.csv
+ |    |    ├── (XML transcriptions) EX: PrincetonRB16th12.aor.002r.xml
+ |    |    ├── PrincetonRB16th12.description.xml
+ |    |    └── PrincetonRB16th12.images.csv
  |    ├──PrincetonRB16th11/
  |    |    └── (book contents)
  |    ├──UclCastiglione1541/
