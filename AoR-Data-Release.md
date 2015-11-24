@@ -133,9 +133,11 @@ These files contain detailed information about annotations on the corresponding 
 
 ## Statistics (TODO: Should we include stats?)
 
-The `stats` sub-directory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions.
+The `stats` sub-directory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions. It contains two subdirectories containing different data.
 
-See https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics for more information.
+The `stats/latest/` sub-directory contains data regarding the current state of the transcription data. The data in this folder is described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats).
+
+The `stats/history/` sub-directory contains data describing the history of the transcription data. This involves describing the state of the data repository at different points in time. The data files in this directory are described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)
 
 # Download
 
