@@ -53,7 +53,7 @@ In order to specify a custom location for the archive, use option: `-D archive.p
     * -I --change-id : change only the book ID part of the image names to match the book ID of the book.
 * _rename-transcriptions_ - AoR transcriptions can be renamed (and the filename attribute changed accordingly) following the file map.
   * rename-transcriptions _[ -R ]_ &lt;_collectionId_&gt; &lt;_bookId_&gt;
-    * -R  --reverse : rename items according to the reverse relationship in the file map.
+    * ~~-R  --reverse : rename items according to the reverse relationship in the file map.~~
 * _generate-tei_ - if a book contains transcriptions in .txt files, use this command to transform the transcription data into a single valid TEI XML file. This file will validate against the tei-ms schema found at: http://www.tei-c.org/release/xml/tei/custom/schema/xsd/tei_ms.xsd
 
 
