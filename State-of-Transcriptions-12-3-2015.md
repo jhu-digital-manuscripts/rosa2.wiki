@@ -24,19 +24,14 @@ This transcription work on Mirador is based heavily on the work of Shaun Ellis f
 
 Our modifications to Shaun's work consisted mostly of some bug fixes and CSS changes. We added the resize capability, position toggle, close button.
 
- ---- 
-
 ###Some changes that can be made:
  * Change label in left side bar from 'manifest' to something more meaningful - should be fairly simple
  * Have main image viewing component resize with the transcription display panel, making the transcription panel a true side panel instead of an overlay. This would mean transcription display would no longer block the image. - (difficulty = ??)
  * Change the appearance of transcription data (unbold text, italicise other text, etc) - easy
  * Navigation between different types of annotations, perhaps through a tabbed interface - (difficulty = ??)
  
- 
- ----
-
 ###IIIF and Mirador communities
 There has been some development in dealing with transcriptions in Mirador fairly recently. Shaun Ellis' transcription work was perhaps on of the first attempts at handling transcriptions. His work has been sitting fairly untouched since about August, barring our modifications, as he has been unable to work on it. One of the main developers is working on robust annotation capabilities for Mirador, though the focus is on annotation creation and editing. Still, this work looks promising (We saw a brief demo during one of the Mirador tech calls we attended while we were up at Tufts). This kind of work should be easy to extend to handle our data in the way we want, similar to our modifications to Shaun's work.
 
-There has been several different people all working on different "side panel" widgets for Mirador. There are widgets for annotation viewing, searching, etc. In its current state, there is no standard way of adding these widgets to Mirador, so reconciling these different widgets can be challenging.
+There has been several different people all working on different "side panel" widgets for Mirador. There are widgets for annotation viewing, searching, etc. In its current state, there is no standard way of adding these widgets to Mirador, so reconciling these different widgets can be challenging. There has been talk about refactoring parts of the Mirador codebase to make the integration of custom widgets simpler. This would simplify our implementations of the transcription viewing and search widgets, but this work is still speculative at best with not time lines. 
 
