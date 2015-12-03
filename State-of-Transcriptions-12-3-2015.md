@@ -1,0 +1,42 @@
+##Current state of transcription viewing in Mirador: AoR fork
+
+[http://bookwheel.org/demo/]
+
+This site as the most up to date version of our customization of Mirador. 
+
+###Usage 
+(Once the user navigates to the desired page):
+ * Left side bar will be displayed by default. Under both 'Indeces' and 'Annotations' tabs, the rather cryptic 'manifest' label is shown. 
+ * Clicking on this 'manifest' label will toggle a panel on the right side, which contains the annotation data.
+ * The right side panel with the data can be manipulated in several ways: 
+    * Its position can be toggled between the right and bottom positions, such that the panel will fill either the full height along the right side, or fill the full width along the bottom. Every time the position is toggled, the panel size is reset.
+    * It can be closed/hidden either by clicking the 'manifest' label again, or with the close button
+    * The panel can be resized by clicking and dragging the panel border
+ * Clicking on an annotation in the right panel will highlight it with a red border, but will have no other effect.
+  
+The right panel is currently floats on top of the image, meaning that it will block part of the image from view.
+
+_NOTE:_ In the left side panel, the 'manifest' label is shown to indicated that the annotations contained within that list originate from the book manifest, that the annotations are contained in the IIIF representation of the book, which is called the Manifest. It is also possible to pull annotations from an external source such as an annotation server.
+
+ ---- 
+ 
+This transcription work on Mirador is based heavily on the work of Shaun Ellis from Princeton. This past summer, he was tasked with extending Mirador to handle transcriptions. While he progressed fairly far with the side panel display, he was ultimately forced to stop development of transcription handling in Mirador due to other looming deadlines.
+
+Our modifications to Shaun's work consisted mostly of some bug fixes and CSS changes. We added the resize capability, position toggle, close button.
+
+ ---- 
+
+###Some changes that can be made:
+ * Change label in left side bar from 'manifest' to something more meaningful - should be fairly simple
+ * Have main image viewing component resize with the transcription display panel, making the transcription panel a true side panel instead of an overlay. This would mean transcription display would no longer block the image. - (difficulty = ??)
+ * Change the appearance of transcription data (unbold text, italicise other text, etc) - easy
+ * Navigation between different types of annotations, perhaps through a tabbed interface - (difficulty = ??)
+ 
+ 
+ ----
+
+###IIIF and Mirador communities
+There has been some development in dealing with transcriptions in Mirador fairly recently. Shaun Ellis' transcription work was perhaps on of the first attempts at handling transcriptions. His work has been sitting fairly untouched since about August, barring our modifications, as he has been unable to work on it. One of the main developers is working on robust annotation capabilities for Mirador, though the focus is on annotation creation and editing. Still, this work looks promising (We saw a brief demo during one of the Mirador tech calls we attended while we were up at Tufts). This kind of work should be easy to extend to handle our data in the way we want, similar to our modifications to Shaun's work.
+
+There has been several different people all working on different "side panel" widgets for Mirador. There are widgets for annotation viewing, searching, etc. In its current state, there is no standard way of adding these widgets to Mirador, so reconciling these different widgets can be challenging.
+
