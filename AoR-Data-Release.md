@@ -1,5 +1,7 @@
 **In progress text for data release, not an actual data release announcement.**
 
+See http://archaeologyofreading.org/downloads/ for the actual data release.
+
 ***
 
 
