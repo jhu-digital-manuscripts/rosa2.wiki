@@ -16,13 +16,13 @@ This site as the most up to date version of our customization of Mirador.
   
 The right panel is currently floats on top of the image, meaning that it will block part of the image from view.
 
-_NOTE:_ In the left side panel, the 'manifest' label is shown to indicated that the annotations contained within that list originate from the book manifest, that the annotations are contained in the IIIF representation of the book, which is called the Manifest. It is also possible to pull annotations from an external source such as an annotation server.
+In the left side panel, there is a list of annotations called 'manifest'. This is the list that contains all of the AoR data. The reason behind this name comes from the origin of the code and original intention of this side panel, which was to display annotations separated according to their source. The name 'manifest' means that the annotations comes from the book data, as opposed to an external annotation server or some other source (in IIIF, the book is represented in an object called the manifest).
 
 ###Annotation XML to HTML Transformation
 
-This roughly shows how the XML annotations are translated into HTML to be displayed in Mirador
+This roughly shows how the XML annotations are translated into HTML to be displayed in Mirador:
 
-* Symbol: symbol_name (LOCATION)
+* Symbol: `symbol_name (LOCATION)`
 * Marginalia:
 
 ```
