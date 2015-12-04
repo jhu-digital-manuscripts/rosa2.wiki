@@ -6,7 +6,7 @@ This site as the most up to date version of our customization of Mirador.
 
 ###Usage 
 (Once the user navigates to the desired page):
- * Left side bar will be displayed by default. Under both 'Indeces' and 'Annotations' tabs, the rather cryptic 'manifest' label is shown. 
+ * Left side bar will be displayed by default. Under both 'Indices' and 'Annotations' tabs, the rather cryptic 'manifest' label is shown. 
  * Clicking on this 'manifest' label will toggle a panel on the right side, which contains the annotation data.
  * The right side panel with the data can be manipulated in several ways: 
     * Its position can be toggled between the right and bottom positions, such that the panel will fill either the full height along the right side, or fill the full width along the bottom. Every time the position is toggled, the panel size is reset.
