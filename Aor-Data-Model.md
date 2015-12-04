@@ -77,7 +77,7 @@ The MarginaliaText list contains transcriptions of the written text in order. Th
 *    Language identifier
 *    List of MarginaliaTextLocation
 
-Represents the text written by the reader in some language at some set of location on the page. The MarginaliaTextPositions are in reading order.
+Represents the text written by the reader in some language at some set of location on the page. The MarginaliaTextLocation list is in reading order.
 
 ## MarginaliaTextLocation
 *    Location identifier
