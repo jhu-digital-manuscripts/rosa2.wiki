@@ -1,8 +1,8 @@
-h1. Data Model
+# Data Model
 
 TODO: Say something about different classes of identifiers we are minting and how they are managed... I called the enumerations we are using, identifiers for the moment.
 
-h2. AnnotatedPage
+## AnnotatedPage
 *    Page identifier
 *    Reader identifier
 *    Pagination identifier
@@ -18,49 +18,49 @@ Quoting the transcribers manual:
 > refers to the standard bibliographical practice of giving an identifier for each leaf of a book using a
 > method inherited from the book-printing and binding methods of the early modern era.
 
-h2. Annotation
+## Annotation
 *   Referred text
 *   Location
 *   Language identifier
 
 An annotation is an intervention by a reader on a page at a location in the text in a certain language. The intervention may refer to printed text on the page. For example an underline annotation refers to the underlined text. There are a number of different types of annotations.
 
-h3. Drawing
+### Drawing
 *  Drawing identifier
 *  Method identifier
 
 A drawing represents a drawing by the reader using some method.
 
-h3. Errata
+### Errata
 *  Amended text
 
 Quoting the transcribers manual:
 > The errata tag captures the instances in which the readers makes amendments to the printed text, which include corrections
 > but also instances in which the readers aims to preserve the text.
 
-h3. Mark 
+### Mark 
 * Mark identifier
 * Method identifier
 
 Represents some mark on the page made by the reader by some method.
 
-h3. Symbol
+### Symbol
 * Symbol identifier
 
 Represents some symbol drawn by the reader. (TODO: Difference from Mark and Drawing?)
 
-h3. Underline 
+### Underline 
 * Method identifier
 * Underline type identifier
 
 Used to capture an intervention that underlines text using some method.
 
-h3. Numeral
+### Numeral
 * Number text
 
 Used to capture an intervention that consists solely of a number.
 
-h3. Marginalia
+### Marginalia
 *    Hand identifier
 *    Date
 *    Other reader identifier
@@ -73,13 +73,13 @@ A different reader than the main reader may have made the intervention.
 
 The Languages list contains transcriptions of the written text in order. There is also a translation of the written text into English.
 
-h2. MarginaliaText
+## MarginaliaText
 *    Language identifier
 *    List of MarginaliaTextLocation
 
 Represents the text written by the reader in some language at some set of location on the page. The MarginaliaTextPositions are in reading order.
 
-h2. MarginaliaTextLocation
+## MarginaliaTextLocation
 *    Location identifier
 *    Orientation angle
 *    Written text
@@ -97,7 +97,7 @@ The XRef set records references to books which are not made explicitely.
 The set of emphasis underlines captures underlining that the reader has done on their own marginalia.
 The InternalReference set records references to other places in the book being read.
 
-h2. XRef
+## XRef
 * Author identifier
 * Language identifier
 * Title text
@@ -105,13 +105,13 @@ h2. XRef
 
 Represents the quotation by the reader of a book when the reader does not explictely mention the title or author. The XRef gives the written quote, its language, the title of the book being quoted, and the author who write the book.
 
-h2. InternalReference
+## InternalReference
 *    Written text
 *    Set of ReferenceTarget
 
 An InternalReference represents a reference by text written by the reader to another place in a book.
 
-h2. ReferenceTarget
+## ReferenceTarget
 *    Page identifier
 *    Book identifier
 *    Target text
