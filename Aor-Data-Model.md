@@ -25,42 +25,42 @@ Quoting the transcribers manual:
 
 An annotation is an intervention by a reader on a page at a location in the text in a certain language. The intervention may refer to printed text on the page. For example an underline annotation refers to the underlined text. There are a number of different types of annotations.
 
-### Drawing
+### Drawing (Annotation)
 *  Drawing identifier
 *  Method identifier
 
 A drawing represents a drawing by the reader using some method.
 
-### Errata
+### Errata (Annotation)
 *  Amended text
 
 Quoting the transcribers manual:
 > The errata tag captures the instances in which the readers makes amendments to the printed text, which include corrections
 > but also instances in which the readers aims to preserve the text.
 
-### Mark 
+### Mark (Annotation)
 * Mark identifier
 * Method identifier
 
 Represents some mark on the page made by the reader by some method.
 
-### Symbol
+### Symbol (Annotation)
 * Symbol identifier
 
 Represents some symbol drawn by the reader. (TODO: Difference from Mark and Drawing?)
 
-### Underline 
+### Underline (Annotation)
 * Method identifier
 * Underline type identifier
 
 Used to capture an intervention that underlines text using some method.
 
-### Numeral
+### Numeral (Annotation)
 * Number text
 
 Used to capture an intervention that consists solely of a number.
 
-### Marginalia
+### Marginalia (Annotation)
 *    Hand identifier
 *    Date
 *    Other reader identifier
@@ -71,7 +71,7 @@ Used to capture an intervention that consists solely of a number.
 Marginalia represents text written in the margin by the reader at a date in a hand on some topic. The date may not be very precise.
 A different reader than the main reader may have made the intervention.
 
-The Languages list contains transcriptions of the written text in order. There is also a translation of the written text into English.
+The MarginaliaText list contains transcriptions of the written text in order. There is also a translation of the written text into English.
 
 ## MarginaliaText
 *    Language identifier
