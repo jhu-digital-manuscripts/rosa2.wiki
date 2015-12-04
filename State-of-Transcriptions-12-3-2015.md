@@ -18,16 +18,35 @@ The right panel is currently floats on top of the image, meaning that it will bl
 
 _NOTE:_ In the left side panel, the 'manifest' label is shown to indicated that the annotations contained within that list originate from the book manifest, that the annotations are contained in the IIIF representation of the book, which is called the Manifest. It is also possible to pull annotations from an external source such as an annotation server.
 
- ---- 
- 
+###Annotation XML to HTML Transformation
+
+This roughly shows how the XML annotations are translated into HTML to be displayed in Mirador
+
+* Symbol: symbol_name (LOCATION)
+* Marginalia:
+
+```
+bold(transcription as paragraph)
+
+italic([ transcription ])
+
+People: (list of names)
+
+Books: (list of book titles)
+
+Locations: (list of locations)
+```
+
+### Code Origin
 This transcription work on Mirador is based heavily on the work of Shaun Ellis from Princeton. This past summer, he was tasked with extending Mirador to handle transcriptions. While he progressed fairly far with the side panel display, he was ultimately forced to stop development of transcription handling in Mirador due to other looming deadlines.
 
 Our modifications to Shaun's work consisted mostly of some bug fixes and CSS changes. We added the resize capability, position toggle, close button.
 
 ###Some changes that can be made:
+ * Change the appearance of transcription data, or change how the transcription data appears in Mirador (unbold text, display data in books list above people list, for example) - easy
+ * Add the rest of the marginalia data to the transcription display (X-refs, internal refs) - easy
  * Change label in left side bar from 'manifest' to something more meaningful - should be fairly simple
  * Have main image viewing component resize with the transcription display panel, making the transcription panel a true side panel instead of an overlay. This would mean transcription display would no longer block the image. - (difficulty = ??)
- * Change the appearance of transcription data (unbold text, italicise other text, etc) - easy
  * Navigation between different types of annotations, perhaps through a tabbed interface - (difficulty = ??)
  
 ###IIIF and Mirador communities
