@@ -13,6 +13,7 @@ This site as the most up to date version of our customization of Mirador.
     * It can be closed/hidden either by clicking the 'manifest' label again, or with the close button
     * The panel can be resized by clicking and dragging the panel border
  * Clicking on an annotation in the right panel will highlight it with a red border, but will have no other effect.
+ * In the top left, there is an icon that looks like a table (spreadsheet, not furniture). Using this button, another window can be opened in Mirador. Any other book can be viewed and manipulated independently from the old workspace.
   
 The right panel is currently floats on top of the image, meaning that it will block part of the image from view.
 
@@ -47,7 +48,7 @@ Our modifications to Shaun's work consisted mostly of some bug fixes and CSS cha
  * Add the rest of the marginalia data to the transcription display (X-refs, internal refs) - easy
  * Change label in left side bar from 'manifest' to something more meaningful - should be fairly simple
  * Have main image viewing component resize with the transcription display panel, making the transcription panel a true side panel instead of an overlay. This would mean transcription display would no longer block the image. - (difficulty = ??)
- * Navigation between different types of annotations, perhaps through a tabbed interface - (difficulty = ??)
+ * It should be possible, for example, to group our annotations into separate tabs according annotation type or some other criteria. This could be done in either the right or left panels.
  
 ###IIIF and Mirador communities
 There has been some development in dealing with transcriptions in Mirador fairly recently. Shaun Ellis' transcription work was perhaps on of the first attempts at handling transcriptions. His work has been sitting fairly untouched since about August, barring our modifications, as he has been unable to work on it. One of the main developers is working on robust annotation capabilities for Mirador, though the focus is on annotation creation and editing. Still, this work looks promising (We saw a brief demo during one of the Mirador tech calls we attended while we were up at Tufts). This kind of work should be easy to extend to handle our data in the way we want, similar to our modifications to Shaun's work.
