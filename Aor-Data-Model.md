@@ -1,3 +1,7 @@
+
+* Data model documentation moved to: *
+https://docs.google.com/document/d/1yDg6lpvCklgsy60u_t6SP9RuQ22AXXysZgzY9XdpRmY/edit#
+
 # Data Model
 
 TODO: Say something about different classes of identifiers we are minting and how they are managed... I called the enumerations we are using, identifiers for the moment.
