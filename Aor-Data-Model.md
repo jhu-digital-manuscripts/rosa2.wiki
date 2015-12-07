@@ -1,5 +1,5 @@
 
-* Data model documentation moved to: *
+**Data model documentation moved to:**
 https://docs.google.com/document/d/1yDg6lpvCklgsy60u_t6SP9RuQ22AXXysZgzY9XdpRmY/edit#
 
 # Data Model
