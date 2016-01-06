@@ -16,6 +16,12 @@ Use command line tool to check that archive is valid.
 
 * Configure application container such as tomcat
 * Make sure appropriate crossdomain.xml available
+
+    <?xml version="1.0" encoding="iso-8859-1"?> 
+    <cross-domain-policy> 
+      <allow-access-from domain="*" secure="false" /> 
+    </cross-domain-policy>
+
 * Edit web.xml of webapps to be configure appropriately
 **
 * Deploy webapps
