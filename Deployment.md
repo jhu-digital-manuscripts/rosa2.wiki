@@ -1,8 +1,9 @@
-h3. Building rosa
+# Build rosa
 
 From the root directory, build with mvn package -P production.
 
-h3. Building website modules
+# Create archive
 
-Use the "production" profile.
+# Deploy IIIF endpoints
 
+# Deploy website
