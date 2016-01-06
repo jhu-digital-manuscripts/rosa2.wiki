@@ -1,6 +1,6 @@
 ## Build rosa
 
-* Check the production profile in the rosa-website modules to set some properties.
+* Check the `production` profile in the rosa-website modules to set some properties.
 * From the root directory, build with `mvn package -P production`.
 
 ## Create archive
@@ -18,10 +18,12 @@ Use command line tool to check that archive is valid.
 * Configure application container such as tomcat
 * Make sure appropriate crossdomain.xml available
 
-    <?xml version="1.0" encoding="iso-8859-1"?> 
-    <cross-domain-policy> 
-      <allow-access-from domain="*" secure="false" /> 
-    </cross-domain-policy>
+     <pre>
+     `<?xml version="1.0" encoding="iso-8859-1"?>`
+     `<cross-domain-policy>`
+       `<allow-access-from domain="*" secure="false" />`
+     `</cross-domain-policy>`
+     </pre>
 
 * Edit web.xml of webapps to be configure appropriately
 **
