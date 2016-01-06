@@ -10,6 +10,7 @@
 * [[Universal Viewer]]
 * [[AoR Data Release]]
 * [[Aor Data Model]]
+* [[Deployment]]
 
 # Project planning
 * [[Current Architecture]]
