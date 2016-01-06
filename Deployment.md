@@ -1,6 +1,7 @@
 ## Build rosa
 
-From the root directory, build with mvn package -P production.
+* Check the production profile in the rosa-website modules to set some properties.
+* From the root directory, build with `mvn package -P production`.
 
 ## Create archive
 
