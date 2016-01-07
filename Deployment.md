@@ -1,8 +1,8 @@
 ## Build rosa
 
-* Check the `production` profile in the rosa-website modules to set some properties.
-* From the root directory, build with `mvn package -P production`.
-* For some modules like iiif-*-endpoint may which to edit configuration in src/main/resources
+1. Check the `production` profile in the rosa-website modules to set some properties.
+1. From the root directory, build with `mvn package -P production`.
+1. For some modules like iiif-*-endpoint may which to edit configuration in src/main/resources
 
 ## Create archive
 
@@ -12,14 +12,14 @@ Use command line tool to check that archive is valid.
 
 ## Deploy IIIF endpoints
 
-* Configure application container such as tomcat
-* Deploy webapps
-* May edit webapp configuration in properties files. (Should be on classpath somewhere.)
+1. Configure application container such as tomcat
+1. Deploy webapps
+1. May edit webapp configuration in properties files. (Should be on classpath somewhere.)
 
 ## Deploy website
 
-* Configure application container such as tomcat
-* Make sure appropriate crossdomain.xml available at root of web server.
+1. Configure application container such as tomcat
+1. Make sure appropriate crossdomain.xml available at root of web server.
      <pre>
      `<?xml version="1.0" encoding="iso-8859-1"?>`
      `<cross-domain-policy>`
@@ -27,5 +27,5 @@ Use command line tool to check that archive is valid.
      `</cross-domain-policy>`
      </pre>
 
-* Edit web.xml of webapps to be configure appropriately. May be done more easily after deployment depending on container
-* Deploy webapps
+1. Edit web.xml of webapps to be configure appropriately. May be done more easily after deployment depending on container
+1. Deploy webapps
