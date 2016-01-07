@@ -27,6 +27,5 @@ Use command line tool to check that archive is valid.
      `</cross-domain-policy>`
      </pre>
 
-* Edit web.xml of webapps to be configure appropriately
-** May be done more easily after deployment depending on container
+* Edit web.xml of webapps to be configure appropriately. May be done more easily after deployment depending on container
 * Deploy webapps
