@@ -13,7 +13,7 @@ Use command line tool to check that archive is valid.
 ## Deploy IIIF endpoints
 
 1. Configure application container such as tomcat
-1. If your image ids have slashes in them be sure to configure your server to allow them.
+1. If your image ids have slashes in them be sure to configure your server to allow them. If you are using a proxy it must pass the original url to the services, not a percent decoded url.
 1. Deploy webapps
 1. May edit webapp configuration in properties files. (Should be on classpath somewhere.)
 
