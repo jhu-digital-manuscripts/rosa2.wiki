@@ -19,6 +19,7 @@ Use command line tool to check that archive is valid.
 ## Deploy website
 
 1. Configure application container such as tomcat
+1. Ensure that container has compression turned on for xml and javascript
 1. Make sure appropriate crossdomain.xml available at root of web server.
      <pre>
      `<?xml version="1.0" encoding="iso-8859-1"?>`
