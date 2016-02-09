@@ -46,13 +46,14 @@ h2. Result
         { 
           "context": "The <B>cow</B> is a noble and beautiful creature.",
           "object": {
-             "@id": "http://example.org/service/canvas/3"
-             "@type" "sc:Canvas" 
-             "label" "Page 3"
+             "@id": "http://example.org/service/canvas/3",
+             "@type" "sc:Canvas",
+             "label" "Page 3",
           },
           "manifest": {
-             "@id": "http://example.org/service/manifest" 
-           }
+             "@id": "http://example.org/service/manifest",
+             "label": "Big Book of Cows" 
+           },
         } 
-      ]
+      ],
     }
