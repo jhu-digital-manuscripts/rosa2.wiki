@@ -26,10 +26,10 @@ A query returns objects that match unions and intersections of these fields.
 PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
 
 Parameters:
-* q
-* o
-* m
-* r
+* q: query
+* o: Optional position of the first match which the search service should return in the list of total results.
+* m: Optional number of matches which the search service will return.
+* r: Optional resume token to resume a search.
 
 h2. Result
 
