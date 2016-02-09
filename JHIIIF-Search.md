@@ -35,7 +35,7 @@ Parameters:
 * m: Optional number of matches which the search service will return.
 * r: Optional resume token to resume a search.
 
-## Result
+## Search Result
     {
       "@context":"http://iiif.io/api/presentation/2/context.json",
       "@id":"http://example.org/service/manifest/jhsearch?q=cow",
@@ -56,3 +56,7 @@ Parameters:
         } 
       ],
     }
+
+## Search Service info request
+
+Metadata about available search fields...
