@@ -40,7 +40,9 @@ Parameters:
       "@context":"http://iiif.io/api/presentation/2/context.json",
       "@id":"http://example.org/service/manifest/jhsearch?q=cow",
       "@type":"JHIIIF_SEARCH_RESULT",
-
+      "total": "300",
+      "resume:" "0x23234213423",
+      "query:" "cow",
       "matches": [
         { 
           "context": "<B>Cows</B> are a noble and beautiful creatures.",
