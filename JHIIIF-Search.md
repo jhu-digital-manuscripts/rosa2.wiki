@@ -38,18 +38,25 @@ Degrades into...
 
 PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
 
+Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=cow&o=40&m=20`
+
 Parameters:
-* q: query
-* o: Optional position of the first match which the search service should return in the list of total results.
-* m: Optional number of matches which the search service will return.
-* r: Optional resume token to resume a search.
+* q: query (need to describe query syntax?)
+* o: (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
+* m: (OPTIONAL) number of matches which the search service will return per results page.
+* r: (OPTIONAL) resume token to resume a search.
 
 ## Search Result
+**** - Possible additions
+
+``` javascript
     {
       "@context":"http://iiif.io/api/presentation/2/context.json",
       "@id":"http://example.org/service/manifest/jhsearch?q=cow",
       "@type":"JHIIIF_SEARCH_RESULT",
       "total": "300",
+****  "startIndex": 40,
+****  "matchesPerPage": 20,   // (not really needed, can derive from 'matches.length')?
       "resume:" "0x23234213423",
       "query:" "cow",
       "matches": [
@@ -67,6 +74,20 @@ Parameters:
         }, ... more matches ...
       ],
     }
+```
+* **total** : total number of results in the search. The returned matches does not have to be equal to this number if the matches are paged.
+* **resume** : resume token that can be used to resume this search if the results are paged.
+* **query** : the query (as a string) that was searched to generate these results
+* **matches** : array of search matches
+  * **context** : contains HTML context that may include highlighting of query 
+  * **object** : a reference to the object on which this match was found
+  * **manifest** : (OPTIONAL) a reference to the manifest that the matched object
+  
+IIIF Reference contains enough information about a IIIF Presentation object to display in a useful way. It contains the following data
+  * **@id** : URI uniquely identifying the IIIF Presentation object that can be used to retreive the full object
+  * **@type** : object type (sc:Canvas|sc:Manifest|sc:Collection|sc:Annotation|JHIIIF_SEARCH_RESULT)
+  * **label** : human readable label to display to the user (simple string or HTML?)
+
 
 ## Search Service info request
 
