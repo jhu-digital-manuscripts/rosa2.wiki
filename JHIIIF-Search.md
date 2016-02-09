@@ -16,14 +16,14 @@ Just as in IIIF Search API resources indicate the JHIIIF Search service is avail
       }
     }
 
-h2. Search model
+## Search model
 
-Set of fields.
-Syntax.
+Each object is indexed as a set of fields.
+A query returns objects that match unions and intersections of these fields.
 
-h2. Making a query
+## Making a query
 
-MANIFEST_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
+PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
 
 Parameters:
 * q
