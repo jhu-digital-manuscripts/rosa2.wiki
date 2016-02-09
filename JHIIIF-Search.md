@@ -39,20 +39,19 @@ h2. Result
 
     {
       "@context":"http://iiif.io/api/presentation/2/context.json",
-      "@id":"http://example.org/service/manifest/search?q=cow",
+      "@id":"http://example.org/service/manifest/jhsearch?q=cow",
       "@type":"JHIIIF_SEARCH_RESULT",
 
       "matches": [
         { 
-          "@type": "JHIIIF_SEARCH_MATCH",
           "context": "The <B>cow</B> is a noble and beautiful creature.",
           "object": {
-             "@id": ""
-             "@type" "" 
-             "label" ""
+             "@id": "http://example.org/service/canvas/3"
+             "@type" "sc:Canvas" 
+             "label" "Page 3"
           },
           "manifest": {
-
+             "@id": "http://example.org/service/manifest" 
            }
         } 
       ]
