@@ -11,7 +11,7 @@
 * [[AoR Data Release]]
 * [[Aor Data Model]]
 * [[Deployment]]
-* [[JH IIIF Search]]
+* [[JHIIIF Search]]
 
 # Project planning
 * [[Current Architecture]]
