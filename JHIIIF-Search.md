@@ -21,6 +21,12 @@ Just as in IIIF Search API resources indicate the JHIIIF Search service is avail
 Each object is indexed as a set of fields.
 A query returns objects that match unions and intersections of these fields.
 
+### Standard fields
+
+|Field|Type|Cardinality|Description| 
+|OBJECT_ID|URI|1|URI of presentation API object|
+|COLLECTION_ID|URI|0-*|URI of presentation API collection|
+
 ### Syntax
 
 Degrades into...
