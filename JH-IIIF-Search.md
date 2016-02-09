@@ -1,8 +1,19 @@
-h2. Introduction
+## Introduction
 
 JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics.
 
 In addition we need greater control over the search.
+
+## Integration with IIIF Presentation API
+
+    {
+      // ... the resource that the search service is associated with ...
+      "service": {
+        "@context": "CONTEXT_URI",
+        "@id": "http://example.org/services/identifier/jhsearch",
+        "profile": "PROFILE_URI"
+      }
+    }
 
 h2. Search model
 
