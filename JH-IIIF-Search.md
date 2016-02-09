@@ -6,6 +6,7 @@ In addition we need greater control over the search.
 
 ## Integration with IIIF Presentation API
 
+Just as in IIIF Search API resources indicate the JHIIIF Search service is available.
     {
       // ... the resource that the search service is associated with ...
       "service": {
