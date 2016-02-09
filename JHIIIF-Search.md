@@ -8,14 +8,13 @@ In addition we need more powerful query capability.
 
 Just as in IIIF Search API resources indicate the JHIIIF Search service is available.
 
-     {
-      // ... the resource that the search service is associated with ...
+    {
       "service": {
-        "@context": "CONTEXT_URI",
-        "@id": "http://example.org/services/identifier/jhsearch",
-        "profile": "PROFILE_URI"
+        "@context": "JHIIIF_SEARCH_CONTEXT_URI",
+        "@id": "http://example.org/manifest/name/jhsearch",
+        "profile": "JHIIIF_SEARCH_PROFILE_URI"
       }
-     }
+    }
 
 h2. Search model
 
