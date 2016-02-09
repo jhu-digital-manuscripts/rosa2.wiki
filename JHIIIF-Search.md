@@ -26,7 +26,7 @@ A query returns objects that match unions and intersections of these fields.
 | Field | Type | Cardinality | Description | 
 | --- | --- | --- | --- |
 | OBJECT_ID | URI | 1 | URI of matched presentation API object |
-| OBJECT_TYPE | URI | 1 | Type of matced object |
+| OBJECT_TYPE | URI | 1 | Type of matched object |
 | COLLECTION_ID | URI | 0-* | URI of collection containing object |
 | MANIFEST_ID | URI | 0-* | URI of manifest containing object |
 
