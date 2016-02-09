@@ -55,7 +55,7 @@ Parameters:
              "@id": "http://example.org/service/manifest",
              "label": "Big Book of Cows" 
            },
-        } 
+        }, ... more matches ...
       ],
     }
 
