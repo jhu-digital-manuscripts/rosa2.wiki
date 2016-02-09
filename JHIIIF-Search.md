@@ -44,7 +44,7 @@ h2. Result
 
       "matches": [
         { 
-          "context": "The <B>cow</B> is a noble and beautiful creature.",
+          "context": "<B>Cows</B> are a noble and beautiful creatures.",
           "object": {
              "@id": "http://example.org/service/canvas/3",
              "@type" "sc:Canvas",
