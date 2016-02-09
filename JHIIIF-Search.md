@@ -7,14 +7,15 @@ In addition we need more powerful query capability.
 ## Integration with IIIF Presentation API
 
 Just as in IIIF Search API resources indicate the JHIIIF Search service is available.
-    {
+
+     {
       // ... the resource that the search service is associated with ...
       "service": {
         "@context": "CONTEXT_URI",
         "@id": "http://example.org/services/identifier/jhsearch",
         "profile": "PROFILE_URI"
       }
-    }
+     }
 
 h2. Search model
 
