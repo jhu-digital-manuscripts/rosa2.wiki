@@ -1,9 +1,23 @@
+h2. Introduction
 
-h2. What missing in IIIF Search
+JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics.
+
+In addition we need greater control over the search.
 
 h2. Search model
 
+Set of fields.
+Syntax.
+
 h2. Making a query
+
+MANIFEST_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
+
+Parameters:
+* q
+* o
+* m
+* r
 
 h2. Result
 
