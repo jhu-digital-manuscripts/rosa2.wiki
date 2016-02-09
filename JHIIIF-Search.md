@@ -39,12 +39,21 @@ h2. Result
 
     {
       "@context":"http://iiif.io/api/presentation/2/context.json",
-      "@id":"http://example.org/service/manifest/search?q=bird&motivation=painting",
-      "@type":"JHSEARCH_RESULT",
+      "@id":"http://example.org/service/manifest/search?q=cow",
+      "@type":"JHIIIF_SEARCH_RESULT",
 
       "matches": [
-        {
-     
-        }
+        { 
+          "@type": "JHIIIF_SEARCH_MATCH",
+          "context": "The <B>cow</B> is a noble and beautiful creature.",
+          "object": {
+             "@id": ""
+             "@type" "" 
+             "label" ""
+          },
+          "manifest": {
+
+           }
+        } 
       ]
     }
