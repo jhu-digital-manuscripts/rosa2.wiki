@@ -10,9 +10,9 @@ Just as in IIIF Search API resources indicate the JHIIIF Search service is avail
 
     {
       "service": {
-        "@context": "JHIIIF_SEARCH_CONTEXT_URI",
+        "@context": "http://manuscriptlib.org/api/jhiiif/search/context.json",
         "@id": "http://example.org/manifest/name/jhsearch",
-        "profile": "JHIIIF_SEARCH_PROFILE_URI"
+        "profile": "http://manuscriptlib.org/api/jhiiif/search/profile"
       }
     }
 
@@ -51,13 +51,13 @@ Parameters:
 
 ``` javascript
     {
-      "@context":"http://iiif.io/api/presentation/2/context.json",
+      "@context":"http://manuscriptlib.org/api/jhiiif/search/context.json",
       "@id":"http://example.org/service/manifest/jhsearch?q=cow",
-      "@type":"JHIIIF_SEARCH_RESULT",
+      "@type":"jh:SearchResult",
       "total": "300",
-****  "startIndex": 40,
-****  "matchesPerPage": 20,   // (not really needed, can derive from 'matches.length')?
-      "resume:" "0x23234213423",
+      "offset": 40,
+      "max_matches": 20,
+      "resume:" "opaque string",
       "query:" "cow",
       "matches": [
         { 
