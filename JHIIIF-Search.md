@@ -31,6 +31,17 @@ A query returns objects that match unions and intersections of these fields.
 | MANIFEST_ID | URI | 0-* | URI of manifest containing object |
 
 ### Syntax
+ Grammar:
+ * Query -> Term | "(" Query Operation Query ")"
+ * Operation -> "&" | "|"
+ * Term -> Field ~ ":" Value
+ * Field -> [\w_-]+ (letters, _, -)
+ * Value -> "'" ~ .* ~ "'" (backslash is escape character)
+ 
+Examples
+  * title:'pig cow'
+  * title:'"cows are great" + pig'
+  * (title:'cow' & manifest_id:'http://example.org/manifest/name/')
 
 Degrades into...
 
