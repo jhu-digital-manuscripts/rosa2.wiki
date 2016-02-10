@@ -61,7 +61,6 @@ Parameters:
 * **r** : (OPTIONAL) resume token to resume a search.
 
 ## Search Result
-**** - Possible additions
 
 ``` javascript
     {
@@ -90,6 +89,8 @@ Parameters:
     }
 ```
 * **total** : total number of results in the search. The returned matches does not have to be equal to this number if the matches are paged.
+* **offset** : starting index of the current search page within the total result list.
+* **max_matches** : results returned per page.
 * **resume** : resume token that can be used to resume this search if the results are paged.
 * **query** : the query (as a string) that was searched to generate these results
 * **matches** : array of search matches
