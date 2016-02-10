@@ -43,6 +43,9 @@ Examples
   * title:'"cows are great" + pig'
   * (title:'cow' & manifest_id:'http://example.org/manifest/name/')
 
+Values interpretation depends on field.
+Text fields support lucene query syntax: [https://lucene.apache.org/core/5_2_1/queryparser/org/apache/lucene/queryparser/simple/SimpleQueryParser.html]
+
 Degrades into...
 
 ## Making a query
