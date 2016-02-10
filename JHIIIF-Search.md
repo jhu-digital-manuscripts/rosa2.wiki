@@ -41,10 +41,10 @@ PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
 Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=cow&o=40&m=20`
 
 Parameters:
-* q: query (need to describe query syntax?)
-* o: (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
-* m: (OPTIONAL) number of matches which the search service will return per results page.
-* r: (OPTIONAL) resume token to resume a search.
+* **q** : query (need to describe query syntax?)
+* **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
+* **m** : (OPTIONAL) number of matches which the search service will return per results page.
+* **r** : (OPTIONAL) resume token to resume a search.
 
 ## Search Result
 **** - Possible additions
