@@ -84,28 +84,28 @@ Parameters:
 
 ``` javascript
     {
-      "@context":"http://manuscriptlib.org/api/jhiiif/search/context.json",
-      "@id":"http://example.org/service/manifest/jhsearch?q=cow",
-      "@type":"jh:SearchResult",
+      "@context": "http://manuscriptlib.org/api/jhiiif/search/context.json",
+      "@id": "http://example.org/service/manifest/jhsearch?q=cow",
+      "@type": "jh:SearchResult",
       "total": "300",
       "offset": 40,
       "max_matches": 20,
-      "resume:" "opaque string",
-      "query:" "cow",
+      "resume": "opaque string",
+      "query": "cow",
       "matches": [
         { 
           "context": "<B>Cows</B> are a noble and beautiful creatures.",
           "object": {
              "@id": "http://example.org/service/canvas/3",
-             "@type" "sc:Canvas",
-             "label" "Page 3",
+             "@type": "sc:Canvas",
+             "label": "Page 3",
           },
           "manifest": {
              "@id": "http://example.org/service/manifest",
              "label": "Big Book of Cows" 
-           },
+           }
         }, ... more matches ...
-      ],
+      ]
     }
 ```
 * **total** : total number of results in the search. The returned matches does not have to be equal to this number if the matches are paged.
