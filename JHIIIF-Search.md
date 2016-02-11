@@ -50,13 +50,14 @@ _Grammar_:
     * `FIELD:VALUE`
 * **Field** - a search field recognized by the search service, used to narrow search results. Valid characters include any letter, lower case or upper case, underscore, and hyphen
     * [\w_-]+
-* **Value** - a word or phrase to search for. All characters are valid. If multiple words make up the Value (there exists spaces within the Value), then the value MUST be surrounded by double quotes. Double quotes can be used within the Value in order return only results that match the exact quoted phrase. These double quotes must be escaped. 
+* **Value** - a word or phrase to search for. All characters are valid. The Value should be surrounded by single quotes. Any other single quotes (or apostrophe) should be escaped.
     * "" ~.*~ ""
 
 The following characters MUST be escaped in the value: 
-    * `+ | " ( ) ' \ - *`
-    * `*` does not need to be escaped if it appears as the last character in the value.
-    * `-` does not need to be escaped if it appears after first character in the value. Appearance as the first character MUST be escaped.
+
+* `+ | " ( ) ' \ - *`
+* `*` does not need to be escaped if it appears as the last character in the value.
+* `-` does not need to be escaped if it appears after first character in the value. Appearance as the first character MUST be escaped.
  
 Examples
   * title:'pig cow'
