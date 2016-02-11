@@ -37,6 +37,26 @@ A query returns objects that match unions and intersections of these fields.
  * Term -> Field ~ ":" Value
  * Field -> [\w_-]+ (letters, _, -)
  * Value -> "'" ~ .* ~ "'" (backslash is escape character)
+
+_Grammar_:
+
+* **Query** - a query can be a term or phrase, where a phrase consists of two queries with a known relationship, defined by an operation. A query phrase must be surrounded by parenthesis
+    * Term
+    * `(QUERY OPERATION QUERY)`
+* **Operation** - relationship between two queries. This relationship is boolean in nature and can be  AND or OR.
+    * `&` - AND operator
+    * `|` - OR operator
+* **Term** - a possible value of a query, a term consists of a search field and some string value to search
+    * `FIELD:VALUE`
+* **Field** - a search field recognized by the search service, used to narrow search results. Valid characters include any letter, lower case or upper case, underscore, and hyphen
+    * [\w_-]+
+* **Value** - a word or phrase to search for. All characters are valid. If multiple words make up the Value (there exists spaces within the Value), then the value MUST be surrounded by double quotes. Double quotes can be used within the Value in order return only results that match the exact quoted phrase. These double quotes must be escaped. 
+    * "" ~.*~ ""
+
+The following characters MUST be escaped in the value: 
+    * `+ | " ( ) ' \ - *`
+    * `*` does not need to be escaped if it appears as the last character in the value.
+    * `-` does not need to be escaped if it appears after first character in the value. Appearance as the first character MUST be escaped.
  
 Examples
   * title:'pig cow'
