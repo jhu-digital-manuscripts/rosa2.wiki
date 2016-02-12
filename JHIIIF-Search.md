@@ -25,10 +25,22 @@ A query returns objects that match unions and intersections of these fields.
 
 | Field | Type | Cardinality | Description | 
 | --- | --- | --- | --- |
-| OBJECT_ID | URI | 1 | URI of matched presentation API object |
-| OBJECT_TYPE | URI | 1 | Type of matched object |
-| COLLECTION_ID | URI | 0-* | URI of collection containing object |
-| MANIFEST_ID | URI | 0-* | URI of manifest containing object |
+| object_id | URI | 1 | URI of matched presentation API object |
+| object_type | URI | 1 | Type of matched object |
+| collection_id | URI | 0-* | URI of collection containing object |
+| manifest_id | URI | 0-* | URI of manifest containing object |
+
+### AoR fields for canvas objects
+
+| Field | Type | Cardinality | Description | 
+| --- | --- | --- | --- |
+| marginalia | Text | 0-* | Transcription of marginalia, translation of transcription, referenced text |
+| symbol | URI | 0-* | symbol id|
+| drawing | URI | 0-* | drawing id|
+| numeral | Text | 0-* | number and referenced text|
+| mark | URI  and Text| 0-* | mark id and referenced text |
+| errata | Text| 0-* | correction and referenced text |
+| underline | URI and Text| 0-* | underlined text |
 
 ### Syntax
  Grammar:
