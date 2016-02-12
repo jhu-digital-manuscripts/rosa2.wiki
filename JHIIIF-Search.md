@@ -35,12 +35,12 @@ A query returns objects that match unions and intersections of these fields.
 | Field | Type | Cardinality | Description | 
 | --- | --- | --- | --- |
 | marginalia | Text | 0-* | Transcription of marginalia, translation of transcription, referenced text |
-| symbol | URI | 0-* | symbol id|
-| drawing | URI | 0-* | drawing id|
+| symbol | Id | 0-* | symbol id|
+| drawing | Id | 0-* | drawing id|
 | numeral | Text | 0-* | number and referenced text|
-| mark | URI  and Text| 0-* | mark id and referenced text |
+| mark | Id  and Text| 0-* | mark id and referenced text |
 | errata | Text| 0-* | correction and referenced text |
-| underline | URI and Text| 0-* | underlined text |
+| underline | Id and Text| 0-* | underlined text |
 
 ### Syntax
  Grammar:
