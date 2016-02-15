@@ -140,3 +140,51 @@ IIIF Reference contains enough information about a IIIF Presentation object to d
 ## Search Service info request
 
 Metadata about available search fields...
+
+``` javascript
+// Search Service Info request data format:
+// All fields are required, unless marked (OPTIONAL)
+{
+  query : {
+	fields: [ ], // Array of search fields. Strings here will match with keys in 'search.inputs'. No defaults.
+	operators: [ ], // (OPTIONAL) Array of search search operators (currently not used). No defaults
+	delimiters: {
+	  'term' : '&',	// character to delimit search terms. Default: '&'
+	  'field' : ':'	// character to delimit a search field and value. Default: ':'
+	}
+  },
+  search : {
+	// Drop down element. In an advanced search UI, this element will let a query fragment be restricted to a single field.
+	'categories' : {
+	  'label' : 'Categories', // Drop down label, human readable. Default: 'Categories'
+	  'class' : 'advanced-search-categories', // CSS class. Default: 'advanced-search-categories'
+	  'choices' : [ ] // All possible search fields. No defaults.
+	},
+	// User input config. These will create UI elements for different search fields. Input key MUST  match a name in the 'query.fields] array.
+	// If a search field exists but has no associated input here, defaults will be used as described below.
+	'inputs' : {
+	  // ----- DEFAULTS --------
+	  // Any search field with no associated Input config will use these settings.
+	  // '{field}' string will be replaced with the search field name, as seen in the query.fields property.
+	  '{field}' : {
+		'label' : '',	// Human readable label. No default.
+		'class' : 'advanced-search-{field}',	// CSS class for input. Default: 'advanced-search-{field}'
+		'type' : 'text',	// Type of input (text|dropdown). Default: 'text'
+		'query' : '{field}',	// String to use as the field when constructing the search query. Default: '{field}'
+		'placeholder' : 'Search {field}' 	// Place holder text to display to the user, used only for 'text' input.
+	  }, // ----- END DEFAULT -----
+	  
+	  // ----- Case of set options, you can use a drop down to limit user input. -----
+	  // These MUST be specified in the search.inputs config, as default settings will force a field
+	  // to use text input.
+	  {
+	    'type' : 'dropdown',
+		'choices' : [ ], // Array of Strings with all possible user choices. These strings will be displayed to the user and will be HTML escaped.
+		'addBlank' : true, 	// (TRUE|FALSE) will add a blank option at the top of the list if TRUE.
+	  }
+	  
+	  // TODO: syntax to specify both dropdown + text input
+	}
+  }
+}
+```
