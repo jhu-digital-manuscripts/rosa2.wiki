@@ -28,7 +28,7 @@ A query returns objects that match unions and intersections of these fields.
 | object_id | URI | 1 | URI of matched presentation API object |
 | object_type | URI | 1 | Type of matched object |
 | collection_id | URI | 0-* | URI of collection containing object |
-| manifest_id | URI | 0-* | URI of manifest containing object |
+| manifest_id | URI | 0-1 | URI of manifest containing object |
 
 ### AoR fields for canvas objects
 
