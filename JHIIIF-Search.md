@@ -53,12 +53,12 @@ A query returns objects that match unions and intersections of these fields.
 
 _Grammar_:
 
-* **Query** - a query can simple or complex. A simple query is a term. A complex query is a boolean operation on two other queries and must be surrounded my parenthesis.
+* **Query** - a query can simple or complex. A simple query is a term. A complex query is a boolean operation on two sub-queries and must be surrounded my parenthesis.
     * Term
     * `(QUERY OPERATION QUERY)`
-* **Operation** - relationship between two queries. This relationship is boolean in nature and can be  AND or OR.
-    * `&` - AND operator
-    * `|` - OR operator
+* **Operation** - Mechanism to combine two queries.
+    * `&` - Intersection operation - Only matches which are in the result of both sub-queries are kept.
+    * `|` - Union operation - All matches of each sub-query are kept.
 * **Term** - a possible value of a query, a term consists of a search field and some string value to search
     * `FIELD:VALUE`
 * **Field** - a search field recognized by the search service, used to narrow search results. Valid characters include any letter, lower case or upper case, underscore, and hyphen
