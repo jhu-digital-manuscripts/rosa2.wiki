@@ -1,3 +1,5 @@
+# Under construction notes on a IIIF Search specification
+
 ## Introduction
 
 JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics.
