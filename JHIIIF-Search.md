@@ -2,7 +2,7 @@
 
 JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics.
 
-In addition we need more powerful query capability.
+In addition we need support for nested boolean queries.
 
 ## Integration with IIIF Presentation API
 
@@ -10,9 +10,9 @@ Just as in IIIF Search API resources indicate the JHIIIF Search service is avail
 
     {
       "service": {
-        "@context": "http://manuscriptlib.org/api/jhiiif/search/context.json",
+        "@context": "http://manuscriptlib.org/jhiiif/search/context.json",
         "@id": "http://example.org/manifest/name/jhsearch",
-        "profile": "http://manuscriptlib.org/api/jhiiif/search/profile"
+        "profile": "http://manuscriptlib.org/jhiiif/search/profile"
       }
     }
 
