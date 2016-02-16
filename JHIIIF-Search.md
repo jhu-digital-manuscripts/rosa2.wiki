@@ -18,7 +18,7 @@ Just as in IIIF Search API resources indicate the JHIIIF Search service is avail
 
 ## Search model
 
-Each object is indexed as a set of fields.
+Each object is indexed as a set of fields. The standard fields must be present as shown below. Depending on the content, implementations will add other fields to suit their needs.
 A query returns objects that match unions and intersections of these fields.
 
 ### Standard fields
@@ -59,28 +59,23 @@ _Grammar_:
 * **Operation** - Mechanism to combine two queries.
     * `&` - Intersection operation - Only matches which are in the result of both sub-queries are kept.
     * `|` - Union operation - All matches of each sub-query are kept.
-* **Term** - a possible value of a query, a term consists of a search field and some string value to search
+* **Term** - Matches objects which contain a field which matches the value. The exact mechanics of that matching depend on the implementation.
     * `FIELD:VALUE`
 * **Field** - a search field recognized by the search service, used to narrow search results. Valid characters include any letter, lower case or upper case, underscore, and hyphen
     * [\w_-]+
 * **Value** - a word or phrase to search for. All characters are valid. The Value should be surrounded by single quotes. Any other single quotes (or apostrophe) should be escaped.
     * "" ~.*~ ""
 
-The following characters MUST be escaped in the value: 
-
-* `' \`
-* `*` does not need to be escaped if it appears as the last character in the value.
-* `-` does not need to be escaped if it appears after first character in the value. Appearance as the first character MUST be escaped.
- 
 Examples
   * title:'pig cow'
   * title:'"cows are great" + pig'
   * (title:'cow' & manifest_id:'http://example.org/manifest/name/')
 
-Values interpretation depends on field.
+#### Lucene implementation notes
+
 Text fields support lucene query syntax: [https://lucene.apache.org/core/5_2_1/queryparser/org/apache/lucene/queryparser/simple/SimpleQueryParser.html]
 
-Degrades into...
+Note the special behavior of some characters. Those may have to be escaped in the *lucene syntax* depending on what the client wants the behavior to be. 
 
 ## Making a query
 
