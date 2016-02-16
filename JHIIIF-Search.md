@@ -2,7 +2,7 @@
 
 JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics.
 
-In addition we need support for nested boolean queries.
+In addition we need support for nested boolean queries and a syntax for the client to construct such queries.
 
 ## Integration with IIIF Presentation API
 
@@ -43,6 +43,7 @@ A query returns objects that match unions and intersections of these fields.
 | underline | Id and Text| 0-* | underlined text |
 
 ### Syntax
+
  Grammar:
  * Query -> Term | "(" Query Operation Query ")"
  * Operation -> "&" | "|"
