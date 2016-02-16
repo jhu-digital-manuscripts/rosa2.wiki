@@ -59,8 +59,8 @@ _Grammar_:
     * Term
     * `(QUERY OPERATION QUERY)`
 * **Operation** - Mechanism to combine two queries.
-    * `&` - Intersection operation - Only matches which are in the result of both sub-queries are kept.
-    * `|` - Union operation - All matches of each sub-query are kept.
+    * `&` - Intersection operation - Match objects which match all sub-queries.
+    * `|` - Union operation - Match objects which match any sub-query.
 * **Term** - Matches objects which contain a field which matches the value. The exact mechanics of that matching depend on the implementation.
     * `FIELD:VALUE`
 * **Field** - a search field recognized by the search service, used to narrow search results. Valid characters include any letter, lower case or upper case, underscore, and hyphen
@@ -86,7 +86,7 @@ PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
 Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=cow&o=40&m=20`
 
 Parameters:
-* **q** : query in syntax above. If it can't be parsed, makes a best effort to query reasonable fields
+* **q** : query in syntax above. If it can't be parsed, returns 400 error.
 * **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
 * **m** : (OPTIONAL) number of matches which the search service will return per results page.
 * **r** : (OPTIONAL) resume token to resume a search.
