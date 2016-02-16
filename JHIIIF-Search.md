@@ -45,11 +45,11 @@ A query returns objects that match unions and intersections of these fields.
 ### Syntax
 
  Grammar:
- * Query -> Term | `(` Query Operation Query `)`
- * Operation -> `&` | `|`
- * Term -> Field`:`Value
- * Field -> [\w_-]+ (letters, _, -)
- * Value -> `'`.*`'` (backslash is escape character)
+ * **Query** -> **Term** or `(` **Query** **Operation** **Query** `)`
+ * **Operation** -> `&` or `|`
+ * **Term** -> **Field**`:`**Value**
+ * **Field** -> [\w_-]+ (letters, _, -)
+ * **Value** -> `'`.*`'` (backslash is escape character)
 
 _Grammar_:
 
