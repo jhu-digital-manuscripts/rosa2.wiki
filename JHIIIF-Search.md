@@ -1,4 +1,4 @@
-# Under construction notes on a IIIF Search specification
+# Rough draft of IIIF Search specification
 
 ## Introduction
 
