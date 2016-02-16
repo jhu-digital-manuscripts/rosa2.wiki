@@ -1,4 +1,4 @@
-# Rough draft of IIIF Search specification
+# Rough draft of a IIIF Search specification
 
 ## Introduction
 
