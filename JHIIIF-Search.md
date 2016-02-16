@@ -53,7 +53,7 @@ A query returns objects that match unions and intersections of these fields.
 
 _Grammar_:
 
-* **Query** - a query can be a term or phrase, where a phrase consists of two queries with a known relationship, defined by an operation. A query phrase must be surrounded by parenthesis
+* **Query** - a query can simple or complex. A simple query is a term. A complex query is a boolean operation on two other queries and must be surrounded my parenthesis.
     * Term
     * `(QUERY OPERATION QUERY)`
 * **Operation** - relationship between two queries. This relationship is boolean in nature and can be  AND or OR.
