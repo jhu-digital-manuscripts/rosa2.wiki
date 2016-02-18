@@ -95,7 +95,7 @@ Parameters:
 
 ``` javascript
     {
-      "@context": "http://manuscriptlib.org/api/jhiiif/search/context.json",
+      "@context": "http://manuscriptlib.org/jhiiif/search/context.json",
       "@id": "http://example.org/service/manifest/jhsearch?q=cow",
       "@type": "jh:SearchResult",
       "total": "300",
