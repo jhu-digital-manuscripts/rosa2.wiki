@@ -42,7 +42,7 @@ A query returns objects that match unions and intersections of these fields.
 | numeral | Text | 0-* | number and referenced text|
 | mark | Id  and Text| 0-* | mark id and referenced text |
 | errata | Text| 0-* | correction and referenced text |
-| underline | Id and Text| 0-* | underlined text |
+| underline | Text| 0-* | underlined text |
 
 ### Syntax
 
@@ -136,6 +136,10 @@ IIIF Reference contains enough information about a IIIF Presentation object to d
 
 
 ## Search Service info request
+
+Unimplemented. Just speculation for now. Make this more abstract.
+
+Service at some place like OBJECT_URI/jhsearch/info.json?
 
 Metadata about available search fields...
 
