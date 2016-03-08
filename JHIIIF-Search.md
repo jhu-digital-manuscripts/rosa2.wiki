@@ -151,7 +151,7 @@ TODO: Should this return JSON-LD?
   'fields' : [{
     'field' : 'title', // Required field id to use when constructing query
     'label' : 'Title', // Required short human readable label
-    'description' : 'Prefix or suffix added to a name', // Required human readable description of field suitable for tooltip
+    'description' : 'Prefix or suffix of a name', // Required human readable description
     'enum' : []       // Optional list of values field can take.
   }, // More fields
   ],
