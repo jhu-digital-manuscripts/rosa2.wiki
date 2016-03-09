@@ -36,12 +36,12 @@ A query returns objects that match unions and intersections of these fields.
 
 | Field | Type | Cardinality | Description | 
 | --- | --- | --- | --- |
-| marginalia | Text | 0-* | Transcription of marginalia, translation of transcription, referenced text |
-| symbol | Id | 0-* | symbol id|
-| drawing | Id | 0-* | drawing id|
-| numeral | Text | 0-* | number and referenced text|
-| mark | Id  and Text| 0-* | mark id and referenced text |
-| errata | Text| 0-* | correction and referenced text |
+| marginalia | Text | 0-* | Transcription of marginalia, translation of transcription, referenced text, book titles, people, locations |
+| symbol | Id | 0-* | symbol id, referenced text|
+| drawing | Id | 0-* | drawing id, referenced text|
+| numeral | Text | 0-* | numeral, referenced text|
+| mark | Id  and Text| 0-* | mark id, referenced text |
+| errata | Text| 0-* | correction, referenced text |
 | underline | Text| 0-* | underlined text |
 
 ### Syntax
