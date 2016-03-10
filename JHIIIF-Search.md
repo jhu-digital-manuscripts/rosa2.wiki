@@ -43,6 +43,8 @@ A query returns objects that match unions and intersections of these fields.
 | mark | Id  and Text| 0-* | mark id, referenced text |
 | errata | Text| 0-* | correction, referenced text |
 | underline | Text| 0-* | underlined text |
+| emphasis | Text | 0-* | underlined text in marginalia |
+| cross_reference | Text | 0-* | Book titles, people |
 
 ### Syntax
 
