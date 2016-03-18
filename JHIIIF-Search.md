@@ -1,4 +1,6 @@
-# Rough draft of a IIIF Search specification
+# Rough draft of a new IIIF Search specification
+
+*In progress!*
 
 ## Introduction
 
