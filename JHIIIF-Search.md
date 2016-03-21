@@ -147,6 +147,8 @@ A search info request returns information needed by an application to use the se
 
 PRESENTATION_OBJECT_URI/jhsearch/info.json
 
+Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch/info.json`
+
 TODO: Should this return JSON-LD?
 
 ``` javascript
