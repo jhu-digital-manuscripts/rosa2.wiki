@@ -158,7 +158,7 @@ TODO: Should this return JSON-LD?
     'description' : 'Prefix or suffix of a name', // Required human readable description
     'enum' : [        // Optional list of values field can take.
       { 
-        'value': 'field_val',             // This value is used as the search field when building the query
+        'value': 'field_val',             // This value is used as the search value when building the query
         'label': 'Human readable label'   // Human readable label to display
       },
       ...
@@ -172,3 +172,12 @@ TODO: Should this return JSON-LD?
 ```
 
 Example: [AOR example search info request](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AOR-Example-Search-Info-Request)
+
+* **fields** - array of search fields.
+  * **field** - field ID, this is used as the search field when generating a search query.
+  * **label** - human readable label for display in a search widget
+  * **description** - human readable text describing this field. Example use is help text in a tool tip.
+  * **enum** - (OPTIONAL) enumeration (array) of possible values for this field
+    * **value** - search value to use when generating a search query. Search query: `field:'enum.value'`
+    * **label** - human readable label to display to the user
+* **default-fields** - array of search field IDs. A "basic search" will search across all of these fields. For example, assume value: `'default-fields': ['one', 'two', 'three']`, and the user does a basic search for the string: _maxime omnium_. The query that will be sent to the search service will look like: `(one:'maxime omnium' & two:'maxime omnium' & three:'maxime omnium')`
