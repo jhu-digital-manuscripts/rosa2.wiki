@@ -4,12 +4,12 @@
           {
             'field': 'marginalia',
             'label': 'Marginalia',
-            'description': '',
+            'description': 'Notes written by a reader',
           },
           {
             'field': 'underline',
             'label': 'Underline',
-            'description': '',
+            'description': 'Words or phrases in the printed text that have been underlined.',
           },
           {
             'field': 'object_type',
@@ -29,17 +29,17 @@
           {
             'field': 'errata',
             'label': 'Errata',
-            'description': '',
+            'description': 'Corrections made by a reader to the printed text.',
           },
           {
             'field': 'numeral',
             'label': 'Numeral',
-            'description': '',
+            'description': 'Numbers written in the book.',
           },
           {
             'field': 'drawing',
             'label': 'Drawing',
-            'description': '',
+            'description': 'Drawings or diagrams.',
           },
           {
             'field': 'image_name',
@@ -49,17 +49,17 @@
           {
             'field': 'cross_reference',
             'label': 'Cross Reference',
-            'description': '',
+            'description': 'A reference to an external book.',
           },
           {
             'field': 'emphasis',
             'label': 'Emphasis',
-            'description': '',
+            'description': 'Words or phrases within the readers marginal notes that have been underlined or otherwise emphasized.',
           },
           {
             'field': 'symbol',
             'label': 'Symbol',
-            'description': '',
+            'description': 'Simple drawings that carry some abstract and consistent meaning.',
             'enum': [
               {value: 'Asterisk', label: 'Asterisk'},
               {value: 'Bisectedcircle', label: 'Bisectedcircle'},
@@ -81,7 +81,7 @@
           {
             'field': 'mark',
             'label': 'Mark',
-            'description': '',
+            'description': 'Pen marks made on a page that may not have consistent abstract meaning. Those marks not covered by "Symbol"',
             'enum': [
               {value: 'apostrophe', label: 'Apostrophe'},
               {value: 'box', label: 'Box'},
