@@ -4,50 +4,62 @@
           {
             'field': 'marginalia',
             'label': 'Marginalia',
+            'description': '',
           },
           {
             'field': 'underline',
             'label': 'Underline',
+            'description': '',
           },
           {
             'field': 'object_type',
             'label': 'Object Type',
+            'description': '',
           },
           {
             'field': 'object_label',
             'label': 'Object Label',
+            'description': '',
           },
           {
             'field': 'manifest_label',
             'label': 'Book Title',
+            'description': '',
           },
           {
             'field': 'errata',
             'label': 'Errata',
+            'description': '',
           },
           {
             'field': 'numeral',
             'label': 'Numeral',
+            'description': '',
           },
           {
             'field': 'drawing',
             'label': 'Drawing',
+            'description': '',
           },
           {
             'field': 'image_name',
             'label': 'Page name',
+            'description': '',
           },
           {
             'field': 'cross_reference',
             'label': 'Cross Reference',
+            'description': '',
           },
           {
             'field': 'emphasis',
             'label': 'Emphasis',
+            'description': '',
           },
           {
             'field': 'symbol',
             'label': 'Symbol',
+            'description': '',
             'enum': [
               {value: 'Asterisk', label: 'Asterisk'},
               {value: 'Bisectedcircle', label: 'Bisectedcircle'},
@@ -69,6 +81,7 @@
           {
             'field': 'mark',
             'label': 'Mark',
+            'description': '',
             'enum': [
               {value: 'apostrophe', label: 'Apostrophe'},
               {value: 'box', label: 'Box'},
