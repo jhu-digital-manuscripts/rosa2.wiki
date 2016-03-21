@@ -156,11 +156,17 @@ TODO: Should this return JSON-LD?
     'field' : 'title', // Required field id to use when constructing query
     'label' : 'Title', // Required short human readable label
     'description' : 'Prefix or suffix of a name', // Required human readable description
-    'enum' : []       // Optional list of values field can take.
+    'enum' : [        // Optional list of values field can take.
+      { 
+        'value': 'field_val',             // This value is used as the search field when building the query
+        'label': 'Human readable label'   // Human readable label to display
+      },
+      ...
+    ],
   }, // More fields
   ],
 
-  // Reccomended fields that a simple query should search
+  // Recommended fields that a simple query should search
   'default-fields' : ['title', 'description'] 
 }
 ```
