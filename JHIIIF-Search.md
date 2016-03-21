@@ -164,3 +164,5 @@ TODO: Should this return JSON-LD?
   'default-fields' : ['title', 'description'] 
 }
 ```
+
+Example: [AOR example search info request](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AOR-Example-Search-Info-Request)
