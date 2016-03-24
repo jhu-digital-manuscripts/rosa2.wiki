@@ -158,7 +158,7 @@ TODO: Should this return JSON-LD?
     'field' : 'title', // Required field id to use when constructing query
     'label' : 'Title', // Required short human readable label
     'description' : 'Prefix or suffix of a name', // Required human readable description
-    'enum' : [        // Optional list of values field can take.
+    'values' : [        // Optional list of values field can take.
       { 
         'value': 'field_val',             // This value is used as the search value when building the query
         'label': 'Human readable label'   // Human readable label to display
