@@ -60,7 +60,7 @@
       "field": "symbol",
       "label": "Symbol",
       "description": "Simple drawings that carry some abstract and consistent meaning.",
-      "enum": [
+      "values": [
         {"value": "Asterisk", "label": "Asterisk"},
         {"value": "Bisectedcircle", "label": "Bisectedcircle"},
         {"value": "Crown", "label": "Crown"},
@@ -82,7 +82,7 @@
       "field": "mark",
       "label": "Mark",
       "description": "Pen marks made on a page that may not have consistent abstract meaning. Those marks not covered by 'Symbol'",
-      "enum": [
+      "values": [
         {"value": "apostrophe", "label": "Apostrophe"},
         {"value": "box", "label": "Box"},
         {"value": "bracket", "label": "Bracket"},
