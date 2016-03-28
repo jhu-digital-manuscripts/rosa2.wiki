@@ -2,62 +2,62 @@
 {
   "fields": [
     {
-      "field": "marginalia",
+      "name": "marginalia",
       "label": "Marginalia",
       "description": "Notes written by a reader"
     },
     {
-      "field": "underline",
+      "name": "underline",
       "label": "Underline",
       "description": "Words or phrases in the printed text that have been underlined."
     },
     {
-      "field": "object_type",
+      "name": "object_type",
       "label": "Object Type",
       "description": ""
     },
     {
-      "field": "object_label",
+      "name": "object_label",
       "label": "Object label",
       "description": ""
     },
     {
-      "field": "manifest_label",
+      "name": "manifest_label",
       "label": "Book Title",
       "description": ""
     },
     {
-      "field": "errata",
+      "name": "errata",
       "label": "Errata",
       "description": "Corrections made by a reader to the printed text."
     },
     {
-      "field": "numeral",
+      "name": "numeral",
       "label": "Numeral",
       "description": "Numbers written in the book."
     },
     {
-      "field": "drawing",
+      "name": "drawing",
       "label": "Drawing",
       "description": "Drawings or diagrams."
     },
     {
-      "field": "image_name",
+      "name": "image_name",
       "label": "Page name",
       "description": ""
     },
     {
-      "field": "cross_reference",
+      "name": "cross_reference",
       "label": "Cross Reference",
       "description": "A reference to an external book."
     },
     {
-      "field": "emphasis",
+      "name": "emphasis",
       "label": "Emphasis",
       "description": "Words or phrases within the readers marginal notes that have been underlined or otherwise emphasized."
     },
     {
-      "field": "symbol",
+      "name": "symbol",
       "label": "Symbol",
       "description": "Simple drawings that carry some abstract and consistent meaning.",
       "values": [
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "field": "mark",
+      "name": "mark",
       "label": "Mark",
       "description": "Pen marks made on a page that may not have consistent abstract meaning. Those marks not covered by 'Symbol'",
       "values": [
