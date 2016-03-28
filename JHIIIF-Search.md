@@ -173,7 +173,7 @@ TODO: Should this return JSON-LD?
 }
 ```
 
-Example: [AOR example search info request](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AOR-Example-Search-Info-Request)
+Example: [AOR example search info request](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AOR-Example-Search-Info-Response)
 
 * **fields** - array of search fields.
   * **field** - field ID, this is used as the search field when generating a search query.
