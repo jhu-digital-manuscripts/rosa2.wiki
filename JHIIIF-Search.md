@@ -156,7 +156,7 @@ TODO: Should this return JSON-LD?
 {
   // Available fields for constructing queries
   'fields' : [{
-    'field' : 'title', // Required field id to use when constructing query
+    'name' : 'title', // Required field id to use when constructing query
     'label' : 'Title', // Required short human readable label
     'description' : 'Prefix or suffix of a name', // Required human readable description
     'values' : [        // Optional list of values field can take.
@@ -177,7 +177,7 @@ TODO: Should this return JSON-LD?
 Example: [AOR example search info request](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AOR-Example-Search-Info-Response)
 
 * **fields** - array of search fields.
-  * **field** - field ID, this is used as the search field when generating a search query.
+  * **name** - field ID, this is used as the search field when generating a search query.
   * **label** - human readable label for display in a search widget
   * **description** - human readable text describing this field. Example use is help text in a tool tip.
   * **values** - (OPTIONAL) enumeration (array) of possible values for this field
