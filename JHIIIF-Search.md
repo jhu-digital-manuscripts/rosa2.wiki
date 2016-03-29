@@ -71,13 +71,14 @@ _Grammar_:
     * [\w_-]+
 * **Value** - a word or phrase to search for. All characters are valid. The Value should be surrounded by single quotes. Any other single quotes (or apostrophe) should be escaped.
     * "" ~.*~ ""
+    * _TODO: reserve wildcard character_
 
 Examples
   * title:'pig cow'
   * title:'"cows are great" + pig'
   * (title:'cow' & manifest_id:'http://example.org/manifest/name/')
 
-#### Lucene implementation notes
+#### Lucene implementation notes (JHU implementation)
 
 Text fields support lucene query syntax: [https://lucene.apache.org/core/5_2_1/queryparser/org/apache/lucene/queryparser/simple/SimpleQueryParser.html]
 
