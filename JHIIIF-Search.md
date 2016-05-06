@@ -88,7 +88,7 @@ Note the special behavior of some characters. Those may have to be escaped in th
 
 PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
 
-Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=cow&o=40&m=20`
+Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=subject:%27cow%27&o=40&m=20`
 
 Parameters:
 * **q** : query in syntax above. If it can't be parsed, returns 400 error.
