@@ -138,7 +138,7 @@ TODO Should this be JSON-LD? Does this JSON-LD make sense?
   
 IIIF Reference contains enough information about a IIIF Presentation object to display in a useful way. It contains the following data
   * **@id** : URI uniquely identifying the IIIF Presentation object that can be used to retreive the full object
-  * **@type** : object type (sc:Canvas|sc:Manifest|sc:Collection|sc:Annotation|JHIIIF_SEARCH_RESULT)
+  * **@type** : object type (sc:Canvas|sc:Manifest|sc:Collection|sc:Annotation)
   * **label** : human readable label to display to the user (simple string or HTML?)
 
 
