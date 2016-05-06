@@ -59,10 +59,10 @@ A query returns objects that match unions and intersections of these fields.
 
 _Grammar_:
 
-* **Query** - a query can simple or complex. A simple query is a term. A complex query is a boolean operation on two sub-queries and must be surrounded my parenthesis.
+* **Query** - a query can simple or complex. A simple query is a term. A complex query is a boolean operation on at least two sub-queries and must be surrounded my parenthesis.
     * Term
     * `(QUERY OPERATION QUERY)`
-* **Operation** - Mechanism to combine two queries.
+* **Operation** - Mechanism to combine multiple queries.
     * `&` - Intersection operation - Match objects which match all sub-queries.
     * `|` - Union operation - Match objects which match any sub-query.
 * **Term** - Matches objects which contain a field which matches the value. The exact mechanics of that matching depend on the implementation.
