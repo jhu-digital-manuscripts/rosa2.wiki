@@ -206,7 +206,7 @@ This large spreadsheet contains more detailed information regarding the history 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 * **commit id** - links to a single commit in _commits.csv_
-* **book** - book title
+* **book** - book id
 * **total annotations** - total number of annotations in a book, simple sum of marginalia + underlines + marks + symbols + drawings + numerals
 * **total annotated words** - total number of words associated with annotations. Simple sum of marginalia words + underlined words + marked words + symbol words
 * **marginalia, underlines, marks, symbols, drawings, numerals** - simple counts of the number of each type of annotation within a book
