@@ -34,6 +34,8 @@ BASE
  |    |    └── PrincetonRB16th12.images.csv
  |    ├──PrincetonRB16th11/
  |    |    └── (book contents)
+ |    ├──PrincetonRB16th99a/
+ |    |    └── (book contents)
  |    ├──UclCastiglione1541/
  |    |    └── (book contents)
  |    ├──Newberry27495/
@@ -63,6 +65,7 @@ BASE
            ├──book_totals.csv
            ├──PrincetonRB16th12.csv
            ├──PrincetonRB16th11.csv
+           ├──PrincetonRB16th99a.csv
            ├──UclCastiglione1541.csv
            ├──Newberry27495.csv
            ├──FolgersHa2.csv
