@@ -135,7 +135,7 @@ The images spreadsheet contains an ordered list of page images. The first column
 The `IMAGE` portion of the name is the image identifier from the images spreadsheet without the initial prefix of the book identifier and file extension.
 These files contain detailed information about annotations on the corresponding page in a custom XML format. See (TODO: Link to transcribers manual?) for more information.
 
-## Statistics (TODO: Should we include stats?)
+## Statistics
 
 The `stats` sub-directory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions. It contains two subdirectories containing different data.
 
