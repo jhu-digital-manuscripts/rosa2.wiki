@@ -6,7 +6,8 @@ This assumes that the archive has already been setup and AOR images have already
 If you do not already have the AOR archive tool, you can download the source Git. From source, you will have to build the tool using Maven.
 
 1) Grab source code:<br>`git clone https://github.com/jhu-digital-manuscripts/rosa2.git`
-1) Navigate to rosa-archive directory and build artifacts with Maven. The other modules are not required for the command line archive tool:<br>`mvn package`<br>Once the Maven build is complete, the archive tool will be located at `rosa-archive-tool/target/tool.jar`
+
+2) Navigate to rosa-archive directory and build artifacts with Maven. The other modules are not required for the command line archive tool:<br>`mvn package`<br>Once the Maven build is complete, the archive tool will be located at `rosa-archive-tool/target/tool.jar`
 
 ##Updating the archive
 
