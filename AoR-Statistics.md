@@ -23,6 +23,7 @@ Example:
 Valid commands:
 
 * [stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats)
+* [annotation-stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#annotation-stats)
 * [validate](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#validation)
 * [git-stats](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)
 
@@ -149,6 +150,11 @@ All spreadsheets contain a list of words, each associated with the number of tim
 
 ***
 #Annotation Stats
+
+```
+java -jar <path_to_tool.jar> annotation-stats <book1_dir> <book2_dir> ...
+```
+
 | type | name | languages | locations | method | signature | image\_id | image\_index | book\_id | marginalia\_books | marginalia\_people | marginalia\_places | text | translation |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|
 | | | | | | | | | | | | | | | 
