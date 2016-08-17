@@ -147,6 +147,33 @@ All spreadsheets contain a list of words, each associated with the number of tim
 | | |
 | | |
 
+***
+#Annotation Stats
+| type | name | languages | locations | method | signature | image\_id | image\_index | book\_id | marginalia\_books | marginalia\_people | marginalia\_places | text | translation |
+|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
+| | | | | | | | | | | | | | | 
+| | | | | | | | | | | | | | | 
+
+###Annotation spreadsheet
+This spreadsheet contains all annotations that have been transcribed across all books in the AOR corpus.
+
+* **type** - type of annotation, can be: _marginalia, mark, underline, symbol, drawing, errata, numeral_.
+* **name** - some annotation types can take a value only from a known list of values. Relevant annotations will have only ONE name.
+* **languages** - languages that appear in this annotation, whether from text in the annotation or text that has been reference in the printed book. An annotation can contain more than one language.
+* **locations** - where on the page does this annotation appear? Currently this will be only a general region of a page and not exact coordinates. An annotation can have multiple locations, for example, a _marginalia_ can wrap around a page, starting in the page head and spilling over into the page right margin.
+* **method** - method used to mark the page: chalk, pen, etc
+* **signature** - a standard bibliographic identifier for the page. For more information, refer to the Transcribers Manual, Section 1.1
+* **image_id** - exact filename of the image of the page on which this annotation exists. This follows the naming scheme of images in the AOR archive ([Archive File Naming](https://github.com/jhu-digital-manuscripts/rosa2/wiki/Rose-File-Naming)).
+* **image_index** - index of the page in the book.
+* **book_id** - name of the book in the archive
+* **marginalia_books** - the standardized name(s) of any books referrenced in a marginalia annotation. Zero or more books can be listed here.\*
+* **marginalia_people** - the standardized name(s) of any people referrenced in a marginalia annotation. Zero or more people can be listed here.\*
+* **marginalia_places** - the standardized name(s) of any locations referrenced in a marginalia annotation. Zero or more locations can be listed.\*
+* **text** - any text in the printed book that is referrenced by an annotation. For marginalia, the text of the marginal note is also included.
+* **translation** - for marginalia, the translation of the text of the marginal note.
+
+\*Standardized names may not appear in an annotation exactly as listed, instead the annotation might have a variation of the standardized name.
+
 
 ***
 
