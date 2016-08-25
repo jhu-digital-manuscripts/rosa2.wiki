@@ -68,4 +68,5 @@ This assumes that previous operations did not throw any errors.
 
 Now the data is prepared for the archive, everything can be transferred over. I usually use `rsync -c` to do the transfer to the archive, assuming the utility is available. This will let me transfer all the transcriptions in one go, regardless of whether the archive is mounted locally or accessed remotely. The given option ensures that only the new and updated files are copied over, as rsync will compare the checksums of source and target files and do the copy only if the checksums are different.
 
-After transferring the three CSV spreadsheets and all relevant XML transcriptions, the process is complete.
+###Update archive checksums
+Once all files have been transferred to the archive, the archive checksum records must be updated. This can be done with the AOR archive tool, using the `update` command.
