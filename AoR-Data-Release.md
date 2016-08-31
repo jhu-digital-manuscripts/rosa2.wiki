@@ -143,11 +143,8 @@ The `stats` sub-directory contains statistics derived from our transcriptions as
     * Annotation types: marginalia, mark, symbol, underline, drawing, errata, numeral
     * Language codes follow the TWO letter abbreviation standard [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). Common language codes in this project are: _EN, EL, ES, FR, IT, LA_
 
-* ~~`stats/history/` sub-directory contains data describing the history of the transcription data. This involves describing the state of the data repository at different points in time. The data files in this directory are described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#git-statistics)~~
-  * ~~**commits.csv** - a spreadsheet giving details about a particular data commit to the repository. The author of the commit is described along with the number of files touched, the time stamp, and the parent commit. The parent commit is useful for reconstructing the branching nature of the data repository.~~
-  * ~~**books.csv** - this spreadsheet contains annotation and word counts for each book during each commit. The commit IDs used in this spreadsheet can be linked to the specific commit in _commits.csv_~~
-
 # Download
 
 * Data Release 1, November 24 2015: [aor_dr1.zip](https://drive.google.com/file/d/0B8rx0C09r9Hkd25fWlZFOHlweWs/view?usp=sharing)
 * Data Release 2, July 13, 2016: [aor_dr2.zip](https://drive.google.com/open?id=0B8rx0C09r9HkN2FJOFBkc2lJVTA)
+* Data Release 3, August 31, 2016 [aor_dr3.zip](https://drive.google.com/open?id=0B8rx0C09r9HkN3Joc1VSVE92NWs)
