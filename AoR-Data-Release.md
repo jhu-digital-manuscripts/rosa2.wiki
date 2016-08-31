@@ -58,39 +58,39 @@ BASE
  |         └── (book contents)
  |
  └──stats/
-      └──latest/
-           ├──book_totals.csv
-           ├──PrincetonRB16th12.csv
-           ├──PrincetonRB16th11.csv
-           ├──PrincetonRB16th99a.csv
-           ├──UclCastiglione1541.csv
-           ├──Newberry27495.csv
-           ├──FolgersHa2.csv
-           ├──PrincetonK6233.csv
-           ├──HoughtonSTC11402.csv
-           ├──PrincetonPA6452.csv
-           ├──PrincetonU101.csv
-           ├──PrincetonPA8550.csv
-           ├──PrincetonDL45.csv
-           ├──PrincetonPE1137.csv
-           ├──vocab_marginalia_EL.csv
-           ├──vocab_marginalia_EN.csv
-           ├──vocab_marginalia_ES.csv
-           ├──vocab_marginalia_FR.csv
-           ├──vocab_marginalia_IT.csv
-           ├──vocab_marginalia_LA.csv
-           ├──vocab_marks_EL.csv
-           ├──vocab_marks_EN.csv
-           ├──vocab_marks_IT.csv
-           ├──vocab_marks_LA.csv
-           ├──vocab_symbols_EL.csv
-           ├──vocab_symbols_EN.csv
-           ├──vocab_symbols_IT.csv
-           ├──vocab_symbols_LA.csv
-           ├──vocab_underlines_EL.csv
-           ├──vocab_underlines_EN.csv
-           ├──vocab_underlines_IT.csv
-           └──vocab_underlines_LA.csv
+       ├──annotations.csv
+       ├──book_totals.csv
+       ├──PrincetonRB16th12.csv
+       ├──PrincetonRB16th11.csv
+       ├──PrincetonRB16th99a.csv
+       ├──UclCastiglione1541.csv
+       ├──Newberry27495.csv
+       ├──FolgersHa2.csv
+       ├──PrincetonK6233.csv
+       ├──HoughtonSTC11402.csv
+       ├──PrincetonPA6452.csv
+       ├──PrincetonU101.csv
+       ├──PrincetonPA8550.csv
+       ├──PrincetonDL45.csv
+       ├──PrincetonPE1137.csv
+       ├──vocab_marginalia_EL.csv
+       ├──vocab_marginalia_EN.csv
+       ├──vocab_marginalia_ES.csv
+       ├──vocab_marginalia_FR.csv
+       ├──vocab_marginalia_IT.csv
+       ├──vocab_marginalia_LA.csv
+       ├──vocab_marks_EL.csv
+       ├──vocab_marks_EN.csv
+       ├──vocab_marks_IT.csv
+       ├──vocab_marks_LA.csv
+       ├──vocab_symbols_EL.csv
+       ├──vocab_symbols_EN.csv
+       ├──vocab_symbols_IT.csv
+       ├──vocab_symbols_LA.csv
+       ├──vocab_underlines_EL.csv
+       ├──vocab_underlines_EN.csv
+       ├──vocab_underlines_IT.csv
+       └──vocab_underlines_LA.csv
 ```
 
 
@@ -130,13 +130,14 @@ The images spreadsheet contains an ordered list of page images. The first column
 ### BOOK_ID.aor.IMAGE.xml
 
 The `IMAGE` portion of the name is the image identifier from the images spreadsheet without the initial prefix of the book identifier and file extension.
-These files contain detailed information about annotations on the corresponding page in a custom XML format. See (TODO: Link to transcribers manual?) for more information.
+These files contain detailed information about annotations on the corresponding page in a custom XML format. See the [transcriber's manual](https://drive.google.com/open?id=0B1LGcK0-_gpxVGphU1o1dWhqZlU) for more information.
 
 ## Statistics
 
 The `stats` sub-directory contains statistics derived from our transcriptions as well as the history of our work on the transcriptions. It contains two subdirectories containing different data.
 
-* `stats/latest/` sub-directory contains data regarding the current state of the transcription data. The data in this folder is described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats).
+* `stats/` sub-directory contains data regarding the current state of the transcription data. The data in this folder is described here (https://github.com/jhu-digital-manuscripts/rosa2/wiki/AoR-Statistics#collect-newest-stats).
+  * **annotations.csv** - Collects data for all annotations from all of the AoR books.
   * **book_totals.csv** - Collects data from other spreadsheets for convenience. This spreadsheet includes total counts for each annotation type and word counts for each book.
   * **BOOK_ID.csv** - There is one of these spreadsheets for each book in the corpus. It contains similar data compared to `book_totals.csv` but accumulates data per page is restricted to a single book.
   * **vocab_ANNOTATION-TYPE_LANGUAGE-CODE.csv** - There is one of this type of file for each annotation type and for each language. Example: `vocab_marginalia_EN.csv  OR  vocab_underline_LA.csv`. These spreadsheets track the number of times words appear in the transcribed data.
