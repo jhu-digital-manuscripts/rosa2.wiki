@@ -144,6 +144,12 @@ The `stats` sub-directory contains statistics derived from our transcriptions as
     * Annotation types: marginalia, mark, symbol, underline, drawing, errata, numeral
     * Language codes follow the TWO letter abbreviation standard [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). Common language codes in this project are: _EN, EL, ES, FR, IT, LA_
 
+## Changes between Data Releases 2 and 3
+* `stats/history` removed: Git history is no longer included
+* `stats/latest` collapsed: stats files moved direcly into `stats` directory
+* `annotations.csv` now included with stats
+* README changed to plain text file from a markdown file
+
 # Download
 
 * Data Release 1, November 24 2015: [aor_dr1.zip](https://drive.google.com/file/d/0B8rx0C09r9Hkd25fWlZFOHlweWs/view?usp=sharing)
