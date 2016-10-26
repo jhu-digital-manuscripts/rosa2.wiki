@@ -1,3 +1,23 @@
+##Common build scenarios
+Build for production server
+```
+mvn clean install
+```
+Build for test server (rosetest) _[optional, set image endpoint to test server as well]_
+```
+mvn clean install -Diiif.pres.host=rosetest.library.jhu.edu [-Diiif.image.host=rosetest.library.jhu.edu]
+```
+Build project, but do not copy archive metadata or generate search index
+```
+mvn clean install -Dindex.phase=none -Dcopy.metadata.phase=none
+```
+Build with non-default artifact names
+```
+mvn clean install -Diiif.pres.prefix=<new-iiif-pres-name> 
+mvn clean install -Diiif.image.prefix=<new-image-name> 
+mvn clean install -Drose.name=<new-rose-name> -Dpizan.name=<new-pizan-name>
+```
+
 ##Dependencies
 The Rosa project is built using Java 8 and the Java based build tool, Maven. It uses Git for version management. These tools must be installed on your machine before you can perform a build.
 
@@ -11,7 +31,6 @@ cd lucene-latin-stemmer/
 mvn install
 ```
 
-
 Part of the build requires a connection to the archive. By default, these parts will look for such a connection at the directory `/mnt/archive`
 
 ##Build
@@ -22,7 +41,7 @@ mvn install
 
 The standard Maven build is all that is needed to initiate a build. Many properties in this project can be modified at the time of the build through the command line. Some properties are shared among all modules that produce a deployable artifact, some other properties only apply to specific modules.
 
-To configure properties in Maven, you can just set a system property on the command line.
+To configure properties in Maven, you can just set a system property on the command line. Any number of these properties can be specified for any given build.
 
 ```
 mvn clean install -D<prop.name>=<prop.val>
