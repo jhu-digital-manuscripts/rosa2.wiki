@@ -9,7 +9,7 @@ mvn clean install -Diiif.pres.host=rosetest.library.jhu.edu [-Diiif.image.host=r
 ```
 Build project, but do not copy archive metadata or generate search index
 ```
-mvn clean install -Dindex.phase=none -Dcopy.metadata.phase=none
+mvn clean install -Dindex.phase=none -Dcopy.metadata.phase=none -Dweb.archive=/mnt/archive
 ```
 Build with non-default artifact names
 ```
