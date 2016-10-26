@@ -12,6 +12,7 @@
 * [[Aor Data Model]]
 * [[Deployment]]
 * [[JHIIIF Search]]
+* [[Building the Rosa Project]]
 
 # Project planning
 * [[Current Architecture]]
