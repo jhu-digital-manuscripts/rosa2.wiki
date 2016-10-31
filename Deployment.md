@@ -1,9 +1,3 @@
-## Build rosa
-
-1. Check the `production` profile in the rosa-website modules to set some properties.
-1. From the root directory, build with `mvn package -P production`.
-1. For some modules like iiif-*-endpoint may which to edit configuration in src/main/resources
-
 ## Create archive
 
 Create a book collection and add items to it.
