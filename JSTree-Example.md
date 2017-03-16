@@ -1,7 +1,7 @@
 This example will get facet data from a locally deployed JH-IIIF Search service, parse the facet data into an appropriate model for JSTree and populate the tree widget.
 
 ## index.html
-``` html
+``` xml
 <!DOCTYPE html>
 <html>
 <head>
