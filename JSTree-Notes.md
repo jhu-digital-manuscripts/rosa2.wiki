@@ -22,4 +22,20 @@ data: {
   "selected: []
 }
 ```
+### JSTree Nodes
+Structure of a node object in JSTree:
 
+``` javascript
+node: {
+  a_attr: {},        // Attributes on node anchor tag
+  children: [],      // Any child nodes
+  children_d: [],    // ?? Looks like copy of 'children', but sorted
+  ...                // Contains some other config properties here, like icon, data, etc
+  id: "SOME_ID",     // Internal object ID for JSTree. This ID can be used to retrieve nodes
+  li_attr: {},       // Attributes on node <li> tag
+  parent: "STR_ID",  // ID of parent. "#" if this is a top level node
+  parents: [],       // Array of all parents (in order?)
+  state: {},         // Internal state of tree node in UI
+  text: "TEXT_STR"   // Text shown in UI
+}
+```
