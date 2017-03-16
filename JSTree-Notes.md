@@ -1,5 +1,7 @@
 ## Using the JSTree API
 
+See example code: https://github.com/jhu-digital-manuscripts/rosa2/wiki/JSTree-Example
+
 ### Events
 
 JSTree events can be used by tapping into the standard JQuery event bus. YThe JQuery object needs to be selected from the DOM, then the event handler can then be applied to it using the `on()` function.
