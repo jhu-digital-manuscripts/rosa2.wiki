@@ -36,6 +36,7 @@ node: {
   ...                // Contains some other config properties here, like icon, data, etc
   id: "SOME_ID",     // Internal object ID for JSTree. This ID can be used to retrieve nodes
   li_attr: {},       // Attributes on node <li> tag
+  original: {},      // Original data used to populate this node. Can contain extra data not used in UI
   parent: "STR_ID",  // ID of parent. "#" if this is a top level node
   parents: [],       // Array of all parents (in order?)
   state: {},         // Internal state of tree node in UI
