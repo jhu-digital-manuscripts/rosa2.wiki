@@ -7,6 +7,7 @@ JSTree events can be used by tapping into the standard JQuery event bus. YThe JQ
 Assuming the JSTree is created on element `<div id="top"></div>`:
 ``` javascript
 $("#top").on("EVENT_NAME", function(event, data) { /* do stuff */ });
+$("#top").on("EVENT_NAME", (event, data) => { /* do stuff */ });
 ```
 
 * `activate_node.jstree` : will have the activated node JSTree object
