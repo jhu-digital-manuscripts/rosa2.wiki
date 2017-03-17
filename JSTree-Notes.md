@@ -22,7 +22,7 @@ data: {
 ``` javascript
 data: {
   "node": {},
-  "selected: []
+  "selected": []
 }
 ```
 ### JSTree Nodes
