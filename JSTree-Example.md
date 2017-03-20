@@ -4,7 +4,7 @@ Screenshot:
 
 ![Demo widget](http://i.imgur.com/XP4oIFR.png)
 
-When the web page loads, it makes a request to a locally deployed version of the IIIF Presentation endpoint that includes the faceted search. The request has no search query, but asks for the _author_ facet. In response, the widget receives JSON data that includes an array of facets.
+When the web page loads, it makes a request to a locally deployed version of the IIIF Presentation endpoint that includes the faceted search. The request has no search query, but asks for the _author_ facet. In response, the widget receives JSON data that includes an array of facets. Event handlers can be specified to respond to a user interacting with any node. These can be hooked up in a way to send search requests when a user selects a specific value under a category
 
 ## index.html
 ``` xml
