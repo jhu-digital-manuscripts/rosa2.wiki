@@ -49,13 +49,9 @@ This implementation is demonstrated in this the sample UI using JSTree: https://
   * How do we want to index these facets? Do we want the facets only to be indexed down to the manifest level? This would work well for browsing, since each facet count would represent only the number of books in a category. I am not sure how this would work out in actual search.
   * Should we always return facets? In other words, should all searches be able to take advantage of facets? A UI can disallow the use of facets, but should facets always be an option in the API? This would change some internals in the Lucene search service.
   * Do we want a "drill sideways" functionality, which would allow the user to select multiple values from a category?
- 
-## TODO
+  * Do we want to support more deeply nested facets? Facets going further than just one level? Currently the facets in this implementation are: _category > value_. Do we want to support something more complex: _category > sub-category > value_? One general example is looking for a book by author, one could select Author > American > Mark Twain instead of Author > Mark Twain.
+    - Supporting this would require a different implementation of facets that uses a separate taxonomy index.
 
- * search() method should be able to accept NULL Query, translating to a search across all documents
- * Serialization : model objects must have appropriate serializers written to be transmitted to clients
- * (perhaps) different faceting implementation to support nested facets. This would require maintaining a separate facet index.
-  
 ## Resources
  * [Lucene Facets Userguide (v4.1.0)](http://lucene.apache.org/core/4_1_0/facet/org/apache/lucene/facet/doc-files/userguide.html#concurrent_indexing_search) - This was the latest userguide I could find.
  * [Sample Code](https://lucene.apache.org/core/5_2_1/demo/src-html/org/apache/lucene/demo/facet/) - From Lucene project
