@@ -49,9 +49,9 @@ These facets could potentially be used to drive two different parts of the user 
 
 ## Questions
 
-  * Are we able to expose different facets for different search services? Can Rose and AOR have different search facets, different also from the top level search service?
-    - Perhaps accepting NULL queries can help with this?
-  * Should we always return facets? In which case, the two methods would collapse into a single method.
+  * How do we let a search UI discover initial or top level facets? Should this information be included in the _'info.json'_ data or perhaps have some special request that will return this information? In the sample code, a request is made with no search query and a facet request of `facet_author`, one of the facet dimensions, but no path. This will do a faceted search and narrow down on `author` but since there is no path to narrow down on, it will essentially return all facets. It more or less works, but is pretty ugly.
+  * How do we want to index these facets? Do we want the facets only to be indexed down to the manifest level? This would work well for browsing, since each facet count would represent only the number of books in a category. I am not sure how this would work out in actual search.
+  * Should we always return facets? In other words, should all searches be able to take advantage of facets? A UI can disallow the use of facets, but should facets always be an option in the API? This would change some internals in the Lucene search service.
   * Do we want a "drill sideways" functionality, which would allow the user to select multiple values from a category?
  
 ## TODO
