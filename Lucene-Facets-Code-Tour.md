@@ -55,7 +55,7 @@ You can think about using these facets to drive a book browsing experience. Requ
 
 ## HTTP Endpoint
 
-* `JHSearchService#void handle_request()` - New argument accepted in this interface method: _String facets_. This string comes from the HTTP request itself and must be parsed.
+* `JHSearchService#void handle_request()` - New argument accepted in this interface method: _String facets_. This string comes from the HTTP request itself and must be parsed. A [separate private method](https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/main/java/rosa/iiif/presentation/core/jhsearch/LuceneJHSearchService.java#L100-L146) handles facet requests. This method probably should be folded into the original `handle_request()` method to avoid code duplication.
 * `LuceneJHSearchService` In the implementation of the JHSearchService, added methods for parsing the facet string from HTTP request (https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/main/java/rosa/iiif/presentation/core/jhsearch/LuceneJHSearchService.java#L205-L244).
 * `JHSearchSerializer` - added code to serialize facets in HTTP response (https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/main/java/rosa/iiif/presentation/core/jhsearch/JHSearchSerializer.java#L177-L201)
 
