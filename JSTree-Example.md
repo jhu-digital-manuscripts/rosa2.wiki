@@ -1,5 +1,8 @@
 This example will get facet data from a locally deployed JH-IIIF Search service, parse the facet data into an appropriate model for JSTree and populate the tree widget.
 
+Screenshot: 
+![Demo widget](http://i.imgur.com/XP4oIFR.png)
+
 ## index.html
 ``` xml
 <!DOCTYPE html>
