@@ -1,7 +1,10 @@
 This example will get facet data from a locally deployed JH-IIIF Search service, parse the facet data into an appropriate model for JSTree and populate the tree widget.
 
 Screenshot: 
+
 ![Demo widget](http://i.imgur.com/XP4oIFR.png)
+
+When the web page loads, it makes a request to a locally deployed version of the IIIF Presentation endpoint that includes the faceted search. The request has no search query, but asks for the _author_ facet. In response, the widget receives JSON data that includes an array of facets.
 
 ## index.html
 ``` xml
