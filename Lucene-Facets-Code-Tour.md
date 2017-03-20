@@ -31,7 +31,7 @@ There is a new method added, [SearchService#search(Query, SearchOptions, RosaFac
  
 ## Tests
 
-  * [rosa.iiif.presentation.core.jhsearch.TestingLuceneFacets](https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/test/java/rosa/iiif/presentation/core/jhsearch/TestingLuceneFacets.java) - instantiates the SearchService and runs some simple searches
+  * [rosa.iiif.presentation.core.jhsearch.TestingLuceneFacets](https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/test/java/rosa/iiif/presentation/core/jhsearch/TestingLuceneFacets.java) - instantiates the SearchService and runs some simple searches. This includes a test that directly compares a normal (non-faceted) and faceted searches on the same search query.
   * [rosa.iiif.presentation.core.jhsearch.FacetsExample](https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/test/java/rosa/iiif/presentation/core/jhsearch/FacetsExample.java) - sample code showing Lucene facets + search in one index
   * [rosa.iiif.presentation.core.jhsearch.SimpleFacetsExample](https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/test/java/rosa/iiif/presentation/core/jhsearch/SimpleFacetExample.java) - some sample code showing more faceting using a taxonomy index and drill sideways search
 
