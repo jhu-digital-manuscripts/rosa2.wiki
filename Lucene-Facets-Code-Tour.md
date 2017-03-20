@@ -55,9 +55,9 @@ You can think about using these facets to drive a book browsing experience. Requ
 
 ## HTTP Endpoint
 
- * `JHSearchService#void handle_request(PresentationRequest req, String query, int offset, int max, String sort_order, String facets, OutputStream os) throws IOException, IllegalArgumentException` - New argument accepted in this interface method: _String facets_
-    
-
+* `JHSearchService#void handle_request()` - New argument accepted in this interface method: _String facets_. This string comes from the HTTP request itself and must be parsed.
+* `LuceneJHSearchService` In the implementation of the JHSearchService, added methods for parsing the facet string from HTTP request (https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/main/java/rosa/iiif/presentation/core/jhsearch/LuceneJHSearchService.java#L205-L244).
+* `JHSearchSerializer` - added code to serialize facets in HTTP response (https://github.com/jhu-digital-manuscripts/rosa2/blob/search-facets-integration/rosa-iiif/rosa-iiif-presentation-core/src/main/java/rosa/iiif/presentation/core/jhsearch/JHSearchSerializer.java#L177-L201)
   
 ## Resources
  * [Lucene Facets Userguide (v4.1.0)](http://lucene.apache.org/core/4_1_0/facet/org/apache/lucene/facet/doc-files/userguide.html#concurrent_indexing_search) - This was the latest userguide I could find.
