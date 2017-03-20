@@ -45,7 +45,7 @@ This implementation is demonstrated in this the sample UI using JSTree: https://
 
 
 ## Thoughts on Use
-These facets could potentially be used to drive two different parts of the user interface: browsing through books and faceted search. These two uses can both be thought of as two browsing experiences, browsing through a list of books and browsing through a list of search results. 
+These facets could potentially be used to drive two different parts of the user interface: browsing through books and faceted search. These two uses can both be thought of as two browsing experiences, browsing through a list of books and browsing through a list of search results. The search results returned _should_ have enough information to create a nice browsing experience, as each result does include links to each appropriate manifest. Some UI work would be required to take the search results and produce a nice list of manifest to browse.
 
 ## Questions
 
