@@ -43,10 +43,6 @@ There is a new method added, [SearchService#search(Query, SearchOptions, RosaFac
 
 This implementation is demonstrated in this the sample UI using JSTree: https://github.com/jhu-digital-manuscripts/rosa2/wiki/JSTree-Example
 
-
-## Thoughts on Use
-These facets could potentially be used to drive two different parts of the user interface: browsing through books and faceted search. These two uses can both be thought of as two browsing experiences, browsing through a list of books and browsing through a list of search results. The search results returned _should_ have enough information to create a nice browsing experience, as each result does include links to each appropriate manifest. Some UI work would be required to take the search results and produce a nice list of manifest to browse.
-
 ## Questions
 
   * How do we let a search UI discover initial or top level facets? Should this information be included in the _'info.json'_ data or perhaps have some special request that will return this information? In the sample code, a request is made with no search query and a facet request of `facet_author`, one of the facet dimensions, but no path. This will do a faceted search and narrow down on `author` but since there is no path to narrow down on, it will essentially return all facets. It more or less works, but is pretty ugly.
