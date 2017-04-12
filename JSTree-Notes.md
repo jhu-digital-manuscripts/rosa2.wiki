@@ -46,6 +46,8 @@ node: {
 ### Sorting
 If you want jsTree to automatically sort the nodes, you have to include the "sort" plugin. By default, this plugin will sort nodes by ID, so basically it does nothing. You can specify your own sorting function to change its behavior.
 
+In the sort function, the `this` keyword will be the jsTree instance, so you can call API methods from within the function.
+
 ``` javascript
     $.jstree({
         "core": {
