@@ -43,3 +43,22 @@ node: {
   text: "TEXT_STR"   // Text shown in UI
 }
 ```
+### Sorting
+If you want jsTree to automatically sort the nodes, you have to include the "sort" plugin. By default, this plugin will sort nodes by ID, so basically it does nothing. You can specify your own sorting function to change its behavior.
+
+``` javascript
+    $.jstree({
+        "core": {
+          "data": []
+        },
+        "plugins": ["sort"],
+        "sort": function(o1, o2) {
+          var n1 = this.get_node(o1).text;
+          var n2 = this.get_node(o2).text;
+          if (!isNaN(n1) && !isNaN(n2)) {
+            return n1 - n2;
+          }
+          return n1.localeCompare(n2);
+        }
+      });
+```
