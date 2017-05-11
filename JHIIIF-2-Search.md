@@ -1,0 +1,186 @@
+# Rough draft of a new IIIF Search specification
+
+*In progress!*
+
+## Introduction
+
+JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics.
+
+In addition we need support for nested boolean queries and a syntax for the client to construct such queries.
+
+## Integration with IIIF Presentation API
+
+Just as in IIIF Search API resources indicate the JHIIIF Search service is available.
+
+    {
+      "service": {
+        "@context": "http://manuscriptlib.org/jhiiif/search/context.json",
+        "@id": "http://example.org/manifest/name/jhsearch",
+        "profile": "http://manuscriptlib.org/jhiiif/search/profile"
+      }
+    }
+
+## Search model
+
+Each object is indexed as a set of fields. The standard fields must be present as shown below. Depending on the content, implementations will add other fields to suit their needs.
+A query returns objects that match unions and intersections of these fields.
+
+### Standard fields
+
+| Field | Type | Cardinality | Description | 
+| --- | --- | --- | --- |
+| object_id | URI | 1 | URI of matched presentation API object |
+| object_type | URI | 1 | Type of matched object |
+| collection_id | URI | 0-* | URI of collection containing object |
+| manifest_id | URI | 0-1 | URI of manifest containing object |
+
+### AoR fields for canvas objects
+
+| Field | Type | Cardinality | Description | 
+| --- | --- | --- | --- |
+| marginalia | Text | 0-* | Transcription of marginalia, translation of transcription, referenced text, book titles, people, locations |
+| symbol | Id | 0-* | symbol id, referenced text|
+| drawing | Id | 0-* | drawing id, referenced text|
+| numeral | Text | 0-* | numeral, referenced text|
+| mark | Id  and Text| 0-* | mark id, referenced text |
+| errata | Text| 0-* | correction, referenced text |
+| underline | Text| 0-* | underlined text |
+| emphasis | Text | 0-* | underlined text in marginalia |
+| cross_reference | Text | 0-* | Book titles, people |
+
+### Syntax
+
+ Grammar:
+ * **Query** -> **Term** or `(` **Query** (**Operation** **Query**)+ `)` *must be same operation*
+ * **Operation** -> `&` or `|`
+ * **Term** -> **Field**`:`**Value**
+ * **Field** -> [\w_-]+ (letters, _, -)
+ * **Value** -> `'`.*`'` *backslash is escape character*
+
+_Grammar_:
+
+* **Query** - a query can simple or complex. A simple query is a term. A complex query is a boolean operation on at least two sub-queries and must be surrounded my parenthesis.
+    * Term
+    * `(QUERY OPERATION QUERY)`
+* **Operation** - Mechanism to combine multiple queries.
+    * `&` - Intersection operation - Match objects which match all sub-queries.
+    * `|` - Union operation - Match objects which match any sub-query.
+* **Term** - Matches objects which contain a field which matches the value. The exact mechanics of that matching depend on the implementation.
+    * `FIELD:VALUE`
+* **Field** - a search field recognized by the search service, used to narrow search results. Valid characters include any letter, lower case or upper case, underscore, and hyphen
+    * [\w_-]+
+* **Value** - a word or phrase to search for. All characters are valid. The Value should be surrounded by single quotes. Any other single quotes (or apostrophe) should be escaped.
+    * "" ~.*~ ""
+    * _TODO: reserve wildcard character_
+
+Examples
+  * title:'pig cow'
+  * title:'"cows are great" + pig'
+  * (title:'cow' & manifest_id:'http://example.org/manifest/name/')
+
+#### Lucene implementation notes (JHU implementation)
+
+Text fields support lucene query syntax: [https://lucene.apache.org/core/5_2_1/queryparser/org/apache/lucene/queryparser/simple/SimpleQueryParser.html]
+
+Note the special behavior of some characters. Those may have to be escaped in the *lucene syntax* depending on what the client wants the behavior to be. 
+
+## Making a query
+
+PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
+
+Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=subject:%27cow%27&o=40&m=20`
+
+Parameters:
+* **q** : query in syntax above. If it can't be parsed, returns 400 error.
+* **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
+* **m** : (OPTIONAL) number of matches which the search service will return per results page.
+* **r** : (OPTIONAL) resume token to resume a search.
+
+## Search Result
+
+TODO Should this be JSON-LD? Does this JSON-LD make sense?
+
+``` javascript
+    {
+      "@context": "http://manuscriptlib.org/jhiiif/search/context.json",
+      "@id": "http://example.org/service/manifest/jhsearch?q=cow",
+      "@type": "jh:SearchResult",
+      "total": "300",
+      "offset": 40,
+      "max_matches": 20,
+      "resume": "opaque string",
+      "query": "cow",
+      "matches": [
+        { 
+          "context": "<B>Cows</B> are a noble and beautiful creatures.",
+          "object": {
+             "@id": "http://example.org/service/canvas/3",
+             "@type": "sc:Canvas",
+             "label": "Page 3",
+          },
+          "manifest": {
+             "@id": "http://example.org/service/manifest",
+             "label": "Big Book of Cows" 
+           }
+        }, ... more matches ...
+      ]
+    }
+```
+* **total** : total number of results in the search. The returned matches does not have to be equal to this number if the matches are paged.
+* **offset** : starting index of the current search page within the total result list.
+* **max_matches** : results returned per page.
+* **resume** : resume token that can be used to resume this search if the results are paged.
+* **query** : the query (as a string) that was searched to generate these results
+* **matches** : array of search matches
+  * **context** : contains HTML context that may include highlighting of query 
+  * **object** : a reference to the object on which this match was found
+  * **manifest** : (OPTIONAL) a reference to the manifest that the matched object
+  
+IIIF Reference contains enough information about a IIIF Presentation object to display in a useful way. It contains the following data
+  * **@id** : URI uniquely identifying the IIIF Presentation object that can be used to retreive the full object
+  * **@type** : object type (sc:Canvas|sc:Manifest|sc:Collection|sc:Annotation)
+  * **label** : human readable label to display to the user (simple string or HTML?)
+
+
+## Search Service info request
+
+A search info request returns information needed by an application to use the service.
+
+PRESENTATION_OBJECT_URI/jhsearch/info.json
+
+Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch/info.json`
+
+TODO: Should this return JSON-LD?
+
+``` javascript
+{
+  // Available fields for constructing queries
+  'fields' : [{
+    'name' : 'title', // Required field id to use when constructing query
+    'label' : 'Title', // Required short human readable label
+    'description' : 'Prefix or suffix of a name', // Required human readable description
+    'values' : [        // Optional list of values field can take.
+      { 
+        'value': 'field_val',             // This value is used as the search value when building the query
+        'label': 'Human readable label'   // Human readable label to display
+      },
+      ...
+    ],
+  }, // More fields
+  ],
+
+  // Recommended fields that a simple query should search
+  'default-fields' : ['title', 'description'] 
+}
+```
+
+Example: [AOR example search info request](https://github.com/jhu-digital-manuscripts/rosa2/wiki/AOR-Example-Search-Info-Response)
+
+* **fields** - array of search fields.
+  * **name** - field ID, this is used as the search field when generating a search query.
+  * **label** - human readable label for display in a search widget
+  * **description** - human readable text describing this field. Example use is help text in a tool tip.
+  * **values** - (OPTIONAL) enumeration (array) of possible values for this field
+    * **value** - search value to use when generating a search query. Search query: `field:'enum.value'`
+    * **label** - human readable label to display to the user
+* **default-fields** - array of search field IDs. A "basic search" will search across all of these fields. For example, assume value: `'default-fields': ['one', 'two', 'three']`, and the user does a basic search for the string: _maxime omnium_. The query that will be sent to the search service will look like: `(one:'maxime omnium' | two:'maxime omnium' | three:'maxime omnium')`
