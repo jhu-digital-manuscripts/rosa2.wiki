@@ -94,7 +94,6 @@ Parameters:
 * **q** : query in syntax above. If it can't be parsed, returns 400 error.
 * **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
 * **m** : (OPTIONAL) number of matches which the search service will return per results page.
-* **r** : (OPTIONAL) resume token to resume a search.
 
 ## Search Result
 
@@ -108,7 +107,6 @@ TODO Should this be JSON-LD? Does this JSON-LD make sense?
       "total": "300",
       "offset": 40,
       "max_matches": 20,
-      "resume": "opaque string",
       "query": "cow",
       "matches": [
         { 
@@ -129,7 +127,6 @@ TODO Should this be JSON-LD? Does this JSON-LD make sense?
 * **total** : total number of results in the search. The returned matches does not have to be equal to this number if the matches are paged.
 * **offset** : starting index of the current search page within the total result list.
 * **max_matches** : results returned per page.
-* **resume** : resume token that can be used to resume this search if the results are paged.
 * **query** : the query (as a string) that was searched to generate these results
 * **matches** : array of search matches
   * **context** : contains HTML context that may include highlighting of query 
