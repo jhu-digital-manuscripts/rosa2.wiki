@@ -15,12 +15,14 @@ $("#top").on("EVENT_NAME", (event, data) => { /* do stuff */ });
 * `activate_node.jstree` : will have the activated node JSTree object
 ``` javascript
 data: {
-  "node" {}
+  "instance": {},
+  "node": {}
 }
 ```
 * `select_node.jstree` : contains an array of all currently selected nodes and the selected JSTree object
 ``` javascript
 data: {
+  "instance": {},
   "node": {},
   "selected": []
 }
