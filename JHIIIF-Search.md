@@ -133,10 +133,9 @@ TODO: Should this return JSON-LD?
           "manifest": {
              "@id": "http://example.org/service/manifest",
              "label": "Big Book of Cows" 
-           },
-	  "
-        }, ... more matches ...
-      ]
+           }
+        }
+      ],
       "categories": [
         {
 	  "name": "subject"
