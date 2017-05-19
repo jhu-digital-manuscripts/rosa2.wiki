@@ -4,14 +4,13 @@
 
 ## Introduction
 
-JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics.
-
-In addition we need support for nested boolean queries and a syntax for the client to construct such queries.
+JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics. Additional requirements are nested boolean queries and faceted searching.
 
 ## Integration with IIIF Presentation API
 
 Just as in IIIF Search API resources indicate the JHIIIF Search service is available.
 
+``` javascript
     {
       "service": {
         "@context": "http://manuscriptlib.org/jhiiif/search/context.json",
@@ -19,11 +18,23 @@ Just as in IIIF Search API resources indicate the JHIIIF Search service is avail
         "profile": "http://manuscriptlib.org/jhiiif/search/profile"
       }
     }
+```
 
 ## Search model
 
 Each object is indexed as a set of fields. The standard fields must be present as shown below. Depending on the content, implementations will add other fields to suit their needs.
-A query returns objects that match unions and intersections of these fields.
+A query returns objects that match unions and intersections of these fields. Each match includes context and information about the matched object.
+
+Search results are ordered and paged. A query returns a sublist in the list of total results.
+The order of results will either be based on relevance or the underlying order of objects in the index.
+
+
+## Faceted search
+
+Objects can be organized into categories, searched by those categories, and browsed by those categories.
+Objects are assigned one or more values in one or more categories. Searches can be restricted to objects in a category or assigned certain values in a category.
+In addition, any search can return what categories and values in those categories the matching objects have, together with a count of each value.
+The category counts are for the entire list of results, not for the particular sublist requested.
 
 ### Standard fields
 
@@ -92,13 +103,15 @@ Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=subject:%27cow
 
 Parameters:
 * **q** : query in syntax above. If it can't be parsed, returns 400 error.
+* **cq** : category query in syntax above. If it can't be parsed, returns 400 error.
+* **cr** : Should be true or false indicatinig whether or not category counts are returned. False by default. Try by default if cq is specified.
+* **so** : (OPTIONAL) order that results are sorted, either relevance or index.
 * **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
 * **m** : (OPTIONAL) number of matches which the search service will return per results page.
-* **r** : (OPTIONAL) resume token to resume a search.
 
 ## Search Result
 
-TODO Should this be JSON-LD? Does this JSON-LD make sense?
+TODO: Should this return JSON-LD?
 
 ``` javascript
     {
@@ -108,10 +121,9 @@ TODO Should this be JSON-LD? Does this JSON-LD make sense?
       "total": "300",
       "offset": 40,
       "max_matches": 20,
-      "resume": "opaque string",
-      "query": "cow",
+      "query": "text:cow",
       "matches": [
-        { 
+        {
           "context": "<B>Cows</B> are a noble and beautiful creatures.",
           "object": {
              "@id": "http://example.org/service/canvas/3",
@@ -121,15 +133,23 @@ TODO Should this be JSON-LD? Does this JSON-LD make sense?
           "manifest": {
              "@id": "http://example.org/service/manifest",
              "label": "Big Book of Cows" 
-           }
+           },
+	  "
         }, ... more matches ...
+      ]
+      "categories": [
+        {
+	  "name": "subject"
+	  "label": "Subject"
+	  "value": "subject"
+	  "count": 10
+        }
       ]
     }
 ```
 * **total** : total number of results in the search. The returned matches does not have to be equal to this number if the matches are paged.
 * **offset** : starting index of the current search page within the total result list.
 * **max_matches** : results returned per page.
-* **resume** : resume token that can be used to resume this search if the results are paged.
 * **query** : the query (as a string) that was searched to generate these results
 * **matches** : array of search matches
   * **context** : contains HTML context that may include highlighting of query 
@@ -154,22 +174,20 @@ TODO: Should this return JSON-LD?
 
 ``` javascript
 {
-  // Available fields for constructing queries
   'fields' : [{
-    'name' : 'title', // Required field id to use when constructing query
-    'label' : 'Title', // Required short human readable label
-    'description' : 'Prefix or suffix of a name', // Required human readable description
-    'values' : [        // Optional list of values field can take.
+    'name' : 'title',
+    'label' : 'Title',
+    'description' : 'Prefix or suffix of a name', 
+    'values' : [
       { 
-        'value': 'field_val',             // This value is used as the search value when building the query
-        'label': 'Human readable label'   // Human readable label to display
+        'value': 'field_val',           
+        'label': 'Human readable label' 
       },
       ...
     ],
   }, // More fields
   ],
 
-  // Recommended fields that a simple query should search
   'default-fields' : ['title', 'description'] 
 }
 ```
