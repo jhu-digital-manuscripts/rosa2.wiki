@@ -20,12 +20,9 @@ Just as in IIIF Search API resources indicate the JH IIIF Search service is avai
 
 ## Search model
 
-Each object is indexed as a set of fields. The standard fields must be present as shown below. Depending on the content, implementations will add other fields to suit their needs.
-A query returns objects that match unions and intersections of these fields. Each match includes context and information about the matched object.
+The JH IIIF Search Service allows a set of IIIF objects to be efficiently searched. Each object is indexed as a set of fields. Each field has a name and a value. The standard fields must be present as shown below. Depending on the content, implementations will add other fields to suit their needs.
 
-Search results are ordered and paged. A query returns a sublist in the list of total results.
-The order of results will either be based on relevance or the underlying order of objects in the index.
-
+A query returns objects that match unions and intersections of these fields and general information about the result. Each match includes contex and information about the matched object. Search matches are ordered and paged. A single query returns a sublist in the list of total results. The search service may support several different options for ordering matches.
 
 ## Faceted search
 
