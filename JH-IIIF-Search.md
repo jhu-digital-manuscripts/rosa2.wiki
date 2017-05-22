@@ -1,14 +1,12 @@
 # Rough draft of a new IIIF Search specification
 
-*In progress!*
-
 ## Introduction
 
-JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics. Additional requirements are nested boolean queries and faceted searching.
+JHU needs to be able to search more flexibly than allowed for by http://iiif.io/api/search/0.9/. In particular we need to be able to return canvases within a given manifest or collection which have certain characteristics. Additional requirements are nested Boolean queries and faceted searching.
 
 ## Integration with IIIF Presentation API
 
-Just as in IIIF Search API resources indicate the JHIIIF Search service is available.
+Just as in IIIF Search API resources indicate the JH IIIF Search service is available.
 
 ``` javascript
     {
