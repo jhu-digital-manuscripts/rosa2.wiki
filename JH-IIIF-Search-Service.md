@@ -137,10 +137,11 @@ TODO: Should this return JSON-LD?
       ],
       "categories": [
         {
-	  "name": "subject"
-	  "label": "Subject"
-	  "value": "subject"
-	  "count": 10
+	  "name": "mammal"
+	  "values": [
+            "value": "cow"
+	    "count": 10
+          ]
         }
       ]
     }
