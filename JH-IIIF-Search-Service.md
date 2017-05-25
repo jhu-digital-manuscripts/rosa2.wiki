@@ -154,6 +154,8 @@ TODO: Should this return JSON-LD?
   * **context** : contains HTML context that may include highlighting of query 
   * **object** : a reference to the object on which this match was found
   * **manifest** : (OPTIONAL) a reference to the manifest that the matched object
+* **categories**: array of categories for entire list of search results
+  * **values**: array of values in that category with counts
   
 IIIF Reference contains enough information about a IIIF Presentation object to display in a useful way. It contains the following data
   * **@id** : URI uniquely identifying the IIIF Presentation object that can be used to retreive the full object
