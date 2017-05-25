@@ -108,6 +108,22 @@ Parameters:
 * **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
 * **m** : (OPTIONAL) number of matches which the search service will return per results page.
 
+Note about category parameter, **c**, category terms behave differently compared to search queries. This parameter is not a full search query, but is instead a list of terms. A category term, as defined elsewhere in this documentation, MUST contain a _category id_ and some value surrounded by single quotes separated by a comma `category_id:'value'`. The value can be empty. Multiple terms do not have to be separated from each other by a space OR no character. No other characters can appear between terms.
+
+
+```
+c=                                        // Good
+c=category_id                             // Bad
+c=category_id:''                          // Good
+c=category_id:'val1'                      // Good
+c=category_id:'val1'category_id:'val2'    // Good
+c=category_id:'val1' category_id:'val2'   // Good
+c=category_id:'val1',cateogry_id:'val2'   // Bad
+
+```
+
+The category parameter can also be empty. This will force the search service to return all values and counts for all categories.
+
 ## Search Result
 
 TODO: Should this return JSON-LD?
