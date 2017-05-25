@@ -11,7 +11,7 @@
 * [[AoR Data Release]]
 * [[Aor Data Model]]
 * [[Deployment]]
-* [[JHIIIF Search]]
+* [[JH IIIF Search Service]]
 * [[Building the Rosa Project]]
 
 # Project planning
