@@ -31,6 +31,11 @@ Objects are assigned one or more values in one or more categories. Searches can 
 In addition, any search can return what categories and values in those categories the matching objects have, together with a count of each value.
 The category counts are for the entire list of results, not for the particular sublist requested.
 
+In a search, category constraints are represented by a list of terms. The list of categories has two effects on the search: restricting matched objects and returning category counts.
+
+The name of the term is the name of a category and the value of the term is the desired value in the category. If terms specify the same category, objects that are in any of the categories will be matched. If terms specify different categories, then matched objects must be in all of the different categories. If the specified value of a category is empty, then objects that have any value assigned in that category will match.
+If the categories list is empty, there will be no category restriction on matching, but category counts will still be returned. 
+
 ### Standard fields
 
 | Field | Type | Cardinality | Description | 
@@ -98,8 +103,7 @@ Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=subject:%27cow
 
 Parameters:
 * **q** : query in syntax above. If it can't be parsed, returns 400 error.
-* **cq** : category query in syntax above. If it can't be parsed, returns 400 error.
-* **cr** : Should be true or false indicatinig whether or not category counts are returned. False by default. Try by default if cq is specified.
+* **c** : List of query terms specifying categories. If it can't be parsed, returns 400 error.
 * **so** : (OPTIONAL) order that results are sorted, either relevance or index.
 * **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
 * **m** : (OPTIONAL) number of matches which the search service will return per results page.
