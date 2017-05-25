@@ -184,11 +184,11 @@ TODO: Should this return JSON-LD?
     ],
   },
   ],
-  'categories' : [{
-    'name' : 'name',
-    'label' : 'Title',
-    ],
-  },
+  'categories' : [
+    {
+      'name' : 'name',
+      'label' : 'Title'
+    },
   ],
   'default-fields' : ['title', 'description'] 
 }
