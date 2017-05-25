@@ -139,8 +139,7 @@ TODO: Should this return JSON-LD?
         {
 	  "name": "mammal"
 	  "values": [
-            "value": "cow"
-	    "count": 10
+            { "label": "cow", "count": 10 }
           ]
         }
       ]
