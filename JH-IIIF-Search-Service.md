@@ -208,5 +208,5 @@ Example: [AOR example search info request](https://github.com/jhu-digital-manusc
   * **label** - human readable label
 * **default-fields** - array of search field IDs. A "basic search" will search across all of these fields. For example, assume value: `'default-fields': ['one', 'two', 'three']`, and the user does a basic search for the string: _maxime omnium_. The query that will be sent to the search service will look like: `(one:'maxime omnium' | two:'maxime omnium' | three:'maxime omnium')`
 
-
+// TODO Abstract out sort order and report it in info.json
 // TODO Instead of the sort of ugly default-fields consider expanding the search syntax to support a default field?
