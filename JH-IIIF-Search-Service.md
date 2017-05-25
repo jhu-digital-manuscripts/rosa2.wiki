@@ -173,19 +173,23 @@ TODO: Should this return JSON-LD?
 ``` javascript
 {
   'fields' : [{
-    'name' : 'title',
+    'name' : 'name',
     'label' : 'Title',
     'description' : 'Prefix or suffix of a name', 
     'values' : [
       { 
         'value': 'field_val',           
         'label': 'Human readable label' 
-      },
-      ...
+      }
     ],
-  }, // More fields
+  },
   ],
-
+  'categories' : [{
+    'name' : 'name',
+    'label' : 'Title',
+    ],
+  },
+  ],
   'default-fields' : ['title', 'description'] 
 }
 ```
@@ -198,5 +202,11 @@ Example: [AOR example search info request](https://github.com/jhu-digital-manusc
   * **description** - human readable text describing this field. Example use is help text in a tool tip.
   * **values** - (OPTIONAL) enumeration (array) of possible values for this field
     * **value** - search value to use when generating a search query. Search query: `field:'enum.value'`
-    * **label** - human readable label to display to the user
+    * **label** - human readable label
+* **categories** - array of search categories
+  * **name** - category ID, this is used to generate a category list for searching
+  * **label** - human readable label
 * **default-fields** - array of search field IDs. A "basic search" will search across all of these fields. For example, assume value: `'default-fields': ['one', 'two', 'three']`, and the user does a basic search for the string: _maxime omnium_. The query that will be sent to the search service will look like: `(one:'maxime omnium' | two:'maxime omnium' | three:'maxime omnium')`
+
+
+// TODO Instead of the sort of ugly default-fields consider expanding the search syntax to support a default field?
