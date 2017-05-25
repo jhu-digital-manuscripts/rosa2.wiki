@@ -154,6 +154,7 @@ TODO: Should this return JSON-LD?
   * **object** : a reference to the object on which this match was found
   * **manifest** : (OPTIONAL) a reference to the manifest that the matched object
 * **categories**: array of categories for entire list of search results
+  * **name**: category ID, NOT the human readable label
   * **values**: array of values in that category with counts
   
 IIIF Reference contains enough information about a IIIF Presentation object to display in a useful way. It contains the following data
