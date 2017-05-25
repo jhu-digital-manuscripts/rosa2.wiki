@@ -102,8 +102,8 @@ PRESENTATION_OBJECT_URI/jhsearch?q=(marginalia:earth & symbol:moon)&o=40&m=20
 Example: `http://example.org/iiif/FarmAnimals/manifest/jhsearch?q=subject:%27cow%27&o=40&m=20`
 
 Parameters:
-* **q** : query in syntax above. If it can't be parsed, returns 400 error.
-* **c** : List of query terms specifying categories. If it can't be parsed, returns 400 error.
+* **q** : (REQUIRED) query in syntax above. If it can't be parsed, returns 400 error.
+* **c** : (OPTIONAL) List of query terms specifying categories. If it can't be parsed, returns 400 error.
 * **so** : (OPTIONAL) order that results are sorted, either relevance or index.
 * **o** : (OPTIONAL) offset position of the first match which the search service should return in the list of total results.
 * **m** : (OPTIONAL) number of matches which the search service will return per results page.
