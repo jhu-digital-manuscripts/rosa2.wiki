@@ -66,3 +66,23 @@ In the sort function, the `this` keyword will be the jsTree instance, so you can
         }
       });
 ```
+
+### Changing data in the tree
+Most straightforward way to modify the data in the tree is to set up the data model again with the nodes and just destroy the tree and recreate it. Create a new instance with: `$("tree-element").jstree(dataModel);`
+
+However, you can modify the existing data model in the jsTree instance and tell the tree to redraw with the new model, or "refresh" the tree.
+
+``` javascript
+let instance = jQuery("#my-tree").jstree(true);
+instance.settings.core.data = newDataModel;
+instance.refresh();
+```
+
+If you use the refresh method, you will have to wait for the refresh to complete before playing with the tree. If you want to do things like select nodes or get the node JSON data for the tree, you will have to set an event handler to listen for the **refresh.jstree** event.
+
+``` javascript
+$("#my-tree").on("refresh.jstree", function(event, instance) {
+  // The tree instance is returned in the event. Useful if more than one jsTree is used in the app.
+  // Do stuff here
+});
+```
