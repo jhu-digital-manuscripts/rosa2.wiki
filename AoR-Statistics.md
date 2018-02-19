@@ -149,7 +149,7 @@ All spreadsheets contain a list of words, each associated with the number of tim
 | | |
 
 ***
-#Annotation Stats
+# Annotation Stats
 
 ```
 java -jar <path_to_tool.jar> annotation-stats <book1_dir> <book2_dir> ...
@@ -160,7 +160,7 @@ java -jar <path_to_tool.jar> annotation-stats <book1_dir> <book2_dir> ...
 | | | | | | | | | | | | | | | 
 | | | | | | | | | | | | | | | 
 
-###Annotation spreadsheet
+### Annotation spreadsheet
 This spreadsheet contains all annotations that have been transcribed across all books in the AOR corpus.
 
 * **type** - type of annotation, can be: _marginalia, mark, underline, symbol, drawing, errata, numeral_.
