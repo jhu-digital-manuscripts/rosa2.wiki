@@ -62,3 +62,5 @@ In order to specify a custom location for the archive, use option: `-D archive.p
 Example: 
  * `java -jar tool.jar check-aor /tmp/aor/Domenichi true` - the extra _true_ argument will signal that the provided path is a book. Check all XML files in this directory.
  * `java -jar tool.jar check-aor /tmp/aor` - will check subdirectories and treat them as "books". Each subdirectory will be searched for XML files, which will be checked.
+
+* _generate-annotation-map_ &lt;collection_id&gt;- generates the `id_locations.csv` file used when resolving internal references within the a collection
