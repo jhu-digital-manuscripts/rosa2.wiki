@@ -55,6 +55,7 @@ In order to specify a custom location for the archive, use option: `-D archive.p
   * rename-transcriptions _[ -R ]_ &lt;_collectionId_&gt; &lt;_bookId_&gt;
     * ~~-R  --reverse : rename items according to the reverse relationship in the file map.~~
 * _generate-tei_ - if a book contains transcriptions in .txt files, use this command to transform the transcription data into a single valid TEI XML file. This file will validate against the tei-ms schema found at: http://www.tei-c.org/release/xml/tei/custom/schema/xsd/tei_ms.xsd
+* _generate-annotation-map_ &lt;collection_id&gt;- generates the `id_locations.csv` file used when resolving internal references within the a collection
 
 
 * _check-aor_ - check AoR transcription files that have not been imported into the archive. Useful for checking transcription files that have just been pulled from Github.
@@ -63,4 +64,3 @@ Example:
  * `java -jar tool.jar check-aor /tmp/aor/Domenichi true` - the extra _true_ argument will signal that the provided path is a book. Check all XML files in this directory.
  * `java -jar tool.jar check-aor /tmp/aor` - will check subdirectories and treat them as "books". Each subdirectory will be searched for XML files, which will be checked.
 
-* _generate-annotation-map_ &lt;collection_id&gt;- generates the `id_locations.csv` file used when resolving internal references within the a collection
