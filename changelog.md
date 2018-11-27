@@ -29,3 +29,9 @@ Work has begun on implementing persistent URLs. These URLs have changed somewhat
   * Any additional steps added after removal will have incorrect numbering
   * Early tests showed additional steps were unable to be edited, although I have been unable to recreate this bug
 * Browser navigation using the Back / Forward browser buttons does not handle multiple panels right now. A user is able to navigate the viewer normally as before, opening up arbitrary panels as they want. However, going back in the browser history will not behave as a user may expect. Panels will not be added or removed as expected. This should not completely break the viewer, but it will behave strangely
+
+#### Next Steps
+
+* RMap still needs to be integrated as an export option. The interactions between the viewer and RMap are largely known, however, much work remains until we can establish a connection between the viewer and RMap.
+* The "research finding" UI and HTML export has bugs that need to be fixed. Also needs some testing.
+* The handling of panels should be fixed in the browser history.
