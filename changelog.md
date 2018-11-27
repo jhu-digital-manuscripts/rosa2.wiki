@@ -9,3 +9,8 @@ Notes for various meetings.
 * Various links related to books referenced in the corpus have been added to the `books.xlsx` spreadsheet. These links should now be available in the viewer similar to the way ISNI links are available for people referenced in annotations. When a book reference is clicked, a menu will appear that allows a user to search for that book within the current book and within the collection. If the referenced book has any related links, they will also appear in this menu.
 
 Work has begun on implementing persistent URLs. These URLs have changed somewhat from our original idea of including data in the viewer's URL path. Instead, the data will be in the URL's fragment. This change has been made due to technical restraints.
+
+--------
+
+## 28 Nov 2018
+
