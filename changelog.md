@@ -14,3 +14,18 @@ Work has begun on implementing persistent URLs. These URLs have changed somewhat
 
 ## 28 Nov 2018
 
+#### Changes
+
+* Further refined handling of history. It is still not perfect, but is mostly in place and should not crash the viewer if it trips up
+* Add new button to open up a "Research Finding" - display a list of events that were recorded as the user moved through the viewer
+  * User can add a description or edit the label for each event
+  * User can add a description for the entire list of events
+  * User can export this list to HTML
+    * Exported list has clickable links that will boot up an instance of the viewer
+
+#### Known Issues
+
+* Removing a row from the research finding may result in unexpected behavior
+  * Any additional steps added after removal will have incorrect numbering
+  * Early tests showed additional steps were unable to be edited, although I have been unable to recreate this bug
+* Browser navigation using the Back / Forward browser buttons does not handle multiple panels right now. A user is able to navigate the viewer normally as before, opening up arbitrary panels as they want. However, going back in the browser history will not behave as a user may expect. Panels will not be added or removed as expected. This should not completely break the viewer, but it will behave strangely
