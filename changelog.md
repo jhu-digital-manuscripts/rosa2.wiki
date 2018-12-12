@@ -30,8 +30,36 @@ Work has begun on implementing persistent URLs. These URLs have changed somewhat
   * Early tests showed additional steps were unable to be edited, although I have been unable to recreate this bug
 * Browser navigation using the Back / Forward browser buttons does not handle multiple panels right now. A user is able to navigate the viewer normally as before, opening up arbitrary panels as they want. However, going back in the browser history will not behave as a user may expect. Panels will not be added or removed as expected. This should not completely break the viewer, but it will behave strangely
 
+----------
+
+## 12 Dec 2018
+
+#### Changes
+
+* Updated metadata for each AOR book
+  * Update book label
+  * Update URLs to anticipated bibliography changes in WordPress site
+* Reformat exported HTML to be bulleted list
+* User can no longer click on any steps in the research finding view to navigate to that step. This is a workaround to prevent a bug that would sometimes clear the research finding data.
+* User can hit 'Enter' key when filename input is focused to trigger download
+* Basic searches should no longer show the raw query in the research finding view
+* Incorporate various UI tweaks to the viewer
+  * We now display 5 thumbnails instead of 3
+  * Make information visible in the book list configurable - we can specify metadata keys to display in the book list to add more info
+  * AOR banner image added to viewer
+  * Viewer header text changed - color and text updated
+  * Change text color in the book list
+  * "Item" count changed to "image" count
+* Add "Export to RMap" function to the research finding view
+
+#### Known Issues
+
+* Research finding data can sometimes be completely lost if a user clicks on a link in the HTML view to navigate to a step. There is now a temporary work around which simply prevents a user from clicking on these links
+* Search across the AOR collection from the side panel for now will be labeled as a search in a book in the research finding view
+* Multiple panels in the viewer are not handled correctly in browser history still. Normal navigation is fine, the problem arises when using the browser forward/back buttons
+* The UI is still not exactly as specified in earlier meetings
+
 #### Next Steps
 
-* RMap still needs to be integrated as an export option. The interactions between the viewer and RMap are largely known, however, much work remains until we can establish a connection between the viewer and RMap.
-* The "research finding" UI and HTML export has bugs that need to be fixed. Also needs some testing.
+* More UI tweaks!
 * The handling of panels should be fixed in the browser history.
