@@ -1,3 +1,9 @@
+* [10 Oct 2018](#10-oct-2018)
+* [28 Nov 2018](#28-nov-2018)
+* [12 Dec 2018](#12-dec-2018)
+
+-------------
+
 Notes for various meetings.
 
 ## 10 Oct 2018
