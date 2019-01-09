@@ -1,6 +1,7 @@
 * [10 Oct 2018](#10-oct-2018)
 * [28 Nov 2018](#28-nov-2018)
 * [12 Dec 2018](#12-dec-2018)
+* [9 Jan 2019](#9-jan-2019)
 
 -------------
 
@@ -68,3 +69,26 @@ Work has begun on implementing persistent URLs. These URLs have changed somewhat
 #### Next Steps
 
 * TESTING
+
+------------
+
+## 9 Jan 2019
+
+Changes here include all modifications to the `aor2-test` viewer after the beta period started.
+
+#### Changes
+
+* Fix bug where old search results might hang around after starting a new search
+* Clicking on a book title in the book list will take you to the cover image, instead of thumbnail view
+* Fix bug where page images would not load when navigating to a new page
+* Removing items in research finding list should not break numbering any more
+* User can again change item title in research finding list
+* Blank entries should no longer appear in the research finding - this was caused by tracked events that do not have associated URLs - such as adding/removing slots. For now, those events are not included in the research finding
+* Several UI changes:
+  * Search UI refactored on landing page and sidebar (Needs feedback!). Landing page search more closely resembles the proposed UI from Splice.
+    * Sort By moved
+    * Elements to toggle between Basic and Advanced search changed
+    * Advanced search search terms now flow better and take up less vertical space
+    * Clicking on the question mark icon opens a popup with some help text for advanced search
+  * Search results panel modified to better distinguish it from the book list
+  * Some basic CSS included with the exported research finding HTML so it better resembles the list in the viewer
