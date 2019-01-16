@@ -2,6 +2,7 @@
 * [28 Nov 2018](#28-nov-2018)
 * [12 Dec 2018](#12-dec-2018)
 * [9 Jan 2019](#9-jan-2019)
+* [16 Jan 2019](#16-jan-2019)
 
 -------------
 
@@ -92,3 +93,20 @@ Changes here include all modifications to the `aor2-test` viewer after the beta 
     * Clicking on the question mark icon opens a popup with some help text for advanced search
   * Search results panel modified to better distinguish it from the book list
   * Some basic CSS included with the exported research finding HTML so it better resembles the list in the viewer
+
+-----------------------------
+
+## 16 Jan 2019
+
+#### Changes
+
+* Research Finding
+  * Removed "Not Implemented" tooltip
+  * Various bits of text were added or changed to describe the function of various exports
+  * Links in exported HTML moved to separate line
+* Search
+  * Text for search results paging fixed _(Showing 1 - 30 of 97)_
+  * Toggle between Basic and Advanced search made to look more like buttons
+  * Search button should no longer be cut off in sidebar
+  * Fixed bug where paging was not honored when loading directly from a search URL
+* Default text and text color in annotation tab
